@@ -1,0 +1,21 @@
+Welcome to the team6 wiki!
+# Brainstorm 
+
+![IMG_1506](https://github.com/user-attachments/assets/5a18c878-75fc-40ef-882d-af2c5d49a7c1)
+![IMG_1505](https://github.com/user-attachments/assets/1d9e1f91-0e98-47ba-a359-2c31871b9ebc)
+
+Museum matcher
+Match museum om naar een museum te gaan die jouw interessant lijkt.
+Eventuele database gebruiken van [whichmuseum.nl](https://whichmuseum.nl/plaats/nederland-1)?????
+
+## De kleine artiest
+Via de site [Spotify for developers](https://developer.spotify.com/) kunnen we eventuele informatie over de database van spotify krijgen. 
+
+
+
+
+
+
+
+
+
