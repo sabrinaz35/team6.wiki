@@ -1,5 +1,4 @@
-Welcome to the team6 wiki!
-# Brainstorm 
+Welcome to the team6 wiki
 
 ![IMG_1506](https://github.com/user-attachments/assets/5a18c878-75fc-40ef-882d-af2c5d49a7c1)
 ![IMG_1505](https://github.com/user-attachments/assets/1d9e1f91-0e98-47ba-a359-2c31871b9ebc)
