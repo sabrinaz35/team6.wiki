@@ -10,7 +10,22 @@ Eventuele database gebruiken van [whichmuseum.nl](https://whichmuseum.nl/plaats/
 ## De kleine artiest
 Via de site [Spotify for developers](https://developer.spotify.com/) kunnen we eventuele informatie over de database van spotify krijgen. 
 
+### doelgroep 
+Muziek luisteraars die op zoek zijn naar iets nieuws en die kleine artiesten willen supporten. 
+of
+Muziek managers die op zoek zijn naar nieuw talent.
 
+### Nodige interacties
+1. Mogelijkheid om muziek te kunnen luisteren
+2. Kunnen filteren op muzieksmaak 
+3. Mogelijkheid om op te kunnen slaan of liken
+4. In kunnen loggen/account aanmaken
+5. Suggesties kunnen bekijken
+
+### Look en feel
+* Lichte kleuren
+* Qua popularity iets terug laten komen op de achtergrond
+* 
 
 
 
