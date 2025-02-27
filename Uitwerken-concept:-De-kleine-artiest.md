@@ -1,3 +1,9 @@
+## Doelgroep
+Het doelgroep waar wij ons op willen focussen zijn muziekliefhebbers die toe zijn aan wat anders en daarbij de kleine artiesten willen supporten.
+
+## Idee
+Ons idee is om een Tuneder app te maken waarbij de gebruiker op basis van hun voorkeuren kunnen gaan swipen en zo op een genre en een lijst met kleine artiesten uitkomen. Waarbij zij snippets kunnen beluisteren van die artiesten.
+
 ## Job stories
 When.... i want to .... so i can.....
 **Wanneer** **dan wil ik** **zodat ik** 
