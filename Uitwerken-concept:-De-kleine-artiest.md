@@ -12,3 +12,10 @@ When.... i want to .... so i can.....
 
 5. **Wanneer** ik een nieuwe artiest tegenkom **dan wil ik** zijn/haar bekendste nummer luisteren **zodat ik** kan kijken of deze artiest bij mij in de smaak valt. 
 
+
+## Uitgewerkte functionaliteiten
+
+Na de brainstorm hebben we de nodige functionaliteiten bedacht.
+![f6760017-236b-424e-9000-bbf489460524](https://github.com/user-attachments/assets/29198064-201a-46fb-8da5-910b6982866b)
+![649c2d52-2498-4eb9-a38d-0134397970a0](https://github.com/user-attachments/assets/74a22163-d700-47e6-b507-3b9b74942199)
+
