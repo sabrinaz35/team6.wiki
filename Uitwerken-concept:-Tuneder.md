@@ -3,7 +3,6 @@ Het doelgroep waar wij ons op willen focussen zijn muziekliefhebbers die toe zij
 
 ## Job stories
 When.... i want to .... so i can.....
-**Wanneer** **dan wil ik** **zodat ik** 
 
 1. **Wanneer** ik niet weet waar ik naar wil luisteren **dan wil ik** graag een mogelijkheid om nieuwe jonge artiesten te kunnen ontdekken **zodat ik** goede muziek heb om naar te luisteren en die artiesten kan supporten en een handje te helpen.
 
