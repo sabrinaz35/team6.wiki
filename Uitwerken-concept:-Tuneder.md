@@ -1,9 +1,6 @@
 ## Doelgroep
 Het doelgroep waar wij ons op willen focussen zijn muziekliefhebbers die toe zijn aan wat anders en daarbij de kleine artiesten willen supporten.
 
-## Idee
-Ons idee is om een Tuneder app te maken waarbij de gebruiker op basis van hun voorkeuren kunnen gaan swipen en zo op een genre en een lijst met kleine artiesten uitkomen. Waarbij zij snippets kunnen beluisteren van die artiesten.
-
 ## Job stories
 When.... i want to .... so i can.....
 **Wanneer** **dan wil ik** **zodat ik** 
@@ -19,9 +16,26 @@ When.... i want to .... so i can.....
 5. **Wanneer** ik een nieuwe artiest tegenkom **dan wil ik** zijn/haar bekendste nummer luisteren **zodat ik** kan kijken of deze artiest bij mij in de smaak valt. 
 
 
-## Uitgewerkte functionaliteiten
+## Idee
+Ons idee is om een Tuneder app te maken waarbij de gebruiker op basis van hun voorkeuren kunnen gaan swipen en zo op een genre en een lijst met kleine artiesten uitkomen. Waarbij zij snippets kunnen beluisteren van die artiesten.
+
+## Gebruikerseisen
+We hebben vanuit de jobstories een aantal gebruikerseisen die wij vinden dat belangrijk zijn om terug te laten komen in onze app/site
+* De gebruiker zou graag de gevonden artiesten willen opslaan, om ze zo makkelijker terug te kunnen vinden.
+* De gebruiker wil graag kleine artiesten ontdekken/genres waar zij nog nooit eerder van gehoord hadden.
+* De gebruiker wil de mogelijkheid hebben om in te loggen om zo de opgeslagen artiesten goed terug te kunnen vinden
+* De gebruiker wil bij het vinden van een artiest een mogelijkheid hebben om een van de nummers te beluisteren.
+
+
+## Eventele uitgewerkte functionaliteiten
 
 Na de brainstorm hebben we de nodige functionaliteiten bedacht.
 ![f6760017-236b-424e-9000-bbf489460524](https://github.com/user-attachments/assets/29198064-201a-46fb-8da5-910b6982866b)
 ![649c2d52-2498-4eb9-a38d-0134397970a0](https://github.com/user-attachments/assets/74a22163-d700-47e6-b507-3b9b74942199)
+
+## Onderzoek
+
+We hebben kort onderzoek gedaan om te kijken of er zoiets al bestaat, veel radio stations hebben het wel over opkomende artiesten die je beluisterd moet hebben, maar dit is vaak in de vorm van een artikel en niet een app waarbij je zelf op zoek kan gaan. Zo heeft [538](https://www.538.nl/538-top-50-nieuws/deze-artiesten-moet-je-in-2024-in-de-gaten-houden) een artikel met daarin een stukje over de artiest en meteen een van de bekendste nummers.
+
+Daarnaast heb je ook platforms waarbij de jonge artiesten zelf op zoek kunnen gaan om ergens op te gaan treden zoals het platform [Sonar](https://checksonar.nl/) dit is meer vanuit de artiest zelf. Wij willen meer vanuit de gebruiker kijken die opzoek is naar kleine artiesten. Daarentegen heeft de kleine artiest er ook profijt van als hun muziek meer op de kaart komt te staan. 
 
