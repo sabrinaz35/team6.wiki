@@ -1,5 +1,5 @@
 ## Doelgroep
-Het doelgroep waar wij ons op willen focussen zijn muziekliefhebbers die toe zijn aan wat anders en daarbij de kleine artiesten willen supporten.
+Het doelgroep waar wij ons op willen focussen zijn muziekliefhebbers die toe zijn aan wat anders en daarbij de kleine artiesten willen supporten. Onze gebruiker is toe aan wat nieuws en is het hedendaagse populaire muziek wel een beetje zat en staat daarbij open om ook kleine artiesten te willen ontdekken uit een andere genre.
 
 ## Job stories
 When.... i want to .... so i can.....
