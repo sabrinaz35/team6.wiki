@@ -18,6 +18,8 @@ When.... i want to .... so i can.....
 ## Idee
 Ons idee is om een Tuneder app te maken waarbij de gebruiker op basis van hun voorkeuren kunnen gaan swipen en zo op een genre en een lijst met kleine artiesten uitkomen. Waarbij zij snippets kunnen beluisteren van die artiesten.
 
+Als het ook mogelijk is dan willen wij ook een functie toevoegen waarbij ze ook de concerten kunnen zien van de artiesten in de buurt.
+
 ## Gebruikerseisen
 We hebben vanuit de jobstories een aantal gebruikerseisen die wij vinden dat belangrijk zijn om terug te laten komen in onze app/site
 * De gebruiker zou graag de gevonden artiesten willen opslaan, om ze zo makkelijker terug te kunnen vinden.
