@@ -27,13 +27,13 @@ We hebben vanuit de jobstories een aantal gebruikerseisen die wij vinden dat bel
 * De gebruiker wil bij het vinden van een artiest een mogelijkheid hebben om een van de nummers te beluisteren.
 
 
-## Eventele uitgewerkte functionaliteiten
+## Eventuele uitgewerkte functionaliteiten
 
 Na de brainstorm hebben we de nodige functionaliteiten bedacht.
 ![f6760017-236b-424e-9000-bbf489460524](https://github.com/user-attachments/assets/29198064-201a-46fb-8da5-910b6982866b)
 ![649c2d52-2498-4eb9-a38d-0134397970a0](https://github.com/user-attachments/assets/74a22163-d700-47e6-b507-3b9b74942199)
 
-## Onderzoek
+## Onderzoekje naar wat er al is
 
 We hebben kort onderzoek gedaan om te kijken of er zoiets al bestaat, veel radio stations hebben het wel over opkomende artiesten die je beluisterd moet hebben, maar dit is vaak in de vorm van een artikel en niet een app waarbij je zelf op zoek kan gaan. Zo heeft [538](https://www.538.nl/538-top-50-nieuws/deze-artiesten-moet-je-in-2024-in-de-gaten-houden) een artikel met daarin een stukje over de artiest en meteen een van de bekendste nummers.
 
