@@ -41,5 +41,20 @@ Na de brainstorm hebben we de nodige functionaliteiten bedacht.
 
 We hebben kort onderzoek gedaan om te kijken of er zoiets al bestaat, veel radio stations hebben het wel over opkomende artiesten die je beluisterd moet hebben, maar dit is vaak in de vorm van een artikel en niet een app waarbij je zelf op zoek kan gaan. Zo heeft [538](https://www.538.nl/538-top-50-nieuws/deze-artiesten-moet-je-in-2024-in-de-gaten-houden) een artikel met daarin een stukje over de artiest en meteen een van de bekendste nummers.
 
-Daarnaast heb je ook platforms waarbij de jonge artiesten zelf op zoek kunnen gaan om ergens op te gaan treden zoals het platform [Sonar](https://checksonar.nl/) dit is meer vanuit de artiest zelf. Wij willen meer vanuit de gebruiker kijken die opzoek is naar kleine artiesten. Daarentegen heeft de kleine artiest er ook profijt van als hun muziek meer op de kaart komt te staan. 
+Daarnaast heb je ook platforms waarbij de jonge artiesten zelf op zoek kunnen gaan om ergens op te gaan treden zoals het platform [Sonar](https://checksonar.nl/) dit is meer vanuit de artiest zelf. Wij willen meer vanuit de gebruiker kijken die opzoek is naar kleine artiesten. Daarentegen heeft de kleine artiest er ook profijt van als hun muziek meer op de kaart komt te staan. Op Sonar kan je wel bekijken welke matches al zijn gemaakt met welke kleine artiesten en inspiratie uit halen.
+
+Ook heb je de [Gigstarter](https://www.gigstarter.nl/l/goedkope-artiest-boeken?price[0]=%E2%82%AC0%20tot%20%E2%82%AC200) site waarbij je ook kleine artiesten kan boeken voor een redelijk goedkope prijs.
+
+Inzichten:
+* Bij beide gevallen kan je je als nieuw opkomende artiest toevoegen of aanmelden en aan de hand daarvan wachten. (Eventuele toevoeging bij ons idee om daar ook een onderscheid in te maken in inlogschermen)
+* Veelal zijn deze site gericht op bedrijven of feestjes om zo te boeken.
+
+
+## Onderzoek API Spotify
+
+
+## Lo-fi wireframes 
+
+
+## Look en feel 
 
