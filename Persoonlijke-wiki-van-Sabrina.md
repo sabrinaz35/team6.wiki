@@ -3,4 +3,5 @@ Voordat ik startte met dit project had ik geen ervaring met databases, servers e
 
 Ik heb deze weken het meeste moeite gehad met het code schrijven in de server waarbij je die post, get request verwerkt van de formulieren die je invult, maar ook met de manier waarop je een database aan je server/code moet verbinden en daar dan dingen uit kan halen.
 
-Deze weken zijn wij ook begonnen aan de team opdracht en daarvoor heb ik een klein onderzoekje gedaan naar of er al iets bestaat over ons idee. En er kwam vrijwel niks naar voren.
+### Oriënteren en Conceptualiseren
+Ik heb mij tijdens deze eerste weken bezig gehouden met het onderzoek doen naar of er iets al bestaat binnen ons idee en of wij daar wat van kunnen gebruiken of juist inspiratie uit kunnen halen. 
