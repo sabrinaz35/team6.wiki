@@ -31,8 +31,8 @@ We hebben vanuit de jobstories een aantal gebruikerseisen die wij vinden dat bel
 ## Eventuele uitgewerkte functionaliteiten
 
 Na de brainstorm hebben we de nodige functionaliteiten bedacht.
-<img src="https://github.com/user-attachments/assets/29198064-201a-46fb-8da5-910b6982866b" alt="Alt Text" width="300" height="200">
-<img src="https://github.com/user-attachments/assets/74a22163-d700-47e6-b507-3b9b74942199" alt="Alt Text" width="300" height="200">
+<img src="https://github.com/user-attachments/assets/29198064-201a-46fb-8da5-910b6982866b" alt="Alt Text" width="300" height="200" style="transform: rotate(90deg);>
+<img src="https://github.com/user-attachments/assets/74a22163-d700-47e6-b507-3b9b74942199" alt="Alt Text" width="300" height="200" style="transform: rotate(90deg);>
 
 
 ## Onderzoekje naar wat er al is
