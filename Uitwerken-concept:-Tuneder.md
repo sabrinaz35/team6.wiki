@@ -60,7 +60,7 @@ Wij vonden dit een handige API omdat er gelijk ook bij staat wat de populariteit
 
 ## Lo-fi wireframes 
 
-<img width="622" height="200" alt="Screenshot 2025-03-02 at 08 54 10" src="https://github.com/user-attachments/assets/e3e04f9d-43d3-4289-8271-80c18c1a2a98" />
+<img width="622"  alt="Screenshot 2025-03-02 at 08 54 10" src="https://github.com/user-attachments/assets/e3e04f9d-43d3-4289-8271-80c18c1a2a98" />
 
 Op basis van ons idee hebben wij een aantal lo-fi schermen gemaakt, waarin ook meteen de flow te zien is. Zoals je ziet begin je eerst bij een startscherm waar je verschillende mogelijkheden krijgt om alvast iets op te zoeken en algemene informatie over de hypes die week.
 
