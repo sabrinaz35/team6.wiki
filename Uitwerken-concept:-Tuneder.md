@@ -20,6 +20,8 @@ Ons idee is om een Tuneder app te maken waarbij de gebruiker op basis van hun vo
 
 Als het ook mogelijk is dan willen wij ook een functie toevoegen waarbij ze ook de concerten kunnen zien van de artiesten in de buurt.
 
+(Voor de gedetailleerde werking die het kopje lo-fi schermen)
+
 ## Gebruikerseisen
 We hebben vanuit de jobstories een aantal gebruikerseisen die wij vinden dat belangrijk zijn om terug te laten komen in onze app/site
 * De gebruiker zou graag de gevonden artiesten willen opslaan, om ze zo makkelijker terug te kunnen vinden.
@@ -51,9 +53,22 @@ Inzichten:
 
 
 ## Onderzoek API Spotify
+We hebben ook een research gedaan naar of er een API van spotify is die wij mogelijk zouden kunnen gebruiken.
+ [link]
+Wij vonden dit een handige API omdat er gelijk ook bij staat wat de populariteit van de artiest is en dit is voor ons idee relevant. Daarnaast is het bij deze API ook mogelijk om een stukje/hun bekendste nummer te zien/luisteren. Dit kunnen wij dan ook goed meenemen in ons design om de gebruiker een voorproefje te geven van de stijl van de artiest.
 
 
 ## Lo-fi wireframes 
+
+<img width="622" height="200" alt="Screenshot 2025-03-02 at 08 54 10" src="https://github.com/user-attachments/assets/e3e04f9d-43d3-4289-8271-80c18c1a2a98" />
+
+Op basis van ons idee hebben wij een aantal lo-fi schermen gemaakt, waarin ook meteen de flow te zien is. Zoals je ziet begin je eerst bij een startscherm waar je verschillende mogelijkheden krijgt om alvast iets op te zoeken en algemene informatie over de hypes die week.
+
+Daarna kom je eigenlijk al in een schermen reeks terecht waar je allemaal verschillende vragen krijgt over wie je bent en wordt er al een voor selectie gemaakt naar wat uiteindelijk de genre zal zijn wat nu op dit moment bij je past.
+
+Zodra je die aantal vragen hebt ingevuld kom je op een swipe scherm, waarbij je door middel van een liedje kan luisteren of deze artiest bij je past en zou je naar rechts kunnen swipen, waarbij de artiest in je favorieten/of in een ander mapje terecht komt. Om uiteindelijk al je favorieten te zien moet je inloggen, dus daar hebben we onderin de afbeelding een aantal schermen voor gemaakt.
+
+1x een popup scherm die tevoorschijn komt als de gebruiker tijdens het swipen eentje liked. En een scherm wat tevoorschijn komt als je op de account button rechts bovenin klikt.
 
 
 ## Look en feel 
