@@ -7,33 +7,33 @@ Ik heb deze weken het meeste moeite gehad met het code schrijven in de server wa
 Ik heb mij tijdens deze eerste weken bezig gehouden met het onderzoek doen naar of er iets al bestaat binnen ons idee en of wij daar wat van kunnen gebruiken of juist inspiratie uit kunnen halen. 
 
 
-**Gebruikersbelangen**
-Brengt wensen en behoeften van gebruikers door middel van onderzoek in kaart
+**_Gebruikersbelangen**_
+_Brengt wensen en behoeften van gebruikers door middel van onderzoek in kaart_
 
-**Technische analyse**
-Analyseert technische mogelijkheden die toepasbaar zijn in het ontwerpproces
+_**Technische analyse**_
+_Analyseert technische mogelijkheden die toepasbaar zijn in het ontwerpproces_
 
 Ik heb een analyse gedaan naar de mogelijk bestaande apps/sites wat overeen zou kunnen komen met ons idee.
 
 
 ### Conceptualiseren en verbeelden
-**Conceptontwikkeling**
-Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem
-**Visueel communiceren**
-Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)
+_**Conceptontwikkeling**_
+_Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
+_**Visueel communiceren**_
+_Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)_
 
-**Stijlgids**
-Ontwikkelt een stijlgids die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc).
-**Interactie ontwerp**
-Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkheid van het ontwerp waarborgen
+_**Stijlgids**_
+_Ontwikkelt een stijlgids die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc)._
+_**Interactie ontwerp**_
+_Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkheid van het ontwerp waarborgen_
 
 
 ### 3 Prototypen
-**Prototypeontwikkeling**
-Ontwikkelt functionele en gebruiksvriendelijke prototypes die het concept volledig demonstreren
+_**Prototypeontwikkeling**_
+_Ontwikkelt functionele en gebruiksvriendelijke prototypes die het concept volledig demonstreren_
 
-**Documentatie**
-Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling
+_**Documentatie**_
+_Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling_
 
 
 
