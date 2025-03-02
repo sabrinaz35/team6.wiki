@@ -35,8 +35,10 @@ We hebben vanuit de jobstories een aantal gebruikerseisen die wij vinden dat bel
 ## Eventuele uitgewerkte functionaliteiten
 
 Na de brainstorm hebben we de nodige functionaliteiten bedacht.
-<img src="https://github.com/user-attachments/assets/29198064-201a-46fb-8da5-910b6982866b" alt="Alt Text" width="300" height="200" style="transform: rotate(90deg)">
-<img src="https://github.com/user-attachments/assets/74a22163-d700-47e6-b507-3b9b74942199" alt="Alt Text" width="300" height="200" style="transform: rotate(90deg)">
+
+<img width="300"  alt="Screenshot 2025-03-02 at 08 54 10" src="https://github.com/user-attachments/assets/76457215-1b64-4c9c-8aea-b02905f12e89" />
+
+<img width="300"  alt="Screenshot 2025-03-02 at 08 54 10" src="https://github.com/user-attachments/assets/9d8a3233-8355-44e3-ac52-4cd94b43792b" />
 
 
 ## Onderzoekje naar wat er al is
@@ -60,7 +62,7 @@ Wij vonden dit een handige API omdat er gelijk ook bij staat wat de populariteit
 
 ## Lo-fi wireframes 
 
-<img width="622"  alt="Screenshot 2025-03-02 at 08 54 10" src="https://github.com/user-attachments/assets/e3e04f9d-43d3-4289-8271-80c18c1a2a98" />
+<img width="500"  alt="Screenshot 2025-03-02 at 08 54 10" src="https://github.com/user-attachments/assets/e3e04f9d-43d3-4289-8271-80c18c1a2a98" />
 
 Op basis van ons idee hebben wij een aantal lo-fi schermen gemaakt, waarin ook meteen de flow te zien is. Zoals je ziet begin je eerst bij een startscherm waar je verschillende mogelijkheden krijgt om alvast iets op te zoeken en algemene informatie over de hypes die week.
 
@@ -72,4 +74,8 @@ Zodra je die aantal vragen hebt ingevuld kom je op een swipe scherm, waarbij je 
 
 
 ## Look en feel 
+Wij hebben een moodboard gemaakt om een beetje de look en de feel van ons app te laten zien.
+<img width="300" alt="Screenshot 2025-03-02 at 15 59 54" src="https://github.com/user-attachments/assets/ea2b38ba-3be6-404e-8eef-60098e2243d8" />
+<img width="300" alt="Screenshot 2025-03-02 at 15 59 59" src="https://github.com/user-attachments/assets/90b67d24-c2a4-4285-ac17-d85d8d2cac00" />
+
 
