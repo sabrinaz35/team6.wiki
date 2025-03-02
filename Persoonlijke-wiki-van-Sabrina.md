@@ -17,23 +17,10 @@ Ik heb een analyse gedaan naar de mogelijk bestaande apps/sites wat overeen zou 
 
 
 ### Conceptualiseren en verbeelden
-_**Conceptontwikkeling**_
-_Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem_
-_**Visueel communiceren**_
-_Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)_
 
-_**Stijlgids**_
-_Ontwikkelt een stijlgids die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc)._
-_**Interactie ontwerp**_
-_Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkheid van het ontwerp waarborgen_
 
 
 ### 3 Prototypen
-_**Prototypeontwikkeling**_
-_Ontwikkelt functionele en gebruiksvriendelijke prototypes die het concept volledig demonstreren_
-
-_**Documentatie**_
-_Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling_
 
 
 
