@@ -6,14 +6,9 @@ Ik heb deze weken het meeste moeite gehad met het code schrijven in de server wa
 ### Oriënteren en begrijpen
 Ik heb mij tijdens deze eerste weken bezig gehouden met het onderzoek doen naar of er iets al bestaat binnen ons idee en of wij daar wat van kunnen gebruiken of juist inspiratie uit kunnen halen. 
 
+Ik heb een analyse gedaan naar de mogelijk bestaande apps/sites wat overeen zou kunnen komen met ons idee, daarbij kwam ik eigenlijk alleen sites tegen waar de artiesten zich konden gaan aanmelden om kleine optredens te doen.
 
-**_Gebruikersbelangen**_
-_Brengt wensen en behoeften van gebruikers door middel van onderzoek in kaart_
-
-_**Technische analyse**_
-_Analyseert technische mogelijkheden die toepasbaar zijn in het ontwerpproces_
-
-Ik heb een analyse gedaan naar de mogelijk bestaande apps/sites wat overeen zou kunnen komen met ons idee.
+Voor de technische analyse ben ik de opdrachten die wij als huiswerk op kregen gaan maken, ik merkte dat ik wel veelste snel wilde om alles te doen en onder de knie te krijgen, maar dat hij bij mij juist van belang is om het stapsgewijs te doen. 
 
 
 ### Conceptualiseren en verbeelden
