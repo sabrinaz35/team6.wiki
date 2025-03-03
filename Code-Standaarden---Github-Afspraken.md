@@ -7,13 +7,13 @@ Website in het Nederlands, functies en variabelen ook in het Nederlands
 elk nieuw woord met een hoofdletter: nieuwWoord
 
 ### Commentaar
-achter de regel, ernaast
+erboven
 
 ###  Wel of geen ;
-wel!
+geen
 
 ### Gebruik van arrow functions
-Geen arrow functions
+Geen arrow functions, in de backend wel
 
 
 # Github
