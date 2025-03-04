@@ -55,8 +55,7 @@ Inzichten:
 
 
 ## Onderzoek API Spotify
-We hebben ook een research gedaan naar of er een API van spotify is die wij mogelijk zouden kunnen gebruiken.
- [link]
+We hebben ook een research gedaan naar of er een API van spotify is die wij mogelijk zouden kunnen gebruiken. [Spotify API](https://developer.spotify.com/documentation/web-api)
 Wij vonden dit een handige API omdat er gelijk ook bij staat wat de populariteit van de artiest is en dit is voor ons idee relevant. Daarnaast is het bij deze API ook mogelijk om een stukje/hun bekendste nummer te zien/luisteren. Dit kunnen wij dan ook goed meenemen in ons design om de gebruiker een voorproefje te geven van de stijl van de artiest.
 
 
