@@ -12,8 +12,13 @@ Voor de technische analyse ben ik de opdrachten die wij als huiswerk op kregen g
 
 
 ### Conceptualiseren en verbeelden
+Dit heb ik laten zien door de lo-fi een beetje om te toveren naar me-fi schermen, ik heb daarbij mee geholpen en daarbij een aantal ideeën proberen te verbeelden. Zoals het scherm hieronder:
 
+<img width="224" alt="Screenshot 2025-03-04 at 09 36 31" src="https://github.com/user-attachments/assets/4ce7e1c8-eec1-4649-817a-1fed90193ea1" />
 
+Het is nog niet het definitieve scherm, maar we hebben een begin in het design gemaakt.
+
+## week 4
 
 ### 3 Prototypen
 
