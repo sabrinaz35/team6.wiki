@@ -22,6 +22,11 @@ Het is nog niet het definitieve scherm, maar we hebben een begin in het design g
 
 ### 3 Prototypen
 
+## Samen ontwerpen
 
+**Hulp vragen**
+In het begin van deze week had ik ontzettend veel moeite met het begrijpen van de connectie tussen mongo database en daar dan bijvoorbeeld inlog gegevens uit op te halen. Daarom heb ik hulp gevraagd aan Ivo en die heeft mij geholpen, omdat ik er samen met chatGpt al helemaal niet uitkwam. Nu ben ik op een punt dat ik het wel veel beter begrijp dan daarvoor.
+
+Ook bij het toevoegen van deze functies aan ons project hebben Maja en ik samen contact gehad en er waren wat fouten waarbij wij elkaar hebben geholpen om deze fouten op te lossen. Een van de fouten was dat de account aanmaak gegevens helemaal niet naar de database werden gestuurd, een gegeven als undefined terug gegeven werd aan de gebruiker. Wij hebben daarbij echt samen naar het probleem gekeken en zijn wij samen tot een oplossing gekomen.
 
 
