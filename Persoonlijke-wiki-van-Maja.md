@@ -7,6 +7,10 @@ Brengt wensen en behoeften van gebruikers door middel van onderzoek in kaart
 ## Technische analyse
 Analyseert technische mogelijkheden die toepasbaar zijn in het ontwerpproces
 
+Om te kijken hoe we de API kunnen gebruiken in ons project, om op basis van zelf ingestelde voorkeuren een selectie van muzikanten te krijgen, heb ik gekeken naar de spotify API, en daarvoor een "App" aangemaakt voor ons project. Ik heb de tutorials gevolgd, en het is mij uiteindelijk gelukt om artist data op te vragen via de terminal.
+<img width="559" alt="Screenshot 2025-03-04 at 12 31 51" src="https://github.com/user-attachments/assets/8635a65c-a438-4abd-86f6-24e26b0adf80" />
+Dus het is mogelijk om deze data ook in onze server op te vragen en te gebruiken om naar voorkeuren te zoeken. 
+
 # 2. Conceptualiseren & verbeelden
 
 ## Conceptontwikkeling
@@ -14,6 +18,8 @@ Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem
 
 ## Visueel communiceren
 Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)
+
+Na enig overleg hebben wij ons concept veranderd van Tuneder naar "Little Artist Machine", waarbij meer ruimte voor creatieve vormgeving bestaat. We besloten samen om onze website in het thema van een "machine" te bouwen, en hiervoor heb ik visueel onderzoek gedaan door nog een moodboard te maken. Op basis daarvan heb ik ook een aantal Me-Fi schermen gemaakt, die de visie van een op een machine lijkende website wat meer in kaart brengen. Deze gaan wij nog verder aanpassen en dingen toevoegen om een leuke gebruikerservaring te creëren.
 
 ## Stijlgids
 Ontwikkelt een stijlgids die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc).
@@ -26,6 +32,8 @@ Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkhe
 ## Prototypeontwikkeling
 
 Ontwikkelt functionele en gebruiksvriendelijke prototypes die het concept volledig demonstreren
+
+Voor het prototyperen heb ik in het begin van het project de eerste opzet van de webserver gemaakt. Vervolgens heb ik met Sabrina samengewerkt aan het accountcreatie- en inlogscherm, waarbij ik vooral bezig was met troubleshooten van connectieproblemen met de routes en de database. 
 
 ## Documentatie
 Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling
