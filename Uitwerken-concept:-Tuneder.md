@@ -58,6 +58,8 @@ Inzichten:
 We hebben ook een research gedaan naar of er een API van spotify is die wij mogelijk zouden kunnen gebruiken. [Spotify API](https://developer.spotify.com/documentation/web-api)
 Wij vonden dit een handige API omdat er gelijk ook bij staat wat de populariteit van de artiest is en dit is voor ons idee relevant. Daarnaast is het bij deze API ook mogelijk om een stukje/hun bekendste nummer te zien/luisteren. Dit kunnen wij dan ook goed meenemen in ons design om de gebruiker een voorproefje te geven van de stijl van de artiest.
 
+## Onderzoek naar API Spotify en Moods
+Muziek uitzoeken op basis van iemand's mood en Spotify's API is al eerder gedaan, deze applicatie heet [](https://mohithsubbarao.medium.com/moodtape-using-spotify-api-to-create-mood-generated-playlists-6e1244c70892). 
 
 ## Lo-fi wireframes 
 
