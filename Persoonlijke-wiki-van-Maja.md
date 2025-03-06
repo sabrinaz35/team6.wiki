@@ -8,7 +8,8 @@ Brengt wensen en behoeften van gebruikers door middel van onderzoek in kaart
 Analyseert technische mogelijkheden die toepasbaar zijn in het ontwerpproces
 
 Om te kijken hoe we de API kunnen gebruiken in ons project, om op basis van zelf ingestelde voorkeuren een selectie van muzikanten te krijgen, heb ik gekeken naar de spotify API, en daarvoor een "App" aangemaakt voor ons project. Ik heb de tutorials gevolgd, en het is mij uiteindelijk gelukt om artist data op te vragen via de terminal.
-<img width="559" alt="Screenshot 2025-03-04 at 12 31 51" src="https://github.com/user-attachments/assets/8635a65c-a438-4abd-86f6-24e26b0adf80" />
+<img width="559" alt="Screenshot 2025-03-04 at 12 31 51" src="https://github.com/user-attachments/assets/8635a65c-a438-4abd-86f6-24e26b0adf80" /> \
+
 Dus het is mogelijk om deze data ook in onze server op te vragen en te gebruiken om naar voorkeuren te zoeken. 
 
 # 2. Conceptualiseren & verbeelden
@@ -22,13 +23,13 @@ Visualiseert ideeën effectief om interactie en gebruikerservaring over te breng
 Na enig overleg hebben wij ons concept veranderd van Tuneder naar "Little Artist Machine", waarbij meer ruimte voor creatieve vormgeving bestaat. We besloten samen om onze website in het thema van een "machine" te bouwen, en hiervoor heb ik visueel onderzoek gedaan door nog een moodboard te maken. Op basis daarvan heb ik ook een aantal Me-Fi schermen gemaakt, die de visie van een op een machine lijkende website wat meer in kaart brengen. Deze gaan wij nog verder aanpassen en dingen toevoegen om een leuke gebruikerservaring te creëren.
 
 Moodboard: 
-![Moodboard 2 0 machines](https://github.com/user-attachments/assets/91eaeece-3319-4d65-ab64-6b74aed590c6)
+![Moodboard 2 0 machines](https://github.com/user-attachments/assets/91eaeece-3319-4d65-ab64-6b74aed590c6) \
 
 Idee om draaiende tandwielen toe te voegen:
-<img width="368" alt="Screenshot 2025-03-06 at 15 59 48" src="https://github.com/user-attachments/assets/9baae76d-7fc8-4fb7-b1a1-c83afa80a9bb" />
+<img width="368" alt="Screenshot 2025-03-06 at 15 59 48" src="https://github.com/user-attachments/assets/9baae76d-7fc8-4fb7-b1a1-c83afa80a9bb" /> \
 
 Idee voor een "game" geinspireerde start pagina
-<img width="711" alt="Screenshot 2025-03-06 at 16 00 48" src="https://github.com/user-attachments/assets/d3c9d5da-b87c-41ee-a994-2dcb69bfe434" />
+<img width="711" alt="Screenshot 2025-03-06 at 16 00 48" src="https://github.com/user-attachments/assets/d3c9d5da-b87c-41ee-a994-2dcb69bfe434" /> \
 
 
 
