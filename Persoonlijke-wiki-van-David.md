@@ -1,39 +1,39 @@
-# Orienteren en Begrijpen
+# 1. Orienteren en Begrijpen
 ## Gebruikersbelangen
 
 ## Technische analyse
 
-# Verbeelden en Conceptualiseren
+# 2. Verbeelden en Conceptualiseren
 ## Conceptontwikkeling
 
 ## Visueel communiceren
 
 ## Stijlgids
 
-# Prototype
+# 3. Prototype
 ## Prototypeontwikkeling
 
 ## Documentatie
 
-# Evalueren
+# 4. Evalueren
 ## Productfeedback
 
-# Samen ontwerpen
+# 5. Samen ontwerpen
 ##Feedback op teamrol
 
 ## Hulp vragen
 
-# Georganiseerd ontwerpen
+# 6.1 Georganiseerd ontwerpen
 ## Projectplanning
 
 ## Verslaggeving
 
-# Professioneel ontwerpen
+# 6.2 Professioneel ontwerpen
 ## Zelfreflectie
 
 ## Verantwoordelijkheid nemen
 
 ## Presenteren
 
-# Vakkundig ontwerpen
+# 8. Vakkundig ontwerpen
 ## Standaarden
