@@ -58,8 +58,10 @@ Inzichten:
 We hebben ook een research gedaan naar of er een API van spotify is die wij mogelijk zouden kunnen gebruiken. [Spotify API](https://developer.spotify.com/documentation/web-api)
 Wij vonden dit een handige API omdat er gelijk ook bij staat wat de populariteit van de artiest is en dit is voor ons idee relevant. Daarnaast is het bij deze API ook mogelijk om een stukje/hun bekendste nummer te zien/luisteren. Dit kunnen wij dan ook goed meenemen in ons design om de gebruiker een voorproefje te geven van de stijl van de artiest.
 
-## Onderzoek naar API Spotify en Moods
-Muziek uitzoeken op basis van iemand's mood en Spotify's API is al eerder gedaan, deze applicatie heet [](https://mohithsubbarao.medium.com/moodtape-using-spotify-api-to-create-mood-generated-playlists-6e1244c70892). 
+## Onderzoek naar gebruik van API voor sortering
+Muziek uitzoeken op basis van iemand's mood en Spotify's API is al eerder gedaan, deze applicatie heet [Moodtape](https://mohithsubbarao.medium.com/moodtape-using-spotify-api-to-create-mood-generated-playlists-6e1244c70892). Zo zouden wij zijn techniek compleet kunnen overnemen, aangezien hij alles volledig heeft gedocumenteerd, maar is het voor ons vooral belangrijk om te kijken naar stukjes die wij kunnen overnemen. Om dit na te maken is kennis van Python nodig, we moeten dus nog kijken of wij dit willen doen.
+
+Via de API van Spotify kan de gebruiker gemakkelijk zoeken naar Genres. Zie [link](https://developer.spotify.com/documentation/web-api/reference/get-recommendation-genres). Dit kunnen wij gebruiken om een gerichtere selectie te maken van liedjes voor de gebruiker
 
 ## Lo-fi wireframes 
 
