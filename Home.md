@@ -4,7 +4,7 @@ Welcome to the team6 wiki!
 Ons team bestaat uit:
 * Maks Breijer
 * David Jenniskens
-* Maja Wendeling
+* Maja Wendelin
 * Sabrina Zuurbier
 
 ## Taken week 4
