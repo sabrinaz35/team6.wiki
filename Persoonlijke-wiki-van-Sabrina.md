@@ -16,25 +16,25 @@ Dit heb ik laten zien door de lo-fi een beetje om te toveren naar me-fi schermen
 
 <img width="224" alt="Screenshot 2025-03-04 at 09 36 31" src="https://github.com/user-attachments/assets/4ce7e1c8-eec1-4649-817a-1fed90193ea1" />
 
-Het is nog niet het definitieve scherm, maar we hebben een begin in het design gemaakt.
-
-## week 4
-
-### 3 Prototypen
-
-### Samen ontwerpen
-
-**Hulp vragen**
-In het begin van deze week had ik ontzettend veel moeite met het begrijpen van de connectie tussen mongo database en daar dan bijvoorbeeld inlog gegevens uit op te halen. Daarom heb ik hulp gevraagd aan Ivo en die heeft mij geholpen, omdat ik er samen met chatGpt al helemaal niet uitkwam. Nu ben ik op een punt dat ik het wel veel beter begrijp dan daarvoor.
-
-Ook bij het toevoegen van deze functies aan ons project hebben Maja en ik samen contact gehad en er waren wat fouten waarbij wij elkaar hebben geholpen om deze fouten op te lossen. Een van de fouten was dat de account aanmaak gegevens helemaal niet naar de database werden gestuurd, een gegeven als undefined terug gegeven werd aan de gebruiker. Wij hebben daarbij echt samen naar het probleem gekeken en zijn wij samen tot een oplossing gekomen.
-
-### Conceptualiseren en verbeelden
+Het is nog niet het definitieve scherm, maar we hebben een begin in het design gemaakt. Ik heb hierbij rekening gehouden met de stijlgids die gemaakt is door Maks.
 
 Ook heb ik deze week een beetje het scherm voor het swipen een beetje gevisualiseerd waarvan het een van de mogelijkheden zou kunnen zijn voor onze site.
 
 <img width="300" alt="Screenshot 2025-03-06 at 11 56 09" src="https://github.com/user-attachments/assets/90b6006c-a59e-4a0d-acfa-10c68c171c95" />
 Zelf ben ik het nog niet helemaal over de kleuren eens, maar het is een opzet.
+
+## week 4
+
+### Prototypen en uitwerken
+
+### Samen ontwerpen
+In het begin van deze week had ik ontzettend veel moeite met het begrijpen van de connectie tussen mongo database en daar dan bijvoorbeeld inlog gegevens uit op te halen. Daarom heb ik hulp gevraagd aan Ivo en die heeft mij geholpen, omdat ik er samen met chatGpt al helemaal niet uitkwam. Nu ben ik op een punt dat ik het wel veel beter begrijp dan daarvoor.
+
+Ook bij het toevoegen van deze functies aan ons project hebben Maja en ik samen contact gehad en er waren wat fouten waarbij wij elkaar hebben geholpen om deze fouten op te lossen. Een van de fouten was dat de account aanmaak gegevens helemaal niet naar de database werden gestuurd, een gegeven als undefined terug gegeven werd aan de gebruiker. Wij hebben daarbij echt samen naar het probleem gekeken en zijn wij samen tot een oplossing gekomen.
+
+
+
+
 
 
 
