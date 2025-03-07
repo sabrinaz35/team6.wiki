@@ -85,6 +85,7 @@ Wij hebben een moodboard gemaakt om een beetje de look en de feel van ons app te
 In onze site maken wij gebruik van de xss module, waarbij de gegevens die door een gebruiker ingevuld worden eerst worden gecontroleerd en daarna worden opgeslagen. 
 Daarnaast maken wij gebruik van een bcrypt, dit zorgt ervoor dat de wachtwoorden als hash worden opgeslagen in onze database en niet voor iedereen "makkelijk" te verkrijgen is.
 
+Wij maken bewust gebruik van de inlog/account aanmaak schermen. Ondanks dat onze site bedoelt is om steeds opnieuw andere kleine artiesten te vinden, heeft de gebruiker ook de behoefte om de verschillende artiesten op te kunnen slaan om deze later terug te vinden. Dit kunnen zij dan doen door eerst een account aan te maken en in te loggen. Voor het inloggen maken wij alleen gebruik van een gebruikersnaam, e-mail en wachtwoord, want meer gegevens hebben wij simpelweg daar niet voor nodig. En houden wij het inloggen ook zo simpel mogelijk voor de gebruiker.
 
 
 
