@@ -63,6 +63,8 @@ Muziek uitzoeken op basis van iemand's mood en Spotify's API is al eerder gedaan
 
 Via de API van Spotify kan de gebruiker gemakkelijk zoeken naar Genres. Zie [link](https://developer.spotify.com/documentation/web-api/reference/get-recommendation-genres). Dit kunnen wij gebruiken om een gerichtere selectie te maken van liedjes voor de gebruiker
 
+Daarnaast zijn wij van plan een scherm toe te voegen met eventuela hardlopende hits en/of nieuwste releases. Nu geven ze aan dat er geen mogelijkheid is om op datum/release te sorteren. Maar toch heeft iemand dit voor elkaar gekregen en de code is via [deze link](https://community.spotify.com/t5/Spotify-for-Developers/Add-sorting-to-the-Web-API/td-p/6088122) te vinden. 
+
 ## Lo-fi wireframes 
 
 <img width="500"  alt="Screenshot 2025-03-02 at 08 54 10" src="https://github.com/user-attachments/assets/e3e04f9d-43d3-4289-8271-80c18c1a2a98" />
