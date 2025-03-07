@@ -81,4 +81,10 @@ Wij hebben een moodboard gemaakt om een beetje de look en de feel van ons app te
 <img width="300" alt="Screenshot 2025-03-02 at 15 59 54" src="https://github.com/user-attachments/assets/ea2b38ba-3be6-404e-8eef-60098e2243d8" />
 <img width="300" alt="Screenshot 2025-03-02 at 15 59 59" src="https://github.com/user-attachments/assets/90b67d24-c2a4-4285-ac17-d85d8d2cac00" />
 
+## Veiligheid 
+In onze site maken wij gebruik van de xss module, waarbij de gegevens die door een gebruiker ingevuld worden eerst worden gecontroleerd en daarna worden opgeslagen. 
+Daarnaast maken wij gebruik van een bcrypt, dit zorgt ervoor dat de wachtwoorden als hash worden opgeslagen in onze database en niet voor iedereen "makkelijk" te verkrijgen is.
+
+
+
 
