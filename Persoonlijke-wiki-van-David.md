@@ -26,5 +26,5 @@ Ik focus me deze week op het maken van de HiFi schermen. Tijdens het ontwerpen v
 
 Er waren al twee logo's gemaakt voor onze website, maar aangezien er tekst in stond en ik het te gedetailleerd/klein vond heb ik een extra logo gemaakt (die we nu ook gaan gebruiken).
 We begonnen met:
-<img width:"500" alt="Logo van jukebox" src="https://github.com/user-attachments/assets/902b54da-3d89-4ce4-84f1-a6c58f609393"
+
 
