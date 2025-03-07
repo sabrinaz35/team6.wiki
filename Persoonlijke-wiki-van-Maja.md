@@ -49,10 +49,19 @@ Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkhe
 
 Ontwikkelt functionele en gebruiksvriendelijke prototypes die het concept volledig demonstreren
 
-Voor het prototyperen heb ik in het begin van het project de eerste opzet van de webserver gemaakt. Vervolgens heb ik met Sabrina samengewerkt aan het accountcreatie- en inlogscherm, waarbij ik vooral bezig was met troubleshooten van connectieproblemen met de routes en de database. 
+Voor het prototyperen heb ik in het begin van het project de eerste opzet van de webserver gemaakt. Vervolgens heb ik met Sabrina samengewerkt aan het accountcreatie- en inlogscherm, waarbij ik vooral bezig was met troubleshooten van connectieproblemen met de routes en de database.
+
+Daarnaast heb ik me bezig gehouden met het aaspreken van de Spotify API. Ik had tijdens mijn onderzoek naar de APIs de API al kunnen aanspreken via de terminal, maar dit wou ik nu ook toepassen in de code. Alleen liep ik hier tegen heel veel problemen aan, want de Spotify API heeft een access token nodig, die elk uur opnieuw aangevraagd moet worden. Dus het was niet zo makkelijk als gewoon een fetch function aan te maken.
+
+Op de Spotify for Developers website staan er wel stukjes code die je kan gebruiken om de code aan te vragen, maar in deze code zaten fouten, zoals het twee keer aanmaken van een variable en het gebruik van de dependency "request". 
+Ik heb eerst zelf heel lang geprobeerd om de code aan te passen, zodat hij zou werken, maar ik liep steeds tegen andere dingen aan. Het was ook moeilijke code, dus ook de uitleg die ik online kon vinden, kon ik moeilijk toepassen omdat ik bij sommige stukjes van de code niet precies wist wat ze deden. 
+
+Uiteindelijk heb ik toch ChatGPT gevraagd, en daardoor wel een stuk code gekregen die werkte. Het grootste verschil is, dat de functie nu een async functie is. Dit had ik waarschijnlijk zelf nog kunnen weten, maar ik ging er ook vanuit dat de code op de spotify website gewoon zou werken zonder dat ik hem zo zeer zou moeten aanpassen. Maar andere stukjes had ik zelf niet kunnen veranderen. Het werkt nu (tenminste voor het aanvragen van de data van een specifieke kunstenaar) en ik snap de code ongeveer voor de helft, en ik denk niet dat ik binnen de gegeven tijd verder dan dat had kunnen komen.
+
 
 ## Documentatie
 Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling
+
 
 # 4. Evalueren
 
