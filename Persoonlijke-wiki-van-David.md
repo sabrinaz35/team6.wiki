@@ -10,7 +10,10 @@ Ik heb de LoFi schetsen gemaakt o.b.v. ons concept. Hierin heb ik gekeken naar a
 Om te begrijpen welke vragen we kunnen stellen aan de gebruiker heb ik gekeken naar of er al apps waren die Spotify's API gebruikten. 
 
 Ook heb ik tijdens het ontwerpen van de HiFi wireframes gekeken naar hoe andere websites die "embeded playlists" van Spotify hebben verwerkt in hun code. Dit blijkt dus blijkbaar erg makkelijk te zijn, aangezien Spotify een _embed_ functie in hun app heeft. zie screenshot.
-<img width="300" alt="Screenshot 2025-03-07 at 12 16 49" src="https://github.com/user-attachments/assets/d9c7cfdb-25fb-4cce-b447-fcf28cbf4a4c" />
+
+***
+
+<img width="500" alt="Screenshot 2025-03-07 at 12 16 49" src="https://github.com/user-attachments/assets/d9c7cfdb-25fb-4cce-b447-fcf28cbf4a4c" />
 
 
 ## Verbeelden en Visualiseren
