@@ -11,13 +11,11 @@ Voor de technische analyse ben ik de opdrachten die wij als huiswerk op kregen g
 ### Conceptualiseren en verbeelden
 Dit heb ik laten zien door de lo-fi een beetje om te toveren naar me-fi schermen, ik heb daarbij mee geholpen en daarbij een aantal ideeën proberen te verbeelden. Zoals het scherm hieronder:
 
-<img width="224" alt="Screenshot 2025-03-04 at 09 36 31" src="https://github.com/user-attachments/assets/4ce7e1c8-eec1-4649-817a-1fed90193ea1" />
+<img width="200" alt="Screenshot 2025-03-04 at 09 36 31" src="https://github.com/user-attachments/assets/4ce7e1c8-eec1-4649-817a-1fed90193ea1" />
+<img width="200" alt="Screenshot 2025-03-06 at 11 56 09" src="https://github.com/user-attachments/assets/90b6006c-a59e-4a0d-acfa-10c68c171c95" />
 
 Het is nog niet het definitieve scherm, maar we hebben een begin in het design gemaakt. Ik heb hierbij rekening gehouden met de stijlgids die gemaakt is door Maks. Ook heb ik deze week een beetje het scherm voor het swipen een beetje gevisualiseerd waarvan het een van de mogelijkheden zou kunnen zijn voor onze site.
 
-<img width="300" alt="Screenshot 2025-03-06 at 11 56 09" src="https://github.com/user-attachments/assets/90b6006c-a59e-4a0d-acfa-10c68c171c95" />
-
-Zelf ben ik het nog niet helemaal over de kleuren eens, maar het is een opzet.
 
 **_Welke belangen van de eindgebruiker heb je verwerkt in het concept?_**
 Ook ben ik deze week bezig geweest met een van de gebruikerseisen toepassen in onze site en dat is het toevoegen van de mogelijkheid om in te loggen en een account aan te maken. Uiteindelijk willen wij in de account de favorieten van de gebruiker kunnen opslaan en heb ik daar een start voor gemaakt, door het inloggen/account aanmaken gereed te maken. 
@@ -32,9 +30,12 @@ Deze week heb ik mij verdiept in het toepassen en gebruik van xss om de gegeven 
 Deze heb ik gevalideerd door het te testen in een terminal door een aantal gebruikers toe te voegen. Er stond op een gegeven moment ook een stuk code in het [voorbeeld](https://github.com/dcodeIO/bcrypt.js) en daar stond een string met "B4c0/\/" erin. Nu had ik even een moment genomen om te testen of hier een andere bcrypt uit zo komen, en dat was wel het geval, alleen kon ik deze later lastig ophalen omdat het een string was en het niet makkelijk kon vergelijken van de wachtwoorden met het inloggen. 
 
 ### Samen ontwerpen
+_**Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?**_
 In het begin van deze week had ik ontzettend veel moeite met het begrijpen van de connectie tussen mongo database en daar dan bijvoorbeeld inlog gegevens uit op te halen. Daarom heb ik hulp gevraagd aan Ivo en die heeft mij geholpen, omdat ik er samen met chatGpt al helemaal niet uitkwam. Nu ben ik op een punt dat ik het wel veel beter begrijp dan daarvoor.
 
 Ook bij het toevoegen van deze functies aan ons project hebben Maja en ik samen contact gehad en er waren wat fouten waarbij wij elkaar hebben geholpen om deze fouten op te lossen. Een van de fouten was dat de account aanmaak gegevens helemaal niet naar de database werden gestuurd, een gegeven als undefined terug gegeven werd aan de gebruiker. Wij hebben daarbij echt samen naar het probleem gekeken en zijn wij samen tot een oplossing gekomen.
+
+Soms loop ik simpelweg tegen dingen aan waarbij ik dan zo een tunnelvisie krijg en niet goed kan zien waar het probleem ligt. Op dat soort momenten is het bij mij van belang om gewoon om hulp te vragen. 
 
 
 ## Week 5
