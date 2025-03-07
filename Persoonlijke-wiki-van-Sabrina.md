@@ -24,7 +24,7 @@ Ook ben ik deze week bezig geweest met een van de gebruikerseisen toepassen in o
 
 ### Orienteren en begrijpen
 **_In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?_**
-Deze week heb ik mij verdiept in het toepassen en gebruik van xss om de gegeven data van de gebruiker zo veilig mogelijk over te laten brengen naar de database en het toepassen en gebruik van Bcrypt in de code. Dit heeft er voor gezorgt dat de wachtwoorden niet te zien zijn in de database, maar door de gebruiker aangemaakte wachtwoorden wel gebruikt kan worden.
+Deze week heb ik mij verdiept in het toepassen en gebruik van xss om de gegeven data van de gebruiker zo veilig mogelijk over te laten brengen naar de database en het toepassen en gebruik van Bcrypt in de code. Dit heeft er voor gezorgd dat de wachtwoorden niet te zien zijn in de database, maar door de gebruiker aangemaakte wachtwoorden wel gebruikt kan worden. Ik had per ongeluk eerder tijdens het schrijven van de code van het inloggen zelf ook al bcrypt erin staan, maar ik wist niet wat dat was, dus had ik het weg gehaald. Nu uiteindelijk heb ik het toch weer toegevoegd en weet ik ook wat het doet.
 
 **_Hoe heb je ze gevalideerd?_**
 Deze heb ik gevalideerd door het te testen in een terminal door een aantal gebruikers toe te voegen. Er stond op een gegeven moment ook een stuk code in het [voorbeeld](https://github.com/dcodeIO/bcrypt.js) en daar stond een string met "B4c0/\/" erin. Nu had ik even een moment genomen om te testen of hier een andere bcrypt uit zo komen, en dat was wel het geval, alleen kon ik deze later lastig ophalen omdat het een string was en het niet makkelijk kon vergelijken van de wachtwoorden met het inloggen. 
