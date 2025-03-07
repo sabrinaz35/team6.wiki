@@ -26,9 +26,27 @@ Ook ben ik deze week bezig geweest met een van de gebruikerseisen toepassen in o
 **_In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?_**
 Deze week heb ik mij verdiept in het toepassen en gebruik van xss om de gegeven data van de gebruiker zo veilig mogelijk over te laten brengen naar de database en het toepassen en gebruik van Bcrypt in de code. Dit heeft er voor gezorgd dat de wachtwoorden niet te zien zijn in de database, maar door de gebruiker aangemaakte wachtwoorden wel gebruikt kan worden. Ik had per ongeluk eerder tijdens het schrijven van de code van het inloggen zelf ook al bcrypt erin staan, maar ik wist niet wat dat was, dus had ik het weg gehaald. Nu uiteindelijk heb ik het toch weer toegevoegd en weet ik ook wat het doet.
 
+
 **_Hoe heb je ze gevalideerd?_**
 Deze heb ik gevalideerd door het te testen in een terminal door een aantal gebruikers toe te voegen. Er stond op een gegeven moment ook een stuk code in het [voorbeeld](https://github.com/dcodeIO/bcrypt.js) en daar stond een string met "B4c0/\/" erin. Nu had ik even een moment genomen om te testen of hier een andere bcrypt uit zo komen, en dat was wel het geval, alleen kon ik deze later lastig ophalen omdat het een string was en het niet makkelijk kon vergelijken van de wachtwoorden met het inloggen. 
 
+Hieronder is te zien dat ik dezelfde inlog gegevens heb gebruikt met een ander wachtwoord, en daar was wel in te zien dat de hash werkte ook met "B4c0/\/" code erin, maar voor mijzelf was dit niet overzichtelijk ook om te begrijpen.
+
+<img width="200" alt="Screenshot 2025-03-07 at 15 04 34" src="https://github.com/user-attachments/assets/f63e05f4-ec73-402c-b17b-85083fbdc072" />
+
+Dus heb ik dit aangepast naar req.body.password.
+Zoals hieronder:
+
+`    const hashedPassword = await bcrypt.hash(req.body.password, 10);
+
+    //Om daadwerkelijk een _ID te krijgen maak je een doc aan met daarin de gegevens, in dit geval haalt hij de gegevens op uit de form
+    const doc = { 
+        name: xss(req.body.name),            
+        emailadress: xss(req.body.email), 
+        //Xss is niet nodig voor de password omdat daar al de bcrypt voor gebruikt wordt
+        password: hashedPassword,
+      }`
+ 
 ### Samen ontwerpen
 _**Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?**_
 In het begin van deze week had ik ontzettend veel moeite met het begrijpen van de connectie tussen mongo database en daar dan bijvoorbeeld inlog gegevens uit op te halen. Daarom heb ik hulp gevraagd aan Ivo en die heeft mij geholpen, omdat ik er samen met chatGpt al helemaal niet uitkwam. Nu ben ik op een punt dat ik het wel veel beter begrijp dan daarvoor.
