@@ -13,7 +13,9 @@ Ook heb ik tijdens het ontwerpen van de HiFi wireframes gekeken naar hoe andere 
 
 ***
 <img width="500" alt="Screenshot 2025-03-07 at 12 16 49" src="https://github.com/user-attachments/assets/d9c7cfdb-25fb-4cce-b447-fcf28cbf4a4c" />
+
 ***
+
 
 Deze playlists kunnen we gebruiken bij de homepagina, maar ook bij pagina's van artiesten. Zo kunnen mensen rechtstreeks vanaf de website luisteren naar muziek van hun nieuw, ontdekte artiesten. 
 
