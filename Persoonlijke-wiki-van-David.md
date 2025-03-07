@@ -7,13 +7,23 @@ Ik heb de LoFi schetsen gemaakt o.b.v. ons concept. Hierin heb ik gekeken naar a
 
 # Week 4
 ## Oriënteren en Begrijpen
-Om te begrijpen welke vragen we kunnen stellen aan de gebruiker heb ik gekeken naar of er al apps waren die Spotify's API gebruikten. 
+Om te begrijpen welke vragen we kunnen stellen aan de gebruiker heb ik gekeken naar of er al apps waren die Spotify's API gebruikten. Zo kwam ik op de app [Moodtape](https://mohithsubbarao.medium.com/moodtape-using-spotify-api-to-create-mood-generated-playlists-6e1244c70892) en heb ik gekeken hoe zijn code werkt. Redelijk complex, aangezien hij Python gebruikt, maar misschien wel iets waar we wat mee kunnen. 
 
 Ook heb ik tijdens het ontwerpen van de HiFi wireframes gekeken naar hoe andere websites die "embeded playlists" van Spotify hebben verwerkt in hun code. Dit blijkt dus blijkbaar erg makkelijk te zijn, aangezien Spotify een _embed_ functie in hun app heeft. zie screenshot.
 
 ***
-
 <img width="500" alt="Screenshot 2025-03-07 at 12 16 49" src="https://github.com/user-attachments/assets/d9c7cfdb-25fb-4cce-b447-fcf28cbf4a4c" />
+***
 
+Deze playlists kunnen we gebruiken bij de homepagina, maar ook bij pagina's van artiesten. Zo kunnen mensen rechtstreeks vanaf de website luisteren naar muziek van hun nieuw, ontdekte artiesten. 
+
+Ook heb ik naar andere websites 
 
 ## Verbeelden en Visualiseren
+Ik focus me deze week op het maken van de HiFi schermen. Tijdens het ontwerpen van het startscherm hadden we eerst wat discussie over hoe de startpagina eruit zou moeten zien. Ik heb toen eerst naar andere websites gekeken en kwam tot de conclusie dat het startscherm niet meteen het scherm zou zijn waarmee je zou moeten zoeken. Als je op een kledingwebshop bent, heb je ook altijd een algemene index pagina. Dit idee heb ik aangedragen bij mijn teamgenoten en ze zijn ermee in akkoord gegaan. 
+
+Er waren al twee logo's gemaakt voor onze website, maar aangezien er tekst in stond en ik het te gedetailleerd/klein vond heb ik een extra logo gemaakt (die we nu ook gaan gebruiken).
+We begonnen met:
+![image](https://github.com/user-attachments/assets/902b54da-3d89-4ce4-84f1-a6c58f609393)
+<img width:"500" alt="Logo van jukebox" src
+
