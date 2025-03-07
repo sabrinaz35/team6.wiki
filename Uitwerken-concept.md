@@ -22,6 +22,9 @@ Als het ook mogelijk is dan willen wij ook een functie toevoegen waarbij ze ook 
 
 (Voor de gedetailleerde werking die het kopje lo-fi schermen)
 
+## Werking
+Je begint bij het startscherm en daar word je geleidt door een aantal vragen om de kunnen filteren tussen de verschillende schermen. Uiteindelijk kon je op een pagina terecht waar je als een soort tinder idee door de artiesten heen kan swipen en zo op kan slaan in je account. Daarbij kan je een snippet beluisteren van een van de bekendste nummers van de artiest en vind je zo nieuwe kleine artiesten.
+
 ## Gebruikerseisen
 We hebben vanuit de jobstories een aantal gebruikerseisen die wij vinden dat belangrijk zijn om terug te laten komen in onze app/site
 * De gebruiker zou graag de gevonden artiesten willen opslaan, om ze zo makkelijker terug te kunnen vinden.
