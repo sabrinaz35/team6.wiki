@@ -7,7 +7,41 @@ Ik heb de LoFi schetsen gemaakt o.b.v. ons concept. Hierin heb ik gekeken naar a
 
 # Week 4
 ## Oriënteren en Begrijpen
-Om te begrijpen welke vragen we kunnen stellen aan de gebruiker heb ik gekeken naar of er al apps waren die Spotify's API gebruikten. Zo kwam ik op de app [Moodtape](https://mohithsubbarao.medium.com/moodtape-using-spotify-api-to-create-mood-generated-playlists-6e1244c70892) en heb ik gekeken hoe zijn code werkt. Redelijk complex, aangezien hij Python gebruikt, maar misschien wel iets waar we wat mee kunnen. 
+Om te begrijpen welke vragen we kunnen stellen aan de gebruiker heb ik gekeken naar of er al apps waren die Spotify's API gebruikten. Zo kwam ik op de app [Moodtape](https://mohithsubbarao.medium.com/moodtape-using-spotify-api-to-create-mood-generated-playlists-6e1244c70892) en heb ik gekeken hoe zijn code werkt. Redelijk complex, aangezien hij Python gebruikt, maar misschien wel iets waar we wat mee kunnen. Daarom heb ik gekeken naar andere oplossingen en kwam tot een eigenlijk veel makkelijkere optie om de mood van de gebruiker te meten en te koppelen. Zo leek het me handig om een slider te gebruiken en dan de volgende JS code toe toepassen:
+<body>
+<h1>Hoe gelukkig ben je vandaag? 🌈</h1>
+
+<div class="moodbar-container">
+  <div class="emoji" id="emoji">😐</div>
+  <input type="range" min="0" max="100" value="50" id="moodbar">
+  <div class="score">Happiness Score: <span id="score">50</span>/100</div>
+</div>
+
+<script>
+  const slider = document.getElementById("moodbar");
+  const score = document.getElementById("score");
+  const emoji = document.getElementById("emoji");
+
+  slider.addEventListener("input", function () {
+    let value = slider.value;
+    score.textContent = value;
+
+    // Emoji positie laten bewegen
+    let percentage = value / 100;
+    emoji.style.left = `calc(${percentage * 100}% - 20px)`;
+
+    // Emoji veranderen bij score
+    if (value < 30) {
+      emoji.textContent = "☹️";
+    } else if (value < 70) {
+      emoji.textContent = "😐";
+    } else {
+      emoji.textContent = "😊";
+    }
+  });
+</script>
+</body>
+</html>
 
 Ook heb ik tijdens het ontwerpen van de HiFi wireframes gekeken naar hoe andere websites die "embeded playlists" van Spotify hebben verwerkt in hun code. Dit blijkt dus blijkbaar erg makkelijk te zijn, aangezien Spotify een _embed_ functie in hun app heeft. zie screenshot.
 
@@ -26,5 +60,6 @@ Ik focus me deze week op het maken van de HiFi schermen. Tijdens het ontwerpen v
 
 Er waren al twee logo's gemaakt voor onze website, maar aangezien er tekst in stond en ik het te gedetailleerd/klein vond heb ik een extra logo gemaakt (die we nu ook gaan gebruiken).
 We begonnen met:
+
 
 
