@@ -4,8 +4,7 @@ Begi van die project was ik heel zoekende van he hoe werkt dit nu eigenlijk alle
 ## Verbeelden en Visualiseren
 Ik heb het creeren van de moodboard en styleguide op mij genomen. Ik heb gekozen om hier rustige kleuren voor te gebruiken zodat de website lekker overzichterlijk blijft. De styleguide geeft een houvast dus dat wilt niet zeggen dat er echt daadwerkelijk helemaal naar de styleguide geluisterd wordt. tijdens het project al er waarschijnlijk nog het een en ander veranderen.
 
-![Moodboard](https://github.com/user-attachments/assets/c6c9275b-34d5-4c2e-8979-51ca8429a429)![styleguide](https://github.com/user-attachments/assets/85636f24-9ebd-40d0-a38c-d739975f8812)
-
+![](![Moodboard](https://github.com/user-attachments/assets/c6c9275b-34d5-4c2e-8979-51ca8429a429))![](![Moodboard](https://github.com/user-attachments/assets/c6c9275b-34d5-4c2e-8979-51ca8429a429))
 # Week 4
 ## Oriënteren en Begrijpen
 Om te begrijpen welke vragen we kunnen stellen aan de gebruiker heb ik gekeken naar of er al apps waren die Spotify's API gebruikten. Zo kwam ik op de app [Moodtape](https://mohithsubbarao.medium.com/moodtape-using-spotify-api-to-create-mood-generated-playlists-6e1244c70892) en heb ik gekeken hoe zijn code werkt. Redelijk complex, aangezien hij Python gebruikt, maar misschien wel iets waar we wat mee kunnen. Daarom heb ik gekeken naar andere oplossingen en kwam tot een eigenlijk veel makkelijkere optie om de mood van de gebruiker te meten en te koppelen. Zo leek het me handig om een slider te gebruiken en dan de volgende JS code toe toepassen:
