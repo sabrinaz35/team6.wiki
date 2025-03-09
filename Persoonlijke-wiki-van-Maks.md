@@ -19,6 +19,3 @@ De muziek in krijgen en doormiddel van knoppen de manier van swipe toevoegen. Ik
 
 
 ## # Verbeelden en Visualiseren
-Ik focus me deze week op het maken van de HiFi schermen. Tijdens het ontwerpen van het startscherm hadden we eerst wat discussie over hoe de startpagina eruit zou moeten zien. Ik heb toen eerst naar andere websites gekeken en kwam tot de conclusie dat het startscherm niet meteen het scherm zou zijn waarmee je zou moeten zoeken. Als je op een kledingwebshop bent, heb je ook altijd een algemene index pagina. Dit idee heb ik aangedragen bij mijn teamgenoten en ze zijn ermee in akkoord gegaan.
-
-Er waren al twee logo's gemaakt voor onze website, maar aangezien er tekst in stond en ik het te gedetailleerd/klein vond heb ik een extra logo gemaakt (die we nu ook gaan gebruiken). We begonnen met:
