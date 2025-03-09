@@ -4,8 +4,7 @@ Begi van die project was ik heel zoekende van he hoe werkt dit nu eigenlijk alle
 ## Verbeelden en Visualiseren
 Ik heb het creeren van de moodboard en styleguide op mij genomen. Ik heb gekozen om hier rustige kleuren voor te gebruiken zodat de website lekker overzichterlijk blijft. De styleguide geeft een houvast dus dat wilt niet zeggen dat er echt daadwerkelijk helemaal naar de styleguide geluisterd wordt. tijdens het project al er waarschijnlijk nog het een en ander veranderen.
 
-![Moodboard](https://github.com/user-attachments/assets/c6c9275b-34d5-4c2e-8979-51ca8429a429)
-![styleguide](https://github.com/user-attachments/assets/85636f24-9ebd-40d0-a38c-d739975f8812)
+![Moodboard](https://github.com/user-attachments/assets/c6c9275b-34d5-4c2e-8979-51ca8429a429)![styleguide](https://github.com/user-attachments/assets/85636f24-9ebd-40d0-a38c-d739975f8812)
 
 # Week 4
 ## Oriënteren en Begrijpen
