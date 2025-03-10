@@ -7,6 +7,7 @@ Ik heb het creeren van de moodboard en styleguide op mij genomen. Ik heb gekozen
 ![Moodboard](https://github.com/user-attachments/assets/64d3ae83-8d10-43e1-93d7-dbcfd90e3a4a)
 
 
+
 # Week 4
 ## Oriënteren en Begrijpen
 Deze week heb ik de taak op mij genomen om de template van de header en footer op mij te nemen. Eerst heb ik onderzoek gedaan naar hoe ik de pages kan linken met de data, dit was vrij simpel doormiddel van app get in de server.js. 
