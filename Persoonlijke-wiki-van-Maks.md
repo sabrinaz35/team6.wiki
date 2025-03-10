@@ -18,6 +18,8 @@ Ondertussen is Maja bezig met de API van Spotify hoop dat ik hier mee aan de sla
 De muziek in krijgen en doormiddel van knoppen de manier van swipe toevoegen. Ik moet hier wel echt nog even verder in duiken maar het lijkt me super tof als ik hier een Spotify API voor kan gaan toevoegen zodat ik het met Java op kan halen. 
 
 
+***
+
 
 ## # Verbeelden en Visualiseren
 Ik heb me deze week erg gefocust op wat schermen Hi-fi te maken en dan met namen de header. Ook ben ik bezig geweest om de tuneder swipe pagina in te gaan richten hier is nog wel veel te winnen maar ik denk dat het idee erg leuk gaat zijn. Zoals eerder gezegd wil ik de Spotify op de pagina gaan verwerken. Daarbij heb ik ook nog de footer in elkaar gezet, een heel simpel klusje maar dit moest wel even gedaan worden. 
