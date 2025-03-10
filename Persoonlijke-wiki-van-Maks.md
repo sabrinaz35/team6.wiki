@@ -34,7 +34,7 @@ Ik heb me deze week erg gefocust op wat schermen Hi-fi te maken en dan met namen
 
 # Week 5
 
--req params= url.voorbeeld
--req. file
--req. body= method. gebruik je post form
--req. query= staat/url/zoek/filteren. Gebruik je method get 
+* -req params= url.voorbeeld
+* -req. file
+* -req. body= method. gebruik je post form
+* -req. query= staat/url/zoek/filteren. Gebruik je method get 
