@@ -75,6 +75,11 @@ Ik heb nu gefixt, dat er telkens 50 random artiesten worden opgehaald, met behul
 Alleen heb ik nu het probleem, dat we natuurlijk willen filteren op populariteit en genre, die de gebruiker zelf kan kiezen. Alleen kan ik in een keer niet meer dan 50 artiesten ophalen, dus de kans dat er een artiest tussen zit met precies de populariteit en genre die we nodig hebben is vrij laag. Mijn en Sabrina's idee was nu om een if else functie aan te maken, waarmee zolang nieuwe artiesten worden opgehaald totdat we een artiest vinden die bij onze kriteria past. We zijn alleen bang dat dit heel lang gaat duren. 
 
 
+Maar hiervoor heb ik eerst de code omgezet naar de frontend, omdat de API call eerst wel door de backend werd gedaan. Op de spotify website stond er wel veel documentatie over authentification en veiligheid met de client secret, dus het stukje code voor het ophalen van de access token met de client secret moet door de backend worden gedaan. Ik heb hiervoor cors geinstalleerd en een http get request vanuit de frontend naar de backend gestuurd voor de access token. De rest gebeurd nu in de backend.
+
+Frontend Code:
+
+<img width="996" alt="Screenshot 2025-03-10 at 16 03 34" src="https://github.com/user-attachments/assets/d655fb60-bc46-4d7d-b4eb-cd1d692736d8" /> 
 
 
 
