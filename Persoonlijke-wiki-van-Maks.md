@@ -13,9 +13,9 @@ Ik heb het creeren van de moodboard en styleguide op mij genomen. Ik heb gekozen
 Deze week heb ik de taak op mij genomen om de template van de header en footer op mij te nemen. Eerst heb ik onderzoek gedaan naar hoe ik de pages kan linken met de data, dit was vrij simpel doormiddel van app get in de server.js. 
 <img width="349" alt="Scherm­afbeelding 2025-03-09 om 12 43 27" src="https://github.com/user-attachments/assets/42265fe2-2214-4663-b336-a44df64b6174" />
 
-Ook ben ik gaan zoeken naar API die ik eventueel zou kunnen gaan gebruiken voor de pagina waar je muziek tinder op kunt afspelen. https://publicapis.dev/category/music Dit is bijvoorbeeld zon website. Het is een best complexe materie want ik wil graag in de screenshot hieronder. 
+Ondertussen is Maja bezig met de API van Spotify hoop dat ik hier mee aan de slag kan voor de tuneder om met deze data te implenteren om artiesten te kunnen swipen. Het is een best complexe materie want ik wil graag in de screenshot hieronder. 
 <img width="562" alt="Scherm­afbeelding 2025-03-09 om 12 47 06" src="https://github.com/user-attachments/assets/679c5c3b-360c-4ea1-ba67-d5ab0cddadbb" />
-De muziek in krijgen en doormiddel van knoppen de manier van swipe toevoegen. Ik moet hier wel echt nog even verder in duiken maar het lijkt me super tof als ik hier een API voor kan gaan toevoegen. 
+De muziek in krijgen en doormiddel van knoppen de manier van swipe toevoegen. Ik moet hier wel echt nog even verder in duiken maar het lijkt me super tof als ik hier een Spotify API voor kan gaan toevoegen zodat ik het met Java op kan halen. 
 
 
 
