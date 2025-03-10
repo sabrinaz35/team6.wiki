@@ -59,6 +59,17 @@ Ik heb eerst zelf heel lang geprobeerd om de code aan te passen, zodat hij zou w
 Uiteindelijk heb ik toch ChatGPT gevraagd, en daardoor wel een stuk code gekregen die werkte. Het grootste verschil is, dat de functie nu een async functie is. Dit had ik waarschijnlijk zelf nog kunnen weten, maar ik ging er ook vanuit dat de code op de spotify website gewoon zou werken zonder dat ik hem zo zeer zou moeten aanpassen. Maar andere stukjes had ik zelf niet kunnen veranderen. Het werkt nu (tenminste voor het aanvragen van de data van een specifieke kunstenaar) en ik snap de code ongeveer voor de helft, en ik denk niet dat ik binnen de gegeven tijd verder dan dat had kunnen komen.
 
 
+Nu wou ik kijken hoe ik artiesten van de API kan ophalen die een populariteit van minder dan 10 hebben. Ik probeerde dat te doen door de url te veranderen naar 'https://api.spotify.com/v1/artists/popularity?limit=10' maar dat werkte helaas niet. Naar heel lang zoeken op het internet kwam ik erachter dat ik bij het ophalen zelf niet kan filteren, maar pas de opgehaalde data kan filteren op wat ik wil. 
+
+Hiervoor heb ik toen de fetch url veranderd naar een voorbeeld url van spotify, en er worden nu 3 artiesten opgehaald van spotify. Ik heb daarnaast een functie aangemaakt die de opgehaalde artiesten filterd op populariteit. Alleen heb ik nu heb probleem dat de Spotify functie telkens dezelfde 3 artiesten ophaalt. Ik wil dat meer artiesten, en telkens andere artiesten worden opgehaald. 
+
+<img width="1012" alt="Screenshot 2025-03-10 at 13 27 40" src="https://github.com/user-attachments/assets/42ecba58-5b0e-48b3-9003-0c0bd1fb80d9" />
+
+
+
+
+
+
 ## Documentatie
 Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling
 
