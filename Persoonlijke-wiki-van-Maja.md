@@ -67,10 +67,9 @@ Hiervoor heb ik toen de fetch url veranderd naar een voorbeeld url van spotify, 
 
 
 Ik heb nu gefixt, dat er telkens 50 random artiesten worden opgehaald, met behulp van deze bron:
-[Getting random tracks]
+[Getting random tracks](https://dev.to/perry/getting-random-tracks-using-the-spotify-api-403i)
 
 <img width="1006" alt="Screenshot 2025-03-10 at 14 33 38" src="https://github.com/user-attachments/assets/87c872e7-fd43-44f9-8496-32d0ef7557c6" />
-(https://dev.to/perry/getting-random-tracks-using-the-spotify-api-403i)
 
 
 Alleen heb ik nu het probleem, dat we natuurlijk willen filteren op populariteit en genre, die de gebruiker zelf kan kiezen. Alleen kan ik in een keer niet meer dan 50 artiesten ophalen, dus de kans dat er een artiest tussen zit met precies de populariteit en genre die we nodig hebben is vrij laag. Mijn en Sabrina's idee was nu om een if else functie aan te maken, waarmee zolang nieuwe artiesten worden opgehaald totdat we een artiest vinden die bij onze kriteria past. We zijn alleen bang dat dit heel lang gaat duren. 
