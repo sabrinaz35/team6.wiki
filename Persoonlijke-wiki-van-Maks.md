@@ -33,3 +33,9 @@ De muziek in krijgen en doormiddel van knoppen de manier van swipe toevoegen. Ik
 Ik heb me deze week erg gefocust op wat schermen Hi-fi te maken en dan met namen de header. Ook ben ik bezig geweest om de tuneder swipe pagina in te gaan richten hier is nog wel veel te winnen maar ik denk dat het idee erg leuk gaat zijn. Zoals eerder gezegd wil ik de Spotify op de pagina gaan verwerken. Daarbij heb ik ook nog de footer in elkaar gezet, een heel simpel klusje maar dit moest wel even gedaan worden. 
 
 # Week 5
+
+### req params= url.voorbeeld
+### req. file
+### req. body= method. gebruik je post form
+### req. query= staat/url/zoek/filteren
+method get 
