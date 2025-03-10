@@ -3,13 +3,22 @@
 Begi van die project was ik heel zoekende van he hoe werkt dit nu eigenlijk allemaal, want het is even wennen wat je nu allemaal extra kunt dan alleen maar html en CSS. Je kunt nu ook met API werken etc. Aangezien ik een week heb gemist door prive omstandigheden betekent het niet dat ik mijn niet kan orienteren. Ik ben de huiswerk opdrachten ingedoken om het vak beter te willen begrijpen. Ook hebben we de ideengenratie gemaakt, David heeft er pen en papier bij gepakt en we zijn toen ideeen gaan opschrijven wat ons eventueel concept of eindeproduct gaat worden. Dit gaf erf veel rust en hierdoor hadden we een goed overzicht. We hebben besproken wat voor API we willen gebruiken en welke taakverdeling iedereen opzich neemt!
 ## Verbeelden en Visualiseren
 Ik heb het creeren van de moodboard en styleguide op mij genomen. Ik heb gekozen om hier rustige kleuren voor te gebruiken zodat de website lekker overzichterlijk blijft. De styleguide geeft een houvast dus dat wilt niet zeggen dat er echt daadwerkelijk helemaal naar de styleguide geluisterd wordt. tijdens het project al er waarschijnlijk nog het een en ander veranderen.
+
+***
+
 ![styleguide](https://github.com/user-attachments/assets/7c49141a-4056-4861-b11f-031811388152)
 ![Moodboard](https://github.com/user-attachments/assets/f13a32e8-889e-4ebf-a305-ae302833f78a)
+
+***
+
 
 
 # Week 4
 ## Oriënteren en Begrijpen
 Deze week heb ik de taak op mij genomen om de template van de header en footer op mij te nemen. Eerst heb ik onderzoek gedaan naar hoe ik de pages kan linken met de data, dit was vrij simpel doormiddel van app get in de server.js. 
+
+***
+
 <img width="260" alt="Scherm­afbeelding 2025-03-09 om 12 43 27" src="https://github.com/user-attachments/assets/42265fe2-2214-4663-b336-a44df64b6174" />
 
 Ondertussen is Maja bezig met de API van Spotify hoop dat ik hier mee aan de slag kan voor de tuneder om met deze data te implenteren om artiesten te kunnen swipen. Het is een best complexe materie want ik wil graag in de screenshot hieronder. 
@@ -20,5 +29,5 @@ De muziek in krijgen en doormiddel van knoppen de manier van swipe toevoegen. Ik
 ***
 
 
-## # Verbeelden en Visualiseren
+## Verbeelden en Visualiseren
 Ik heb me deze week erg gefocust op wat schermen Hi-fi te maken en dan met namen de header. Ook ben ik bezig geweest om de tuneder swipe pagina in te gaan richten hier is nog wel veel te winnen maar ik denk dat het idee erg leuk gaat zijn. Zoals eerder gezegd wil ik de Spotify op de pagina gaan verwerken. Daarbij heb ik ook nog de footer in elkaar gezet, een heel simpel klusje maar dit moest wel even gedaan worden. 
