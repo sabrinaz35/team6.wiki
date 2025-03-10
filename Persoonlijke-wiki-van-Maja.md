@@ -67,34 +67,11 @@ Hiervoor heb ik toen de fetch url veranderd naar een voorbeeld url van spotify, 
 
 
 Ik heb nu gefixt, dat er telkens 50 random artiesten worden opgehaald, met behulp van deze bron:
-[Getting random tracks](https://dev.to/perry/getting-random-tracks-using-the-spotify-api-403i)
+[Getting random tracks]
 
-`
-// artist data van spotify opvragen
-async function fetchData() {
-  try {
-    const accessToken = await getAccessToken(); // Access token opvragen voordat de data opgevraagd wordt
-    
-    //krijg een random array aan artiesten
-    const response = await fetch(`https://api.spotify.com/v1/search?q=${getRandomSearch()}&type=artist&limit=50`, {
-      headers: {
-        Authorization: 'Bearer ' + accessToken
-      }
-    });
+<img width="1006" alt="Screenshot 2025-03-10 at 14 33 38" src="https://github.com/user-attachments/assets/87c872e7-fd43-44f9-8496-32d0ef7557c6" />
+(https://dev.to/perry/getting-random-tracks-using-the-spotify-api-403i)
 
-    //alle artiesten data loggen
-    const data = await response.json();
-    console.log("Full artist data:", data.artists.items);
-
-    //sorteer de array en check naar artiesten die populariteit =< 10 hebben
-    let kleineArtiesten = data.artists.items.filter(artist => artist.popularity <= 50);
-    console.log("kleine Artiesten zijn: " + JSON.stringify(kleineArtiesten, null, 2))
-
-  } catch (error) {
-    console.error('Error fetching data:', error);
-  }
- 
-}`
 
 Alleen heb ik nu het probleem, dat we natuurlijk willen filteren op populariteit en genre, die de gebruiker zelf kan kiezen. Alleen kan ik in een keer niet meer dan 50 artiesten ophalen, dus de kans dat er een artiest tussen zit met precies de populariteit en genre die we nodig hebben is vrij laag. Mijn en Sabrina's idee was nu om een if else functie aan te maken, waarmee zolang nieuwe artiesten worden opgehaald totdat we een artiest vinden die bij onze kriteria past. We zijn alleen bang dat dit heel lang gaat duren. 
 
