@@ -20,9 +20,10 @@ Het is nog niet het definitieve scherm, maar we hebben een begin in het design g
 **_Welke belangen van de eindgebruiker heb je verwerkt in het concept?_**
 Ook ben ik deze week bezig geweest met een van de gebruikerseisen toepassen in onze site en dat is het toevoegen van de mogelijkheid om in te loggen en een account aan te maken. Uiteindelijk willen wij in de account de favorieten van de gebruiker kunnen opslaan en heb ik daar een start voor gemaakt, door het inloggen/account aanmaken gereed te maken. 
 
-## week 4
 
-### Orienteren en begrijpen
+## Orienteren en begrijpen
+
+### week 4
 **_In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?_**
 Deze week heb ik mij verdiept in het toepassen en gebruik van xss om de gegeven data van de gebruiker zo veilig mogelijk over te laten brengen naar de database en het toepassen en gebruik van Bcrypt in de code. Dit heeft er voor gezorgd dat de wachtwoorden niet te zien zijn in de database, maar door de gebruiker aangemaakte wachtwoorden wel gebruikt kan worden. Ik had per ongeluk eerder tijdens het schrijven van de code van het inloggen zelf ook al bcrypt erin staan, maar ik wist niet wat dat was, dus had ik het weg gehaald. Nu uiteindelijk heb ik het toch weer toegevoegd en weet ik ook wat het doet.
 
@@ -46,8 +47,20 @@ Zoals hieronder:
         //Xss is niet nodig voor de password omdat daar al de bcrypt voor gebruikt wordt
         password: hashedPassword,
       }`
- 
-### Samen ontwerpen
+
+### Week 5
+**_In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?_** 
+Deze week ben ik verder gegaan met het verdiepen in sessions van de inlog. Hieronder zie je de code waar ik mij op heb verdiept.
+
+En daarbij kwamen verschillende vragen kijken, zoals moet je die secret in de dotenv zetten. Dit is dus wel het geval, ik heb dit gemakkelijk nagevraagd aan Chatgpt.
+
+<img width="500" alt="Screenshot 2025-03-10 at 13 08 25" src="https://github.com/user-attachments/assets/546ed6e4-88a8-43fa-b24e-79ca0438a9a4" />
+
+<img width="500" alt="Screenshot 2025-03-10 at 13 08 35" src="https://github.com/user-attachments/assets/5ff3bd6a-cbb4-4746-87bf-cc07517d51b7" />
+
+
+## Samen ontwerpen
+### week 4
 _**Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?**_
 In het begin van deze week had ik ontzettend veel moeite met het begrijpen van de connectie tussen mongo database en daar dan bijvoorbeeld inlog gegevens uit op te halen. Daarom heb ik hulp gevraagd aan Ivo en die heeft mij geholpen, omdat ik er samen met chatGpt al helemaal niet uitkwam. Nu ben ik op een punt dat ik het wel veel beter begrijp dan daarvoor.
 
@@ -56,7 +69,6 @@ Ook bij het toevoegen van deze functies aan ons project hebben Maja en ik samen 
 Soms loop ik simpelweg tegen dingen aan waarbij ik dan zo een tunnelvisie krijg en niet goed kan zien waar het probleem ligt. Op dat soort momenten is het bij mij van belang om gewoon om hulp te vragen. 
 
 
-## Week 5
 
 ### Prototypen en uitwerken
 
