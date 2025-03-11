@@ -81,6 +81,10 @@ Frontend Code:
 
 <img width="996" alt="Screenshot 2025-03-10 at 16 03 34" src="https://github.com/user-attachments/assets/d655fb60-bc46-4d7d-b4eb-cd1d692736d8" /> 
 
+Het doel hiervan was natuurlijk de API data ook in de frontend te gebruiken, dus ik ben hierna bezig geweest met het uitzoeken van hoe dat kan. Op de startpagina hebben we een soort "artist spotlight" aangemaakt, waar je gewoon een artiest kan zien die er alvast word aangeraden voordat je begint met zoeken. Dit heb ik geprobeert om te linken aan de API, zodat er steeds een andere artiest op de homepagina word getoond. En dat is ook gelukt! Hierna zouden we erover na kunnen denken om ook steeds een andere playlist te tonen.
+
+<img width="1137" alt="Screenshot 2025-03-11 at 14 05 16" src="https://github.com/user-attachments/assets/77f3bc6d-e02b-4c44-9a77-9891807d662f" />
+<img width="1670" alt="Screenshot 2025-03-11 at 14 06 28" src="https://github.com/user-attachments/assets/4c982330-268c-4c6e-a18f-aafa03cb805a" />
 
 
 
