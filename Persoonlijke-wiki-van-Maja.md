@@ -97,6 +97,10 @@ Daarna ging ik met ngrok checken of onze website nou veiliger was. Sabrina had d
 
 Ik wou de helmet code dus eve committen en kijken op we nog steeds dezelfde score kregen bij de main, die op dit punt al 43 commits voorliep.
 
+<img width="1286" alt="Screenshot 2025-03-11 at 15 26 43" src="https://github.com/user-attachments/assets/cf9416d7-e86d-4c57-a562-a35a797cedbb" />
+.
+Helaas bleek de main na de merge hetzelfde probleem te hebben. Maar we hebben gezamelijk besloten om dit even te laten liggen en later op terug te komen
+
 
 
 
