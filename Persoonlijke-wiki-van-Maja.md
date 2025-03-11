@@ -95,6 +95,8 @@ Daarna ging ik met ngrok checken of onze website nou veiliger was. Sabrina had d
 
 <img width="1332" alt="Screenshot 2025-03-11 at 15 01 21" src="https://github.com/user-attachments/assets/6ee89690-19f7-4875-92b7-0b99c6de6c37" />
 
+Ik wou de helmet code dus eve committen en kijken op we nog steeds dezelfde score kregen bij de main, die op dit punt al 43 commits voorliep.
+
 
 
 
