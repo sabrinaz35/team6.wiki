@@ -58,6 +58,23 @@ En daarbij kwamen verschillende vragen kijken, zoals moet je die secret in de do
 
 <img width="500" alt="Screenshot 2025-03-10 at 13 08 35" src="https://github.com/user-attachments/assets/5ff3bd6a-cbb4-4746-87bf-cc07517d51b7" />
 
+Uiteindelijk na het uitleg tijdens de les ben ik aan de slag gegaan en is het gelukt om een session te starten. Ook ben ik mij meteen verder gaan verdiepen of het mogelijk is dat de code het onthoud dat je ingelogd bent en in een session zit en dat als je op account button klikt dat je dan niet weer doorgestuurd wordt naar de inlog pagina, maar gewoon de profiel pagina.
+
+Als eerst had ik dit geschreven:
+
+<img width="800" alt="Screenshot 2025-03-11 at 11 36 45" src="https://github.com/user-attachments/assets/1c9f01ab-445e-427a-9a78-3df3bcafd8d1" />
+  
+Maar dit was toch fout, ik heb de code van req.session.destroy van [express site](https://expressjs.com/en/resources/middleware/session.html).
+
+Alleen dit werkte niet, omdat hij alleen een scherm aangaf met "pages/profiel". Ik had daarom Chatgpt geraadpleegd en daarbij was ik wel op de juiste weg en moest ik alleen van de req.session.destroy een functie maken. Dit heb ik gedaan en toen zag mijn code er als volgt uit. En dat werkte ook wel!
+
+<img width="800" alt="Screenshot 2025-03-11 at 11 35 06" src="https://github.com/user-attachments/assets/5050c073-c0bb-4932-8a8c-9e48e28f6fe0" />
+
+
+**_Hoe heb je ze gevalideerd?_**
+Dat heb ik simpelweg gedaan door de localhost te openen, een al bestaande account te gebruiken om in te loggen en dan uiteindelijk op het account te klikken en weer op uitloggen en daar weer op account te klikken. 
+
+Voor de gebruiksvriendelijkheid hiervan denk ik dat het wel verstandig is om ook een melding toe te voegen voor de gebruiker om aan te geven dat het uitloggen is gelukt.
 
 ## Samen ontwerpen
 ### week 4
