@@ -87,6 +87,16 @@ Het doel hiervan was natuurlijk de API data ook in de frontend te gebruiken, dus
 <img width="1670" alt="Screenshot 2025-03-11 at 14 06 28" src="https://github.com/user-attachments/assets/4c982330-268c-4c6e-a18f-aafa03cb805a" />
 
 
+Maar eerst ben ik verder gegaan met een oude issue checken waar Sabrina mee was begonnen, het toevoegen van helmet aan onze code. Deze lag al een aantal commits terug maar ik ging alsnog checken wat er mis ging. Sabrina zei dat ze de code voor helmet had toegevoegd, maar dat het haar niet lukte om verder te gaan met de check of het werkte, omdat je in de terminal een curl command moet gebruiken, maar de server niet wou connecten. Ik wist zelf ook niet hoe ik de curl command moest doen zonder de server te stoppen, die ik ook met de terminal had opgestart. Dus ik heb de server van de website maar met de VS code terminal opgestart en daarna de curl command in de terminal van mijn mac gedaan. Dat werkte wel, en ik kreeg deze info:
+
+<img width="565" alt="Screenshot 2025-03-11 at 14 58 44" src="https://github.com/user-attachments/assets/2c7c7e4f-9541-463e-bc4c-eb69b35b00f2" />
+
+Daarna ging ik met ngrok checken of onze website nou veiliger was. Sabrina had de eerste test gedaan, dus ik weet niet hoe onze website er eerst uitzag, maar in de documentatie zeiden ze wel dat de eerste 4 issues gefixt zouden moeten zijn en dat was wel zo! Alleen ging onze website niet van F naar A maar van F naar C omdat er nog een aantal andere dingen niet kloppen. Alleen deze werden in de documentatie van helmet niet genoemd, dus ik weet niet zo goed hoe ik dat moet oplossen.
+
+<img width="1332" alt="Screenshot 2025-03-11 at 15 01 21" src="https://github.com/user-attachments/assets/6ee89690-19f7-4875-92b7-0b99c6de6c37" />
+
+
+
 
 ## Documentatie
 Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling
