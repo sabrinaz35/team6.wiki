@@ -123,3 +123,31 @@ Vraagt en verwerkt persoonlijke feedback op diens teamrol effectief in het teamp
 ## Hulp vragen
 
 Vraagt teamleden of experts tijdig om hulp om het ontwerpproces efficiënt te laten verlopen
+
+
+# 6.1 Georganiseerd ontwerpen
+
+## Projectplanning
+Stelt een gedetailleerd projectplan op dat tijdlijnen, mijlpalen en verantwoordelijkheden definieert, rekening houdend met de behoeften en verwachtingen van belanghebbenden.
+
+## Verslaglegging
+
+Houdt nauwkeurige documentatie bij van alle fasen van het ontwerpproces zoals notulen van vergaderingen, beslissingen die zijn genomen, en feedback van belanghebbenden.
+
+# 6.2 Professioneel ontwerpen
+
+## Zelfreflectie
+
+Reflecteert kritisch op eigen ontwerpkeuzes en processen, en gebruikt deze inzichten om diens persoonlijke en professionele ontwikkeling te bevorderen.
+
+## Verantwoordelijkheid nemen
+Neemt verantwoordelijkheid voor de gevolgen van ontwerpbeslissingen en acties, en zoekt oplossingen voor eventuele problemen die zich voordoen.
+
+## Presenteren
+Presenteert en onderbouwt het verhaal achter het ontwerpproces aan belanghebbenden
+
+# 8.1 Vakkundig ontwerpen
+
+## Standaarden
+Ontwerpt volgens formeel vastgestelde specificaties zoals toegankelijkheidsrichtlijnen (WCAG) en technische specificaties
+
