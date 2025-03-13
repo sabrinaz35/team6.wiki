@@ -99,7 +99,14 @@ Ik wou de helmet code dus eve committen en kijken op we nog steeds dezelfde scor
 
 <img width="1286" alt="Screenshot 2025-03-11 at 15 26 43" src="https://github.com/user-attachments/assets/cf9416d7-e86d-4c57-a562-a35a797cedbb" />
 .
-Helaas bleek de main na de merge hetzelfde probleem te hebben. Maar we hebben gezamelijk besloten om dit even te laten liggen en later op terug te komen
+Helaas bleek de main na de merge hetzelfde probleem te hebben. Maar we hebben gezamelijk besloten om dit even te laten liggen en later op terug te komen.
+
+
+Daarna heb ik Sabrina geholpen met een probleem bij het inloggen. Bij het registreren kan je je naam aangeven, maar dat is voor het inloggen niet nodig om opnieuw in te vullen. Maar zonder de naam gaf hij de foutmelding dat de gebruiker niet kon worden gevonden. Hier ging ik dus op zoek naar het probleem. 
+
+Ik dacht al dat het probleem zou zijn, dat de gebruiker in de database op basis van de naam gezocht wordt. En dat bleek ook zo te zijn. Dus ik begon met het vervangen van alles waar "naam" stond naar "email", omdat dat ook de naam van het gedeelte in de inlogform was. Maar het werkte nog steeds niet. Ik was veel te lang bezig met zoeken naar het probleem, maar uiteindelijk bleek het, dat de "email" in de database werd opgeslagen onder "emailadress". Met deze verandering kan je nu inloggen zonder je naam aan te geven.
+
+<img width="1195" alt="Screenshot 2025-03-13 at 13 49 57" src="https://github.com/user-attachments/assets/eeb5f550-7e9c-4f0d-a222-427ddee9e948" />
 
 
 
@@ -123,6 +130,7 @@ Vraagt en verwerkt persoonlijke feedback op diens teamrol effectief in het teamp
 ## Hulp vragen
 
 Vraagt teamleden of experts tijdig om hulp om het ontwerpproces efficiënt te laten verlopen
+
 
 
 # 6.1 Georganiseerd ontwerpen
