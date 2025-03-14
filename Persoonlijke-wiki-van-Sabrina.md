@@ -85,10 +85,45 @@ Ook bij het toevoegen van deze functies aan ons project hebben Maja en ik samen 
 
 Soms loop ik simpelweg tegen dingen aan waarbij ik dan zo een tunnelvisie krijg en niet goed kan zien waar het probleem ligt. Op dat soort momenten is het bij mij van belang om gewoon om hulp te vragen. 
 
+### week 5 of 6 
+Deze week zijn Maja en ik samen gaan kijken naar een favorieten functie, om dit toe te voegen aan de code. Het was naar ons idee een best complex iets, dus zijn we meteen samen er naar gaan kijken. 
+Wij begonnen eerst net zoals het aanmaken van de van het inloggen met het connecten van de database etc.
+
+<img width="500" alt="Screenshot 2025-03-14 at 10 19 56" src="https://github.com/user-attachments/assets/264d9429-7d99-4f3e-ae94-093565a5ac4f" />
+
+Daarna wilden wij een if else toevoegen met daarin een controle van de volgende dingen:
+* bestaat de gebruiker al?
+* Heeft de gebruiker al eerder een favoriete toegevoegd aan zijn lijst
+Zo niet dan.....
+Alleen we zagen door het bomen het bos niet meer, zelf zat ik op de route met het updateOne of insertOne om het aan te passen in de database, maar we miste gewoon een gedeelte en we kwamen er niet meer uit.
+
+Dus hebben we uiteindelijk de hulp van Ivo weer ingeschakeld en die heeft ons in grote lijnen verteld hoe je dit het beste kon aanpakken. 
 
 
-### Prototypen en uitwerken
+## Prototypen en uitwerken
 
+### week 5 of 6
+Een van deze weken ben ik bezig geweest met het toevoegen van Multer aan onze site. Zodat je tijden het inloggen een profielfoto kan toevoegen en het toch wat persoonlijker kan maken. 
 
+De eerste stappen van het toevoegen verliepen goed en gemakkelijk, zoals het downloaden van Multer en het toevoegen aan de code.
+Daarna moest het nog werkend gemaakt worden, maar dat lukte niet zo soepel als gedacht. Ik had namelijk als eerst de code een losstaande route gemaakt, waarbij hij constant een foutcode gaf met illegal.... uiteindelijk na het even naast mij neer gelegd te hebben heb ik het opnieuw bekeken en kwam ik tot het inzicht dat ik dit in de route van de andere aanmeld code moest toevoegen. Hieronder zie je de code voor multer die ik heb toegevoegd. 
+
+<img width="500" alt="Screenshot 2025-03-13 at 13 04 00" src="https://github.com/user-attachments/assets/f1606764-f30b-40ea-8099-92a1dff9d0a5" />
+
+Daarna had ik het getest en dit werkte toen vrijwel direct. Alleen kwam de afbeelding nog niet tevoorschijn, maar alleen de link. Plus er kwam een hele rare lange reeks van cijfers en letters in de database te staan.
+
+<img width="500" alt="Screenshot 2025-03-13 at 13 03 52" src="https://github.com/user-attachments/assets/e49f06b2-71fe-4740-ae1d-875508f7730c" />
+
+Na het nagevraagd te hebben, doet Multer dit automatisch dat toevoegen van een unieke code aan de afbeelding, want iedereen kan dezelfde filenaam aan iets geven. 
+
+<img width="500" alt="Screenshot 2025-03-13 at 13 37 45" src="https://github.com/user-attachments/assets/38864681-2fbf-4396-b26b-4f21937cbd5a" />
+
+Zoals ik al zei gaf de afbeelding niet weer in de localhost, ik dacht in eerste instantie dat het te maken had met die rare lange code in de database, dat hij het daardoor niet goed meer kon connecten, maar dat was niet helemaal het geval. Het lag namelijk aan de path die ik had gezet bij de image.
+
+<img width="500" alt="Screenshot 2025-03-14 at 10 16 18" src="https://github.com/user-attachments/assets/e37615e2-e4da-4e26-8811-fb9eeac7ce48" />
+
+Ik wist vooraf niet dat je variabelen en een path lokaal samen kon voegen om zo tot de juiste afbeelding te komen, maar met behulp van Ivo heb ik dit zo opgelost. En nu werkt het wel!!!
+
+<img width="500" alt="Screenshot 2025-03-14 at 10 17 55" src="https://github.com/user-attachments/assets/014c4e14-6b4c-452f-852c-a2b94ede9f2e" />
 
 
