@@ -114,12 +114,23 @@ Ik dacht al dat het probleem zou zijn, dat de gebruiker in de database op basis 
 
 Hierna wou ik beginnen met de API ook op andere plekken op de website aanroepen. Alleen merkte ik, dat de API call in de main niet meer werkte. Ik ging terug naar de branch waarin ik de functie eerst had gemaakt, en daar werkte het nog. Dus ik checkte of de frontend code was veranderd, maar hij was precies hetzelfde gebleven. Dit vond ik heel raar. Ik kon wel zien dat de code goed gelinkt was, want de "hallo wereld" was wel te zien, alleen de API functie werkte niet meer. Ik ben hiervoor door de hele code gegaan om erachter te komen wat er mogelijk mis kon zijn. Ik kreeg de foutmelding "The page’s settings blocked an inline script (script-src-elem) from being executed because it violates the following directive: “script-src 'self'” maar had geen idee waardoor dat ineens gebeurt zou zijn. Ik ging dus kijken of het weer zou werken als ik alle inline script in de .ejs templates in comments zette. Dat werkte helaas ook niet. Maar naar heel veel zoeken kwam ik erachter, dat de geïnstalleerde helmet module de script waarschijnlijk blokkeerde.
 
-Hierna ging ik me verdiepen in de helmet module, en kwam erachter dat je elke source van buiten je eigen code die je gebruikt moet toestaan. We waren ook al aangelopen tegen het probleem, dat de google font niet geladen kon worden, dus deze ging ik er ook nog in verwerken. Uiteindelijk kwam ik uit bij dit stukje code:
+Hierna ging ik me nog eens verder verdiepen in de helmet module, en kwam erachter dat je elke source van buiten je eigen code die je gebruikt moet toestaan. We waren ook al aangelopen tegen het probleem dat de google font niet geladen kon worden, dus deze ging ik er ook nog in verwerken. Uiteindelijk kwam ik uit bij dit stukje code:
 
 <img width="1138" alt="Screenshot 2025-03-14 at 14 11 28" src="https://github.com/user-attachments/assets/83ee24eb-ee81-4ec3-9671-ac4efd4dd181" />
 
 
+Ook ben ik aan de slag gegaan met het begin van de code te maken waarmee je favourieten zou kunnen opslaan. Alleen liepen Sabrina en ik aan tegen het probleem of we nou "insertOne" of "updateOne" moesten gebruiken, omdat je in het begin nog geen favourieten hebt. Dus ik heb vooral de logica bedacht dat je 
+1. moet checken of er een gebruiker ingelogd is
+2. als de gebruiker ingelogd is moet checken of hij al favourieten heeft
+3. als hij nog geen favourieten heeft, favourieten aanmaken en de informatie van de artiest in de favourieten opslaan
+4. als hij wel favourieten heeft alleen deze updaten met de nieuwe artiest
 
+Ik had nog niet gekeken hoe je de informatie uit de API ophaalt, dus dat stukje code had ik overgenomen van de inlogcode. 
+Maar uiteindelijk had ik deze code opzet gemaakt, die net als de API token vanuit de frontend kon worden aangeroepen:
+
+<img width="1010" alt="Screenshot 2025-03-14 at 15 03 19" src="https://github.com/user-attachments/assets/f6b8580c-663a-41df-a8f4-cb1cfa77e397" />
+
+Alleen kwamen wij na feedback te vragen aan Ivo erachter, dat je ook bij het aanmaken van een gebruiker alvast een lege favourieten array kan toevoegen, dus hebben we de code weer veranderd. Sabrina is daarmee verder aan de slag gegaan.
 
 ## Documentatie
 Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling
