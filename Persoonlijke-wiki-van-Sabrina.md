@@ -126,4 +126,17 @@ Ik wist vooraf niet dat je variabelen en een path lokaal samen kon voegen om zo 
 
 <img width="500" alt="Screenshot 2025-03-14 at 10 17 55" src="https://github.com/user-attachments/assets/014c4e14-6b4c-452f-852c-a2b94ede9f2e" />
 
+### week 6 of 7
+Deze week ben ik aan de gang gegaan met de functie opslaan in favorieten. A.d.h.v. een richtlijn die Ivo gegeven had ben ik te werk gegaan.
+{img van die instructie}
+
+Deze functie ging echt niet zonder slag of stoot, er waren namelijk ontzettend veel foutmeldingen uit de code die eerst opgelost moest worden en ik merkte daardoor dat ik ook steeds onzekerder werd van de code die ik had geschreven voor de sessions, want ik dacht dat het om een gegeven moment daaraan lag, maar niks was minder waar. Het lag uiteindelijk aan de code die ik had geschreven er waren een aantal syntaxes die niet klopten en op de verkeerde plek stonden of niet goed. 
+
+Ik had namelijk eerst op de plek waar $push stond, $set neergezet en los ervan nog een push ergens gezet alleen op een of andere manier maakte de code daardoor geen contact met de database.
+<img width="500" alt="Screenshot 2025-03-18 at 11 57 58" src="https://github.com/user-attachments/assets/6678eea6-d8dc-4b7c-96d8-1f384a2e8fc3" />
+
+Uiteindelijk dat aangepast te hebben stonden er tijdens het testen ontzetten veel arrays ineens in wat niet klopte, maar dat lag aan dat ik die push syntax er 3x in had verstopt wat niet hoort. 
+
+<img width="500" alt="Screenshot 2025-03-18 at 10 35 07" src="https://github.com/user-attachments/assets/f44127a6-53eb-44e0-bf5b-1db0d887a517" />
+
 
