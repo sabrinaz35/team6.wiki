@@ -139,4 +139,9 @@ Uiteindelijk dat aangepast te hebben stonden er tijdens het testen ontzetten vee
 
 <img width="500" alt="Screenshot 2025-03-18 at 10 35 07" src="https://github.com/user-attachments/assets/f44127a6-53eb-44e0-bf5b-1db0d887a517" />
 
+Uiteindelijk laat hij nu de opgeslagen artiesten allemaal zien. 
+
+<img width="300" alt="Screenshot 2025-03-18 at 16 02 02" src="https://github.com/user-attachments/assets/7c04e6c6-772c-40b7-a960-a00d82c3150a" />
+<img width="300" alt="Screenshot 2025-03-18 at 11 58 13" src="https://github.com/user-attachments/assets/68c36011-0dfa-4abf-99e3-b3feeb2eae20" />
+
 
