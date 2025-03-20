@@ -10,7 +10,7 @@ Analyseert technische mogelijkheden die toepasbaar zijn in het ontwerpproces
 Om te kijken hoe we de API kunnen gebruiken in ons project, om op basis van zelf ingestelde voorkeuren een selectie van muzikanten te krijgen, heb ik gekeken naar de spotify API, en daarvoor een "App" aangemaakt voor ons project. Ik heb de tutorials gevolgd, en het is mij uiteindelijk gelukt om artist data op te vragen via de terminal.
 <img width="559" alt="Screenshot 2025-03-04 at 12 31 51" src="https://github.com/user-attachments/assets/8635a65c-a438-4abd-86f6-24e26b0adf80" /> 
 
-Dus het is mogelijk om deze data ook in onze server op te vragen en te gebruiken om naar voorkeuren te zoeken. 
+Dus het is mogelijk om deze data ook in onze server op te vragen en te gebruiken om naar voorkeuren te zoeken. Ik was er heel trots op dat ik dit werkend heb gekregen, omdat de spotify API met tokens toch moeilijker op te vragen leek dan een API die je gewoon via een link kan opvragen. Dit in code om te zetten lijkt nog wel een grotere uitdaging, maar op dit punt had ik er wel vertrouwen in dat het op een manier zou lukken.
 
 # 2. Conceptualiseren & verbeelden
 
@@ -156,6 +156,9 @@ Verzamelt feedback over het prototype door het opzetten en uitvoeren van gebruik
 ## Feedback op teamrol
 
 Vraagt en verwerkt persoonlijke feedback op diens teamrol effectief in het teamproces
+
+Ik heb het gevoel dat ik tijdens dit project veel heb geleert over teamwork. De backend heb ik samen met Sabrina gedaan, en het was eigenlijk de eerste keer dat ik echt samen met iemand anders na heb gedacht over grote stukjes code en logica van functionaliteiten die we samen wouden bouwen. Het was heel interessant om ook stukjes code van iemand anders te bekijken en te verwerken en te hergebruiken in mijn eigen code, omdat je zo ook leert hoe andere mensen denken die problemen misschien toch net anders oplossen dan jezelf. Dat was heel inzichtelijk. 
+Ook heb ik nooit eerder gewerkt met github branches samen met iemand anders. Ook dat was heel inzichtelijk omdat je automatisch meer rekening moet houden met je code en je meer commentaar moet schrijven en je code toch net wat netter moet zijn zodat andere mensen het ook kunnen begrijpen. Ik denk dat ik hierdoor beter ben geworden in coderen.
 
 ## Hulp vragen
 
