@@ -132,6 +132,15 @@ Maar uiteindelijk had ik deze code opzet gemaakt, die net als de API token vanui
 
 Alleen kwamen wij na feedback te vragen aan Ivo erachter, dat je ook bij het aanmaken van een gebruiker alvast een lege favourieten array kan toevoegen, dus hebben we de code weer veranderd. Sabrina is daarmee verder aan de slag gegaan.
 
+
+Ons volgend probleem was, dat we nog niet waren begonnen aan de matching functionaliteit. We hadden wel al de pagina waar de artiest die bij je criteria past komt te staan, maar we habben nog geen vragen gemaakt. Terwijl we hiervoor op het wachten waren aan de frontend ben ik wel alvast aan de slag gegaan met de code, om de artiest te zoeken uit de filter criteria. Het idee was, dat het perfect zou zijn om de artiest te laten zien en een preview van zijn topnummer. Maar na onderzoek hierna bleek dat heel erg ingewikkeld te zijn, dus Sabrina en ik hadden het idee om gewoon een iframe te gebruiken en de source te vervangen met de source voor de artiest die je bij het zoeken vindt. 
+
+Ik heb dus code geschreven om de source te vervangen met de goede artiest ID (van een artiest die nog niet is bepaald) en daarna heb ik ook alvast een opzet gemaakt om die artiest met de data uit de form te vinden. (met de values nog leeg gelaten omdat de waardes nog niet bestaan)
+
+<img width="1273" alt="Screenshot 2025-03-20 at 14 43 13" src="https://github.com/user-attachments/assets/0d6ad13d-8a43-4d4f-88aa-f49e15738918" />
+
+
+
 ## Documentatie
 Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling
 
