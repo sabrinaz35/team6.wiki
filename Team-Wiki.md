@@ -162,7 +162,12 @@ Daarnaast maken wij gebruik van een bcrypt, dit zorgt ervoor dat de wachtwoorden
 Wij maken bewust gebruik van de inlog/account aanmaak schermen. Ondanks dat onze site bedoelt is om steeds opnieuw andere kleine artiesten te vinden, heeft de gebruiker ook de behoefte om de verschillende artiesten op te kunnen slaan om deze later terug te vinden. Dit kunnen zij dan doen door eerst een account aan te maken en in te loggen. Voor het inloggen maken wij alleen gebruik van een gebruikersnaam, e-mail en wachtwoord, want meer gegevens hebben wij simpelweg daar niet voor nodig. En houden wij het inloggen ook zo simpel mogelijk voor de gebruiker.
 
 
+## performance
+Wij hebben de localhost even door de lighthouse check gehaald.
 
+<img width="500" alt="Screenshot 2025-03-20 at 12 43 59" src="https://github.com/user-attachments/assets/87229593-3a99-4614-842a-55c3bfad9d3f" />
+
+Het grootste probleem ligt bij onze site bij de images, die moeten wij kleiner maken om zo de performance en alles een beetje te verbeteren.
 
 
 
