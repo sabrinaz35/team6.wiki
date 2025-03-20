@@ -93,6 +93,32 @@ Als het ook mogelijk is dan willen wij ook een functie toevoegen waarbij ze ook 
 ## Werking
 Je begint bij het startscherm en daar word je geleidt door een aantal vragen om de kunnen filteren tussen de verschillende schermen. Uiteindelijk kon je op een pagina terecht waar je als een soort tinder idee door de artiesten heen kan swipen en zo op kan slaan in je account. Daarbij kan je een snippet beluisteren van een van de bekendste nummers van de artiest en vind je zo nieuwe kleine artiesten.
 
+## Onderzoekje naar wat de gebruikers 
+Wij hebben een aantal studenten gevraagd over kleine artiesten
+
+1. Luister je vaak muziek? Wil je dan nieuwe artiesten ontdekken?
+* M: Ja
+* T: Ja, ik ben dan wel opzoek naar nieuwe nummers. 
+* J: Ja, Ja graag.
+
+2. Waar ben je naar op zoek als je nieuwe artiesten wilt ontdekken? 
+* M: Dan ben ik op zoek naar nieuwkomers, wat voor soort muziek ze maken, de genre waarin ze die muziek maken.
+* T: Ja ik ben wel opzoek naar nieuw artiesten, Nummers die ik leuk zou vinden of genres die ik leuk zou vinden. 
+* J: Lijst met populaire artiesten
+
+3.  Luister je liever naar kleine of grootte artiesten? waarom?
+* M: Kleine artiesten, die maken andere soort muziek dan ik al ken.
+* T: Ik wil wel meer naar kleine artiesten luisteren, maar de grote artiesten hebben meer bekende nummers, die nummers komen dan sneller langs ook in random afspeellijsten.
+* J: Grote artiesten, makkelijker te vinden dan kleine. 
+
+4. Wat vind je van kleine artiesten? Kan je die makkelijk vinden? Hoe komt dat dan? 
+* M: Nee, Spotify maakt dat niet makkelijk. 
+* T: Ze komen minder op reclame, minder voor in afspeellijsten daar vind je alleen maar bekende nummers of alleen maar nummers van bekende artiesten ook als je zomer hits opzoekt.
+* J: Leuk, Ik kan ze niet makkelijk vinden want de grote artiesten komen sneller naar voren, vooral als je op muziekstijl zoekt.
+
+Conclusie:
+Er is wel degelijk behoefte naar het zoeken van nieuwe kleine artiesten, dit gaat volgens de doelgroep niet makkelijk genoeg en daarom hebben wij ons idee daarop gebaseers.
+
 ## Gebruikerseisen
 We hebben vanuit de jobstories een aantal gebruikerseisen die wij vinden dat belangrijk zijn om terug te laten komen in onze app/site
 * De gebruiker zou graag de gevonden artiesten willen opslaan, om ze zo makkelijker terug te kunnen vinden.
@@ -123,7 +149,6 @@ Ook heb je de [Gigstarter](https://www.gigstarter.nl/l/goedkope-artiest-boeken?p
 Inzichten:
 * Bij beide gevallen kan je je als nieuw opkomende artiest toevoegen of aanmelden en aan de hand daarvan wachten. (Eventuele toevoeging bij ons idee om daar ook een onderscheid in te maken in inlogschermen)
 * Veelal zijn deze site gericht op bedrijven of feestjes om zo te boeken.
-
 
 ## Onderzoek API Spotify
 We hebben ook een research gedaan naar of er een API van spotify is die wij mogelijk zouden kunnen gebruiken. [Spotify API](https://developer.spotify.com/documentation/web-api)
@@ -169,6 +194,8 @@ Wij hebben de localhost even door de lighthouse check gehaald.
 
 Het grootste probleem ligt bij onze site bij de images, die moeten wij kleiner maken om zo de performance en alles een beetje te verbeteren.
 
+
+## Testen/Prototyping bij de doelgroep
 
 
 
