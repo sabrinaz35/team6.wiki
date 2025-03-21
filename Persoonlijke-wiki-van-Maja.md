@@ -12,6 +12,9 @@ Om te kijken hoe we de API kunnen gebruiken in ons project, om op basis van zelf
 
 Dus het is mogelijk om deze data ook in onze server op te vragen en te gebruiken om naar voorkeuren te zoeken. Ik was er heel trots op dat ik dit werkend heb gekregen, omdat de spotify API met tokens toch moeilijker op te vragen leek dan een API die je gewoon via een link kan opvragen. Dit in code om te zetten lijkt nog wel een grotere uitdaging, maar op dit punt had ik er wel vertrouwen in dat het op een manier zou lukken.
 
+
+
+
 # 2. Conceptualiseren & verbeelden
 
 ## Conceptontwikkeling
@@ -138,6 +141,25 @@ Ons volgend probleem was, dat we nog niet waren begonnen aan de matching functio
 Ik heb dus code geschreven om de source te vervangen met de goede artiest ID (van een artiest die nog niet is bepaald) en daarna heb ik ook alvast een opzet gemaakt om die artiest met de data uit de form te vinden. (met de values nog leeg gelaten omdat de waardes nog niet bestaan)
 
 <img width="1273" alt="Screenshot 2025-03-20 at 14 43 13" src="https://github.com/user-attachments/assets/0d6ad13d-8a43-4d4f-88aa-f49e15738918" />
+
+Later, toen we de matching functionaliteit wilden bouwen, kwam ik erachter, dat wat ik eerst had gelezen op de spotify website over genres niet meer werkte. Ik dacht dat we makkelijk random genres konden ophalen vanuit de API maar ik zag het woordje "Deprecated" eerst niet. Dus nu moest ik aan de slag om iets nieuws te verzinnen.
+
+<img width="698" alt="Screenshot 2025-03-21 at 14 01 42" src="https://github.com/user-attachments/assets/55f3196d-a5c1-44b8-9cda-5279b03e9dd5" />
+
+Ik ben toen eerst begonnen met het maken van de ejs template waarmee je steeds uit 4 verschillende genres zou kunnen kiezen. Mijn plan was hiervoor om met de API steeds 4 random genres op te halen en de inhoud van de checkboxes met behulp van javascript steeds met een random genre te vervangen.
+
+<img width="426" alt="Screenshot 2025-03-21 at 14 44 57" src="https://github.com/user-attachments/assets/86687670-db56-47b6-b264-028b18a6badb" /> 
+
+<img width="730" alt="Screenshot 2025-03-21 at 14 46 08" src="https://github.com/user-attachments/assets/83d7658b-b67f-4312-8b1d-5adaab67c171" />
+
+<img width="1221" alt="Screenshot 2025-03-21 at 14 45 23" src="https://github.com/user-attachments/assets/f7c675e6-2d3c-42cd-9998-4f574ececdb8" />
+
+
+De meeste dingen die ik op het internet kon vinden verwezen allemaal weer terug naar deze verouderede functie. Dus ik dacht, dat het waarschijnlijk het makkelijkste zou zijn om de genres van de toevallig gegenereede artiesten op te halen en deze te gebruiken voor de genre selectie. Daarvoor heb ik deze code geschreven: 
+
+Ik heb lang moeten zoeken om de array zo te loggen hoe ik dat wilde, want ik had eerst alleen .map gevonden maar daarmee werden alle genres als hun eigen arrays naar de console gelogd. Maar ik wilde graag een grote array om er makkelijker mee te werken om er random genres uit te halen, dus ik ben .flatMap tegengekomen, die precies deed wat ik wilde. Hoe meer ik over arrays leer hoe meer zie ik in dat er steeds nog meer te leren is. Ik vind de logica van de arrays soms wel ingewikkeld om mee te werken, welke punt ik nou precies waar moet zetten en wanneer ik dingen "items" kan noemen, hoe je met arrays in arrays moet omgaan, maar ik snap er wel steeds meer van.
+
+<img width="718" alt="Screenshot 2025-03-21 at 14 48 39" src="https://github.com/user-attachments/assets/b778b5d5-0af7-4409-9c22-8084d9a0d9a2" />
 
 
 
