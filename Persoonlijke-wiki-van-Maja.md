@@ -161,6 +161,12 @@ Ik heb lang moeten zoeken om de array zo te loggen hoe ik dat wilde, want ik had
 
 <img width="718" alt="Screenshot 2025-03-21 at 14 48 39" src="https://github.com/user-attachments/assets/b778b5d5-0af7-4409-9c22-8084d9a0d9a2" />
 
+Daarna heb ik weer een nieuwe array aangemaakt om 4 random genres uit de vorige array te loggen, die ik voor de website zou kunnen gebruiken. Hiervoor heb ik een while loop aangemaakt, die ook checkt of de genre al in het array staat. Daarna heb ik die data in de input gezet zodat je deze genres kan selecteren.
+
+<img width="756" alt="Screenshot 2025-03-21 at 15 41 25" src="https://github.com/user-attachments/assets/b9a04ffc-c239-4045-a92b-d25fe356dea3" />
+
+<img width="668" alt="Screenshot 2025-03-21 at 15 50 27" src="https://github.com/user-attachments/assets/4a5dd6ea-528d-4ad3-976c-39fecf915b00" />
+
 
 
 ## Documentatie
