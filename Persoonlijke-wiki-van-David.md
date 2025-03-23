@@ -49,3 +49,16 @@ We begonnen met:
 
 
 
+# Week 5
+## Verbeelden en Conceptualiseren
+Tijdens het ontwerpen van de profielpagina ging ik kijken naar welke informatie wij allemaal verzamelden bij de aanmeldpagina en hoe ik deze kon verwerken in een profielpagina. Ik ben toen begonnen met LoFi schetsen op papier om zo tot verschillende layouts te komen. Uiteindelijk heb ik gekozen voor een makkelijke layout, waarin alles in het midden is gecentreerd. Dit scheelt ook tijd tijdens het maken van het responsive maken van de website. Zo was de grid die ik heb toegevoegd voor de opgeslagen artiesten ook responsive. 
+
+## Prototype en uitwerken. 
+Bij het responsive maken van de profielpagina’s heb ik gekozen om een responsive grid te gebruiken en alle persoonsinformatie te centreren in het midden. Ook font-sizes natuurlijk allemaal met em
+
+Bij de opgeslagen artiesten pagina heeft Sabrina ervoor gezorgd dat opgeslagen artiesten op deze pagina belanden. De vormgeving hiervan is mijn taak. Net zoals bij de profielpagina kon ik de grid en styling hiervan gemakkelijk hergebruiken. Wel heb ik kleine aanpassingen toegebracht, denk aan padding, font-weight, border-radius en grootte van foto. Wat bij deze pagina anders is dan bij de profielpagina is dat je kan filteren, sorteren en zoeken. Ik gebruik hiervoor List.js en om te oefenen de voorbeelden hiervan op dlo/codepen.io. De sorteer en zoekopties werkten op het begin nog niet, dus daarvoor heb ik nog verder onderzoek naar moeten doen waarom dit dan nog niet was. Ook had ik niet meteen de filter-optie toegevoegd, aangezien het nog niet zeker was waarop we konden filteren.
+
+Punten waar ik mij nu (21-03-2025) op wil focussen is het nog verder responsive maken van de website, door het toevoegen van een hamburgermenu, mediaqueries toe te voegen, en list.js nog verder toe te voegen. Ik denk namelijk zelf niet dat er dingen, zoals carousels, niet echt een optie zijn voor de pagina’s waar ik de vormgeving van doe.
+
+
+
