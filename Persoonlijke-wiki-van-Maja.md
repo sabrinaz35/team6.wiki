@@ -169,6 +169,17 @@ Daarna heb ik weer een nieuwe array aangemaakt om 4 random genres uit de vorige 
 
 
 
+Daarna ging ik aan de slag met de populariteits slider. Alleen lukte het mij ook na heel lang zoeken niet om de "value" van de slider te updaten bij het bewegen. Dus dat liet ik even liggen.
+
+
+<img width="1258" alt="Screenshot 2025-03-23 at 18 06 34" src="https://github.com/user-attachments/assets/6f7c8531-acdc-4445-aa13-cea7a9fcacb7" />
+
+Ik dacht dat het het beste zou zijn om eerst aan de slag te gaan en uit te zoeken hoe ik de genre filter alvast kan gebruiken om naar artiesten te zoeken. Ik kwam daarbij uit op een iets andere versie van mijn eerst bedachte code, die rekening houd met het feit dat van alle genres maar 1 gevonden moet worden die bij de artiest past. Alleen werkte deze versie helaas nog niet. Dus ik dacht dat het probleem waarschijnlijk was, dat ik de gegeven op een andere pagina doorgeef. Dus moet er iets gebeuren met sessio cookies. 
+
+<img width="1158" alt="Screenshot 2025-03-23 at 18 09 09" src="https://github.com/user-attachments/assets/ec204011-ceef-4990-9455-8be5496a0429" />
+
+
+
 ## Documentatie
 Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling
 
