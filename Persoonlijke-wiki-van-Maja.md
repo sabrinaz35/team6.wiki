@@ -174,9 +174,27 @@ Daarna ging ik aan de slag met de populariteits slider. Alleen lukte het mij ook
 
 <img width="1258" alt="Screenshot 2025-03-23 at 18 06 34" src="https://github.com/user-attachments/assets/6f7c8531-acdc-4445-aa13-cea7a9fcacb7" />
 
-Ik dacht dat het het beste zou zijn om eerst aan de slag te gaan en uit te zoeken hoe ik de genre filter alvast kan gebruiken om naar artiesten te zoeken. Ik kwam daarbij uit op een iets andere versie van mijn eerst bedachte code, die rekening houd met het feit dat van alle genres maar 1 gevonden moet worden die bij de artiest past. Alleen werkte deze versie helaas nog niet. Dus ik dacht dat het probleem waarschijnlijk was, dat ik de gegeven op een andere pagina doorgeef. Dus moet er iets gebeuren met sessio cookies. 
+Ik dacht dat het het beste zou zijn om eerst aan de slag te gaan en uit te zoeken hoe ik de genre filter alvast kan gebruiken om naar artiesten te zoeken. Ik kwam daarbij uit op een iets andere versie van mijn eerst bedachte code, die rekening houd met het feit dat van alle genres maar 1 gevonden moet worden die bij de artiest past. Alleen werkte deze versie helaas nog niet. Dus ik dacht dat het probleem waarschijnlijk was, dat ik de gegevens op een andere pagina doorgeef. Dus moet er iets gebeuren met session cookies. 
 
 <img width="1158" alt="Screenshot 2025-03-23 at 18 09 09" src="https://github.com/user-attachments/assets/ec204011-ceef-4990-9455-8be5496a0429" />
+
+
+Een dag later ging ik ook weer aan de slag om de slider pagina te fixen. Het probleem zat erin, dat een stukje code van boven een error gaf, dus de hele functie van het linken van de value aan de slider deed het niet. Dus nu was ik blij en klaar om aan de slag te gaan met het ophalen van een random artiest op basis van de opgegeven voorkeuren!
+
+<img width="1616" alt="Screenshot 2025-03-24 at 16 23 25" src="https://github.com/user-attachments/assets/0cddb91b-6f37-4340-b669-8820c13496c8" />
+
+De data van de genres en de slider moest dus opgeslagen worden in de session. Dus ik schreef een stukje backend code, om de data in de backend op te slaan en aan de user te koppelen. 
+
+<img width="671" alt="Screenshot 2025-03-24 at 16 24 42" src="https://github.com/user-attachments/assets/3706938b-9c3b-4a83-a6f9-05bcacaaaba3" />
+
+Deze data heb ik daarna door een eigen api fetch in de frontend opgehaald, om deze daar weer te kunnen gebruiken.
+
+<img width="956" alt="Screenshot 2025-03-24 at 16 26 09" src="https://github.com/user-attachments/assets/25c0292e-498e-403f-b550-94db7676a5bb" />
+
+Met deze data ben ik toen verder gegaan aan het stukje code wat ik al eerder had uitgeschreven om de artiesten te filteren. De functie checkt nu of de artiest populariteit kleiner of gelijk aan de slider value is en ook groter dan 10 (om te voorkomen dat artiesten worden geladen die geen nummers hebben geupload). Uit deze array kiez ik een random artiest met behulp van een math functie en vervang het ID gedeelte in de spotify iframe link met de ID van de artiest die wij hebben gevonden op basis van de voorkeuren.
+
+
+<img width="1133" alt="Screenshot 2025-03-24 at 16 29 30" src="https://github.com/user-attachments/assets/a22b54a4-d389-49d3-9520-29cab55c52a0" />
 
 
 
