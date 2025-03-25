@@ -20,8 +20,9 @@ Het is nog niet het definitieve scherm, maar we hebben een begin in het design g
 **_Welke belangen van de eindgebruiker heb je verwerkt in het concept?_**
 Ook ben ik deze week bezig geweest met een van de gebruikerseisen toepassen in onze site en dat is het toevoegen van de mogelijkheid om in te loggen en een account aan te maken. Uiteindelijk willen wij in de account de favorieten van de gebruiker kunnen opslaan en heb ik daar een start voor gemaakt, door het inloggen/account aanmaken gereed te maken. 
 
+Ik heb ook een aantal studenten gevraagd over waar zij het liefst naar luisteren of ze behoefte hebben om meer kleine artiesten tegen te komen. Dit was wel het geval, de antwoorden zijn terug te lezen in onze gezamenlijke wiki.
 
-## Orienteren en begrijpen
+## Oriënteren en begrijpen
 
 ### week 4
 **_In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?_**
@@ -100,6 +101,9 @@ Alleen we zagen door het bomen het bos niet meer, zelf zat ik op de route met he
 Dus hebben we uiteindelijk de hulp van Ivo weer ingeschakeld en die heeft ons in grote lijnen verteld hoe je dit het beste kon aanpakken. 
 
 
+### week 8
+Deze week heb ik ontzettend veel hulp gevraagd, omdat ik het niet meer zag en ook dingen waar ik simpelweg niet aan gedacht had om te gebruiken tijdens het oplossen van de problemen waar ik tegenaan liep. Zoals waarom de functie van het ontliken niet werkte etc. Dit wilde niet dus ik had het gevraagd en dan bleek het een veranderende waarde te zijn waardoor hij het niet deed. Hier had ik zelf op dat moment echt niet achter kunnen komen.
+
 ## Prototypen en uitwerken
 
 ### week 5 of 6
@@ -144,4 +148,14 @@ Uiteindelijk laat hij nu de opgeslagen artiesten allemaal zien.
 <img width="300" alt="Screenshot 2025-03-18 at 16 02 02" src="https://github.com/user-attachments/assets/7c04e6c6-772c-40b7-a960-a00d82c3150a" />
 <img width="300" alt="Screenshot 2025-03-18 at 11 58 13" src="https://github.com/user-attachments/assets/68c36011-0dfa-4abf-99e3-b3feeb2eae20" />
 
+Uiteindelijk wilde ik aan de slag gaan met een functie waarbij als je weer op de button klikt dat hij dan ontliked.
+
+### Week 8
+Hier ben ik in week 8 mee verder gegaan. Uiteindelijk op de manier waarop ik het probeerde met de syntaxes uit Mongodb werkte het niet dit was $pull en $push. Uiteindelijk ben ik gegaan voor op basis van advies van Ivo met de syntaxes die we in een van de eerste lessen hebben gehad wat javaScript je meegeeft. 
+
+Dit is met wat moeite gelukt, ik liep namelijk tegen verschillende dingen aan, ik gaf namelijk gegevens mee die konden veranderen gedurende de tijd, dus bleek de database helemaal niet up to date te zijn zodra je de artiest ontlikete. Dus nu heb ik alleen de Id meegegeven van de artiest, want deze verandert niet. 
+Alleen hierdoor liep ik weer tegen een ander probleem aan, waarbij de gegeven zoals afbeeldingen en naam niet meer uit de database kan halen, maar dat ik die nu direct vanuit de API moet opvragen. Met heel wat gestruggle heb ik uiteindelijk wel hulp gevraagd aan en Sonja en aan Maja, want Maja die was helemaal op de hoogte van de API.
+
+#### documentatie
+Daarnaast heb ik ook gewerkt aan de eerst opzet van onze Readme. Hierbij heb ik het voor nu nog globaal gehouden, omdat het nog mogelijk is dat een aantal dingen kunnen veranderen en we uiteindelijk nog kunnen aanvullen.
 
