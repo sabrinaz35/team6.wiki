@@ -196,6 +196,12 @@ Met deze data ben ik toen verder gegaan aan het stukje code wat ik al eerder had
 
 <img width="1133" alt="Screenshot 2025-03-24 at 16 29 30" src="https://github.com/user-attachments/assets/a22b54a4-d389-49d3-9520-29cab55c52a0" />
 
+Hierna heb ik de functie verder aangepast om ook op genres te filteren. Omdat er steeds maar 50 artiesten worden opgehaald, is de kans best klein dat er iemand tussen zit, die bij jouw filters past. Daarom heb ik een for loop toegoevoegd die 5 keer probeert te zoeken voordat hij een foutmelding stuurt. 
+
+<img width="1205" alt="Screenshot 2025-03-25 at 15 23 45" src="https://github.com/user-attachments/assets/327a98ce-8e47-4d06-a5e0-64294fe721bb" />
+
+Ik had al langer geen while loops meer gebruikt dus ik moest daarvoor weer even wat documentatie lezen, ook omdat ik nog weet dat ik het heel moeilijk begrijpen vond toen ik dit voor het eerst leerde. Maar ik kwam erachter dat ik tot nu toe al zo veel ingewikkeldere dingen had gedaan, dat dit eigenlijk heel makkelijk te doen was! Het moeilijkste om uit te vogelen was nog welke delen van mijn eerder functie ik in mijn while loop moest zetten en welke ik buiten moest laten. Maar het is gelukt!
+
 
 
 ## Documentatie
