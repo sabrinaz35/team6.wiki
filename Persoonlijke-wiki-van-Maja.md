@@ -202,6 +202,14 @@ Hierna heb ik de functie verder aangepast om ook op genres te filteren. Omdat er
 
 Ik had al langer geen while loops meer gebruikt dus ik moest daarvoor weer even wat documentatie lezen, ook omdat ik nog weet dat ik het heel moeilijk begrijpen vond toen ik dit voor het eerst leerde. Maar ik kwam erachter dat ik tot nu toe al zo veel ingewikkeldere dingen had gedaan, dat dit eigenlijk heel makkelijk te doen was! Het moeilijkste om uit te vogelen was nog welke delen van mijn eerder functie ik in mijn while loop moest zetten en welke ik buiten moest laten. Maar het is gelukt!
 
+Daarna dacht ik, dat het leuk zou zijn om nog een animatie toe te voegen voor tijdens het wachten. Dus ik heb een heel makkelijke loading animation aangemaakt in css en deze de class "hide" gegeven, waarmee ik display:none activeer, als de zoek loop niet actief is.
+
+<img width="1205" alt="Screenshot 2025-03-25 at 16 15 46" src="https://github.com/user-attachments/assets/f4ea95a4-cb43-4000-b022-ee83aa5bda05" />
+
+
+
+https://github.com/user-attachments/assets/52ce572a-6184-49a7-bd99-e3b67adebbb8
+
 
 
 ## Documentatie
