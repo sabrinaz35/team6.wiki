@@ -22,6 +22,9 @@ Ook ben ik deze week bezig geweest met een van de gebruikerseisen toepassen in o
 
 Ik heb ook een aantal studenten gevraagd over waar zij het liefst naar luisteren of ze behoefte hebben om meer kleine artiesten tegen te komen. Dit was wel het geval, de antwoorden zijn terug te lezen in onze gezamenlijke wiki.
 
+### Week 8
+Na de functie gemaakt te hebben voor het liken en ontliken, ben ik aan de slag gegaan om de styling van de button toe te voegen.
+
 ## Oriënteren en begrijpen
 
 ### week 4
