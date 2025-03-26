@@ -159,6 +159,18 @@ Hier ben ik in week 8 mee verder gegaan. Uiteindelijk op de manier waarop ik het
 Dit is met wat moeite gelukt, ik liep namelijk tegen verschillende dingen aan, ik gaf namelijk gegevens mee die konden veranderen gedurende de tijd, dus bleek de database helemaal niet up to date te zijn zodra je de artiest ontlikete. Dus nu heb ik alleen de Id meegegeven van de artiest, want deze verandert niet. 
 Alleen hierdoor liep ik weer tegen een ander probleem aan, waarbij de gegeven zoals afbeeldingen en naam niet meer uit de database kan halen, maar dat ik die nu direct vanuit de API moet opvragen. Met heel wat gestruggle heb ik uiteindelijk wel hulp gevraagd aan en Sonja en aan Maja, want Maja die was helemaal op de hoogte van de API.
 
-#### documentatie
+Daarnaast liep ik ook nog tegen een probleem aan dat als er op de button geklikt werd, zonder dat er ingelogd werd, dat er een foutmelding kwam, zowel in de localhost als in de terminal.
+<img width="500" alt="Screenshot 2025-03-26 at 09 59 02" src="https://github.com/user-attachments/assets/8aafcd5c-0247-4b03-9fbf-d1255e3a3ba2" />
+Dit was makkelijk op te lossen door een if else te schrijven met als de sessie niet bestaat dat dan de pagina naar het inlogscherm gaat. 
+
+` if (!req.session.user) {`
+    `return res.redirect("/inlog"); // Voorkomt fout als er geen sessie is`
+  `}`
+
+Na dat eens getest te hebben werkt het inderdaad en word je nu doorverwezen naar het inlog scherm. 
+
+#### Documentatie
 Daarnaast heb ik ook gewerkt aan de eerst opzet van onze Readme. Hierbij heb ik het voor nu nog globaal gehouden, omdat het nog mogelijk is dat een aantal dingen kunnen veranderen en we uiteindelijk nog kunnen aanvullen.
+
+Ook hou ik wekelijks bij waar ik tegenaanloop en hoe ik dit heb opgelost.
 
