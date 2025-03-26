@@ -174,3 +174,6 @@ Daarnaast heb ik ook gewerkt aan de eerst opzet van onze Readme. Hierbij heb ik 
 
 Ook hou ik wekelijks bij waar ik tegenaanloop en hoe ik dit heb opgelost.
 
+## Vakkundig ontwerpen
+Gedurende dit project ben ik hiermee aan de slag gegaan door mij te focussen op veiligheid in de website door een bcrypt toe te voegen aan onze inlog systeem en door samen met mijn groepsgenoten linter toe te voegen aan ons project.
+
