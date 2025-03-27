@@ -38,3 +38,6 @@ Ik heb me deze week erg gefocust op wat schermen Hi-fi te maken en dan met namen
 * -req. file
 * -req. body= method. gebruik je post form
 * -req. query= staat/url/zoek/filteren. Gebruik je method get 
+
+## Orienteren en begrijpen. 
+Gedurende week ben ik bezig geweest om de tuneder pagina in te delen en vorm te geven. Hiervoor moest ik twee knoppen genereren waarmee je kunt doorklikken of liken en disliken net als je ook op tinder kunt doen. Hiervoor heb ik eerst even de theorie doorlopen die op DLO te vinden was. Keyframes 
