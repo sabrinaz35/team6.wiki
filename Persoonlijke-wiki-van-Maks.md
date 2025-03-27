@@ -69,7 +69,7 @@ Daarbij ben ik met maja aan het uitvogelen om de API van spotify in de carrousel
   </div>
 
 ***
-
+ <!-- Additional required wrapper -->
 console.log("1")
 const swiper = new Swiper('.swiper', {
   // Optional parameters
