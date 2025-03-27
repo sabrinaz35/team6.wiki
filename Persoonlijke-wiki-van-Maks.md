@@ -41,6 +41,7 @@ Ik heb me deze week erg gefocust op wat schermen Hi-fi te maken en dan met namen
 
 ## Orienteren en begrijpen. 
 Gedurende week ben ik bezig geweest om de tuneder pagina in te delen en vorm te geven. Hiervoor moest ik twee knoppen genereren waarmee je kunt doorklikken of liken en disliken net als je ook op tinder kunt doen. Hiervoor heb ik eerst even de theorie doorlopen die op DLO te vinden was. Keyframes hier ben ik deel uit gekomen ook heb ik via internet het een en ander kunnen vinden. Door dat het gebroken twee afbeeldingen zijn kon ik ze los van elkaar aanroepen met javascript en laten bewegen. 
+
 <img width="400" alt="Scherm­afbeelding 2025-03-27 om 14 09 44" src="https://github.com/user-attachments/assets/691376cc-d3ea-43b2-8cae-9428dcd96e87" />
 
 Ik ben veel bezig geweest op de Tunederpagina en ze frontend van de andere paginas met name vormgeven op figma. Maar deze week ben ik ook mijzelf gaan verdiepen in swiper. Dit moet ik zeggen vind ik erg lastig aangezien ik er niet helemaal uitkwam. Ik heb de docent erbij gehaald aangezien het swiper gedeelte wel erg lastig vond eerst dachten we dat het eventueel door de helmet element kwam maar uiteindelijk starte ik de server op een foute manier! Ik deed node server.js ipv npm start hahah dat was heel erg suf van mij!  
