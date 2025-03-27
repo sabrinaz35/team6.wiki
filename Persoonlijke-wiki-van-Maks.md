@@ -48,6 +48,7 @@ Ik ben veel bezig geweest op de Tunederpagina en ze frontend van de andere pagin
 Maja heeft afgelopen week erg hard gewerkt op de Api van spotify zo te implementeren dat je random 4 genres krijgt en hieruit kunt kiezen en als hier niks leuks tussen zit voor je dat je hem kunt reloaden. Nu ga ik daarmee aan de slag om deze met CSS en eventuele javascript vorm te geven zodat het er ook vet uit komt te zien. Ik zat te denken om de loading element om te zetten met javascript door bijvoorbeeld een cd wat gaat draaien zodat je toch een leuk effect krijgt als er iets gaat laten. 
 
 Daarbij ben ik met maja aan het uitvogelen om de API van spotify in de carrousel te krijgen aangezien ik het toch nog best ingewikkeld vindt en maja daar wel goed bij kan helpen zodat ik het ook begrijp. Hopelijk heb ik deze volgende week helemaal af zodat dat gefixt is en zo alles kunnen laten werken op elkaar. Daarbij heb ik de code van Swiper van het internet gehaald die hieronder. 
+
  <div class="swiper">
     <!-- Additional required wrapper -->
     <div class="swiper-wrapper">
