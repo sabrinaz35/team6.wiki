@@ -45,3 +45,25 @@ Gedurende week ben ik bezig geweest om de tuneder pagina in te delen en vorm te 
 Ik ben veel bezig geweest op de Tunederpagina en ze frontend van de andere paginas met name vormgeven op figma. Maar deze week ben ik ook mijzelf gaan verdiepen in swiper. Dit moet ik zeggen vind ik erg lastig aangezien ik er niet helemaal uitkwam. Ik heb de docent erbij gehaald aangezien het swiper gedeelte wel erg lastig vond eerst dachten we dat het eventueel door de helmet element kwam maar uiteindelijk starte ik de server op een foute manier! Ik deed node server.js ipv npm start hahah dat was heel erg suf van mij!  
 
 ## Prototype en uitwerken. 
+Maja heeft afgelopen week erg hard gewerkt op de Api van spotify zo te implementeren dat je random 4 genres krijgt en hieruit kunt kiezen en als hier niks leuks tussen zit voor je dat je hem kunt reloaden. Nu ga ik daarmee aan de slag om deze met CSS en eventuele javascript vorm te geven zodat het er ook vet uit komt te zien. Ik zat te denken om de loading element om te zetten met javascript door bijvoorbeeld een cd wat gaat draaien zodat je toch een leuk effect krijgt als er iets gaat laten. 
+
+Daarbij ben ik met maja aan het uitvogelen om de API van spotify in de carrousel te krijgen aangezien ik het toch nog best ingewikkeld vindt en maja daar wel goed bij kan helpen zodat ik het ook begrijp. Hopelijk heb ik deze volgende week helemaal af zodat dat gefixt is en zo alles kunnen laten werken op elkaar. Daarbij heb ik de code van Swiper van het internet gehaald die hieronder. 
+ <div class="swiper">
+    <!-- Additional required wrapper -->
+    <div class="swiper-wrapper">
+      <!-- Slides -->
+      <div class="swiper-slide">Slide 1</div>
+      <div class="swiper-slide">Slide 2</div>
+      <div class="swiper-slide">Slide 3</div>
+      ...
+    </div>
+    <!-- If we need pagination -->
+    <div class="swiper-pagination"></div>
+  
+    <!-- If we need navigation buttons -->
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  
+    <!-- If we need scrollbar -->
+    <div class="swiper-scrollbar"></div>
+  </div>
