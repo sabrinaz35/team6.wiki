@@ -74,4 +74,6 @@ Daarbij ben ik met maja aan het uitvogelen om de API van spotify in de carrousel
     <div class="swiper-scrollbar"></div>
   </div>
 
+Dingen waar ik mij nu echt even op wil focussen zijn de tunederpagina afmaken kwa visualisatie en de genre kies pagina's afmaken kwa vormgeving. Daarna wil ik mij focussen op de reflectie van dit project.  
+
 # Week 6
