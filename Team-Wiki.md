@@ -59,7 +59,7 @@ Muziek managers die op zoek zijn naar nieuw talent.
 4. In kunnen loggen/account aanmaken
 5. Suggesties kunnen bekijken
 
-### Look en feel
+### Look en feel + styleguide
 * Lichte kleuren
 * Qua popularity iets terug laten komen op de achtergrond
 
@@ -179,6 +179,17 @@ Wij hebben een moodboard gemaakt om een beetje de look en de feel van ons app te
 <img width="300" alt="Screenshot 2025-03-02 at 15 59 54" src="https://github.com/user-attachments/assets/ea2b38ba-3be6-404e-8eef-60098e2243d8" />
 <img width="300" alt="Screenshot 2025-03-02 at 15 59 59" src="https://github.com/user-attachments/assets/90b67d24-c2a4-4285-ac17-d85d8d2cac00" />
 
+## Hi-fi wireframes 
+Uiteindelijk hebben wij de stijlgids, look en feel samengevoegd met de lo-fi wireframes en daar zijn de volgende schermen uitgekomen.
+
+<img width="300" alt="Screenshot 2025-03-27 at 15 11 14" src="https://github.com/user-attachments/assets/e398f5e6-21ab-40e0-9dfe-a021dba90e28" />
+
+<img width="300" alt="Screenshot 2025-03-27 at 15 11 20" src="https://github.com/user-attachments/assets/0f5ec2a1-e200-400a-91cb-20e80384038b" />
+
+<img width="500" alt="Screenshot 2025-03-27 at 15 11 32" src="https://github.com/user-attachments/assets/bcd263c4-3e56-43b6-82ea-d71eba46ec9c" />
+
+
+
 ## Veiligheid 
 In onze site maken wij gebruik van de xss module, waarbij de gegevens die door een gebruiker ingevuld worden eerst worden gecontroleerd en daarna worden opgeslagen. 
 Daarnaast maken wij gebruik van een bcrypt, dit zorgt ervoor dat de wachtwoorden als hash worden opgeslagen in onze database en niet voor iedereen "makkelijk" te verkrijgen is.
@@ -194,6 +205,22 @@ Wij hebben de localhost even door de lighthouse check gehaald.
 
 Het grootste probleem ligt bij onze site bij de images, die moeten wij kleiner maken om zo de performance en alles een beetje te verbeteren.
 
+## Evaluatie Library's 
+We hebben een aantal library's gebruikt in onze site:
+De teamleden die dit hebben toegepast die hebben zich hier zorgvuldig in verdiept en hieronder hebben wij een korte opsomming + de functie die het heeft.
+
+* bcryptjs: Bcrypt zorgt er namelijk voor dat de gegeven wachtwoord gehasht wordt in onze database, dit creërt veiligheid voor de gegevens van de gebruiker. 
+* cors: Backend als een soort API in de frontend te gebruiken.
+* dotenv: Hierin worden alle wachtwoorden van de site in bewaard, zodat dit niet open een bloot op de server te zien is.
+* ejs: Dit is om de templates mogelijk te maken voor de head, header en de footer.
+* express: Deze gebruiken voor de routes om die te kunnen definieren en mogelijk te maken. 
+* express-session: Deze gebruiken we om een gebruiker in een sessie te kunnen plaatsen en om te kijken of de gebruiker nog actief is op de website.
+* helmet: Deze library's zorgt ervoor dat er niet zomaar elementen van buitenaf zomaar in de website gezet kunnen worden. 
+* list.js: Dit gebruiken wij om in onze opgeslagen-artiesten pagina te kunnen filteren.
+* mongodb: Dit gebruiken wij om bij onze database te kunnen komen waar wij onze gebruikers in opslaan en de favorieten die zij hebben en dat weer terug te kunnen halen.
+* Multer: Hiermee kan je je eigen account een profielfoto geven en deze daarbij ook opslaan in de database.
+* request: Om de token te kunnen ophalen in de backend voor de API.
+* xss: Hierdoor halen ze de gegevens nog eens door een check om te kijken of er geen gekke tekens in staan. 
 
 ## Testen/Prototyping bij de doelgroep
 
