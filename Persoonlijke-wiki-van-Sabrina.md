@@ -171,8 +171,12 @@ Na dat eens getest te hebben werkt het inderdaad en word je nu doorverwezen naar
 
 #### Documentatie
 Daarnaast heb ik ook gewerkt aan de eerst opzet van onze Readme. Hierbij heb ik het voor nu nog globaal gehouden, omdat het nog mogelijk is dat een aantal dingen kunnen veranderen en we uiteindelijk nog kunnen aanvullen.
-
 Ook hou ik wekelijks bij waar ik tegenaanloop en hoe ik dit heb opgelost.
+
+#### **Error**
+
+Tijdens een van de lessen kreeg ik een error 404 dat hij de pagina niet kan vinden en ik dacht dat het aan de ejs pagina's kwam. Nu heeft Ivo en Danny hier beide naar gekeken en er was een mogelijke oplossing en dat was om minder te redirecten, dus dat zou dan betekenen dat de hele code omgegooid zou moeten worden. Nu is het zo dat de laatste week al tegemoet gaan en dat het een te veel gedoe gaat worden om dit aan te passen. Ik heb er daarom in overleg met een aantal groepsgenoten ervoor gekozen om dat onderdeel weg te laten, want het is ten slotte iets wat dubbel wordt weergegeven op onze website. 
+
 
 ## Vakkundig ontwerpen
 Gedurende dit project ben ik hiermee aan de slag gegaan door mij te focussen op veiligheid in de website door een bcrypt toe te voegen aan onze inlog systeem en door samen met mijn groepsgenoten linter toe te voegen aan ons project.
