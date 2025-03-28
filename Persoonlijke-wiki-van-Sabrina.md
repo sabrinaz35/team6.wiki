@@ -12,35 +12,7 @@ Voor de technische analyse ben ik de opdrachten die wij als huiswerk op kregen g
 Naast dat onderzoek gedaan te hebben heb ik mij ook verdiept in de volgende library's en deze toegepast in onze prototype. 
 Dat zijn Multer, BCrypt en Sessions. Ook heb ik mij een beetje verdiept in Slug om te kijken of dit relevant is voor onze prototype.
 
-
-#### Gebruikers analyse
-Ik heb een onderzoek gedaan naar wat de gebruiker wil aan de hand van een aantal vragen te stellen. Om te kijken of er een daadwerkelijke behoefte is naar een website waarbij je kan zoeken naar kleine artiesten. Daarnaast heb ik voor een deel geholpen bij het schrijven van de job stories om die behoefte in kaart te brengen. 
-
-
-### Conceptualiseren en verbeelden
-#### Visueel communiceren
-Dit heb ik laten zien door de lo-fi een beetje om te toveren naar me-fi schermen, ik heb daarbij mee geholpen en daarbij een aantal ideeën proberen te verbeelden. Zoals het scherm hieronder:
-
-<img width="200" alt="Screenshot 2025-03-04 at 09 36 31" src="https://github.com/user-attachments/assets/4ce7e1c8-eec1-4649-817a-1fed90193ea1" />
-<img width="200" alt="Screenshot 2025-03-06 at 11 56 09" src="https://github.com/user-attachments/assets/90b6006c-a59e-4a0d-acfa-10c68c171c95" />
-
-Het is nog niet het definitieve scherm, maar we hebben een begin in het design gemaakt. Ik heb hierbij rekening gehouden met de stijlgids die gemaakt is door Maks. Ook heb ik deze week een beetje het scherm voor het swipen een beetje gevisualiseerd waarvan het een van de mogelijkheden zou kunnen zijn voor onze site.
-
-
-**_Welke belangen van de eindgebruiker heb je verwerkt in het concept?_**
-Ook ben ik deze week bezig geweest met een van de gebruikerseisen toepassen in onze site en dat is het toevoegen van de mogelijkheid om in te loggen en een account aan te maken. Uiteindelijk willen wij in de account de favorieten van de gebruiker kunnen opslaan en heb ik daar een start voor gemaakt, door het inloggen/account aanmaken gereed te maken. 
-
-Ik heb ook een aantal studenten gevraagd over waar zij het liefst naar luisteren of ze behoefte hebben om meer kleine artiesten tegen te komen. Dit was wel het geval, de antwoorden zijn terug te lezen in onze gezamenlijke wiki.
-
-### Week 8
-Na de functie gemaakt te hebben voor het liken en ontliken, ben ik aan de slag gegaan om de styling van de button toe te voegen.
-
-## Oriënteren en begrijpen
-
-### week 4
-**_In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?_**
 Deze week heb ik mij verdiept in het toepassen en gebruik van xss om de gegeven data van de gebruiker zo veilig mogelijk over te laten brengen naar de database en het toepassen en gebruik van Bcrypt in de code. Dit heeft er voor gezorgd dat de wachtwoorden niet te zien zijn in de database, maar door de gebruiker aangemaakte wachtwoorden wel gebruikt kan worden. Ik had per ongeluk eerder tijdens het schrijven van de code van het inloggen zelf ook al bcrypt erin staan, maar ik wist niet wat dat was, dus had ik het weg gehaald. Nu uiteindelijk heb ik het toch weer toegevoegd en weet ik ook wat het doet.
-
 
 **_Hoe heb je ze gevalideerd?_**
 Deze heb ik gevalideerd door het te testen in een terminal door een aantal gebruikers toe te voegen. Er stond op een gegeven moment ook een stuk code in het [voorbeeld](https://github.com/dcodeIO/bcrypt.js) en daar stond een string met "B4c0/\/" erin. Nu had ik even een moment genomen om te testen of hier een andere bcrypt uit zo komen, en dat was wel het geval, alleen kon ik deze later lastig ophalen omdat het een string was en het niet makkelijk kon vergelijken van de wachtwoorden met het inloggen. 
@@ -61,6 +33,11 @@ Zoals hieronder:
         //Xss is niet nodig voor de password omdat daar al de bcrypt voor gebruikt wordt
         password: hashedPassword,
       }`
+
+
+
+
+
 
 ### Week 5
 **_In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?_** 
@@ -89,6 +66,29 @@ Alleen dit werkte niet, omdat hij alleen een scherm aangaf met "pages/profiel". 
 Dat heb ik simpelweg gedaan door de localhost te openen, een al bestaande account te gebruiken om in te loggen en dan uiteindelijk op het account te klikken en weer op uitloggen en daar weer op account te klikken. 
 
 Voor de gebruiksvriendelijkheid hiervan denk ik dat het wel verstandig is om ook een melding toe te voegen voor de gebruiker om aan te geven dat het uitloggen is gelukt.
+
+#### Gebruikers analyse
+Ik heb een onderzoek gedaan naar wat de gebruiker wil aan de hand van een aantal vragen te stellen. Om te kijken of er een daadwerkelijke behoefte is naar een website waarbij je kan zoeken naar kleine artiesten. Daarnaast heb ik voor een deel geholpen bij het schrijven van de job stories om die behoefte in kaart te brengen. 
+
+
+### Conceptualiseren en verbeelden
+#### Visueel communiceren
+Dit heb ik laten zien door de lo-fi een beetje om te toveren naar me-fi schermen, ik heb daarbij mee geholpen en daarbij een aantal ideeën proberen te verbeelden. Zoals het scherm hieronder:
+
+<img width="200" alt="Screenshot 2025-03-04 at 09 36 31" src="https://github.com/user-attachments/assets/4ce7e1c8-eec1-4649-817a-1fed90193ea1" />
+<img width="200" alt="Screenshot 2025-03-06 at 11 56 09" src="https://github.com/user-attachments/assets/90b6006c-a59e-4a0d-acfa-10c68c171c95" />
+
+Het is nog niet het definitieve scherm, maar we hebben een begin in het design gemaakt. Ik heb hierbij rekening gehouden met de stijlgids die gemaakt is door Maks. Ook heb ik deze week een beetje het scherm voor het swipen een beetje gevisualiseerd waarvan het een van de mogelijkheden zou kunnen zijn voor onze site.
+
+
+**_Welke belangen van de eindgebruiker heb je verwerkt in het concept?_**
+Ook ben ik deze week bezig geweest met een van de gebruikerseisen toepassen in onze site en dat is het toevoegen van de mogelijkheid om in te loggen en een account aan te maken. Uiteindelijk willen wij in de account de favorieten van de gebruiker kunnen opslaan en heb ik daar een start voor gemaakt, door het inloggen/account aanmaken gereed te maken. 
+
+Ik heb ook een aantal studenten gevraagd over waar zij het liefst naar luisteren of ze behoefte hebben om meer kleine artiesten tegen te komen. Dit was wel het geval, de antwoorden zijn terug te lezen in onze gezamenlijke wiki.
+
+### Week 8
+Na de functie gemaakt te hebben voor het liken en ontliken, ben ik aan de slag gegaan om de styling van de button toe te voegen.
+
 
 ## Samen ontwerpen
 ### week 4
