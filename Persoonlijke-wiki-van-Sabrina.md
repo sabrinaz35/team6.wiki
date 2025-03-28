@@ -4,14 +4,14 @@ Voordat ik startte met dit project had ik geen ervaring met databases, servers e
 Ik heb deze weken het meeste moeite gehad met het code schrijven in de server waarbij je die post, get request verwerkt van de formulieren die je invult, maar ook met de manier waarop je een database aan je server/code moet verbinden en daar dan dingen uit kan halen.
 
 ## Oriënteren en begrijpen
-
-#### Technische analyse
+### Technische analyse
 Ik heb mij tijdens deze eerste weken bezig gehouden met het onderzoek doen naar of er iets al bestaat binnen ons idee en of wij daar wat van kunnen gebruiken of juist inspiratie uit kunnen halen. Ik heb een analyse gedaan naar de mogelijk bestaande apps/sites wat overeen zou kunnen komen met ons idee, daarbij kwam ik eigenlijk alleen sites tegen waar de artiesten zich konden gaan aanmelden om kleine optredens te doen.
 Voor de technische analyse ben ik de opdrachten die wij als huiswerk op kregen gaan maken, ik merkte dat ik wel veelste snel wilde om alles te doen en onder de knie te krijgen, maar dat hij bij mij juist van belang is om het stapsgewijs te doen. 
 
 Naast dat onderzoek gedaan te hebben heb ik mij ook verdiept in de volgende library's en deze toegepast in onze prototype. 
 Dat zijn Multer, BCrypt en Sessions. Ook heb ik mij een beetje verdiept in Slug om te kijken of dit relevant is voor onze prototype.
 
+#### database Mongodb en bcrypt
 Deze week heb ik mij verdiept in het toepassen en gebruik van xss om de gegeven data van de gebruiker zo veilig mogelijk over te laten brengen naar de database en het toepassen en gebruik van Bcrypt in de code. Dit heeft er voor gezorgd dat de wachtwoorden niet te zien zijn in de database, maar door de gebruiker aangemaakte wachtwoorden wel gebruikt kan worden. Ik had per ongeluk eerder tijdens het schrijven van de code van het inloggen zelf ook al bcrypt erin staan, maar ik wist niet wat dat was, dus had ik het weg gehaald. Nu uiteindelijk heb ik het toch weer toegevoegd en weet ik ook wat het doet.
 
 **_Hoe heb je ze gevalideerd?_**
@@ -39,11 +39,10 @@ Zoals hieronder:
 
 
 
-### Week 5
-**_In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?_** 
+#### Week 5 sessions
 Deze week ben ik verder gegaan met het verdiepen in sessions van de inlog. Hieronder zie je de code waar ik mij op heb verdiept.
 
-En daarbij kwamen verschillende vragen kijken, zoals moet je die secret in de dotenv zetten. Dit is dus wel het geval, ik heb dit gemakkelijk nagevraagd aan Chatgpt.
+En daarbij kwamen verschillende vragen kijken, zoals moet je die secret in de dotenv zetten. Dit is dus wel het geval, ik heb dit gemakkelijk nagevraagd aan Chatgpt. Nu moet ik wel zeggen dat Chatgpt op dit moment wel heeft geholpen om deze kleine vraag te beantwoorden. 
 
 <img width="500" alt="Screenshot 2025-03-10 at 13 08 25" src="https://github.com/user-attachments/assets/546ed6e4-88a8-43fa-b24e-79ca0438a9a4" />
 
@@ -67,12 +66,12 @@ Dat heb ik simpelweg gedaan door de localhost te openen, een al bestaande accoun
 
 Voor de gebruiksvriendelijkheid hiervan denk ik dat het wel verstandig is om ook een melding toe te voegen voor de gebruiker om aan te geven dat het uitloggen is gelukt.
 
-#### Gebruikers analyse
+### Gebruikers analyse
 Ik heb een onderzoek gedaan naar wat de gebruiker wil aan de hand van een aantal vragen te stellen. Om te kijken of er een daadwerkelijke behoefte is naar een website waarbij je kan zoeken naar kleine artiesten. Daarnaast heb ik voor een deel geholpen bij het schrijven van de job stories om die behoefte in kaart te brengen. 
 
 
 ## Conceptualiseren en verbeelden
-#### Visueel communiceren
+### Visueel communiceren
 Dit heb ik laten zien door de lo-fi een beetje om te toveren naar me-fi schermen, ik heb daarbij mee geholpen en daarbij een aantal ideeën proberen te verbeelden. Zoals het scherm hieronder:
 
 <img width="200" alt="Screenshot 2025-03-04 at 09 36 31" src="https://github.com/user-attachments/assets/4ce7e1c8-eec1-4649-817a-1fed90193ea1" />
@@ -86,12 +85,13 @@ Ook ben ik deze week bezig geweest met een van de gebruikerseisen toepassen in o
 
 Ik heb ook een aantal studenten gevraagd over waar zij het liefst naar luisteren of ze behoefte hebben om meer kleine artiesten tegen te komen. Dit was wel het geval, de antwoorden zijn terug te lezen in onze gezamenlijke wiki.
 
-### Week 8
+#### Week 8
 Na de functie gemaakt te hebben voor het liken en ontliken, ben ik aan de slag gegaan om de styling van de button toe te voegen.
 
 
 ## Samen ontwerpen
-### week 4
+### Hulp vragen
+#### week 4
 _**Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?**_
 In het begin van deze week had ik ontzettend veel moeite met het begrijpen van de connectie tussen mongo database en daar dan bijvoorbeeld inlog gegevens uit op te halen. Daarom heb ik hulp gevraagd aan Ivo en die heeft mij geholpen, omdat ik er samen met chatGpt al helemaal niet uitkwam. Nu ben ik op een punt dat ik het wel veel beter begrijp dan daarvoor.
 
@@ -118,8 +118,8 @@ Dus hebben we uiteindelijk de hulp van Ivo weer ingeschakeld en die heeft ons in
 Deze week heb ik ontzettend veel hulp gevraagd, omdat ik het niet meer zag en ook dingen waar ik simpelweg niet aan gedacht had om te gebruiken tijdens het oplossen van de problemen waar ik tegenaan liep. Zoals waarom de functie van het ontliken niet werkte etc. Dit wilde niet dus ik had het gevraagd en dan bleek het een veranderende waarde te zijn waardoor hij het niet deed. Hier had ik zelf op dat moment echt niet achter kunnen komen.
 
 ## Prototypen en uitwerken
-
-### week 5 of 6
+### prototype ontwikkeling
+#### week 5 of 6
 Een van deze weken ben ik bezig geweest met het toevoegen van Multer aan onze site. Zodat je tijden het inloggen een profielfoto kan toevoegen en het toch wat persoonlijker kan maken. 
 
 De eerste stappen van het toevoegen verliepen goed en gemakkelijk, zoals het downloaden van Multer en het toevoegen aan de code.
@@ -143,7 +143,7 @@ Ik wist vooraf niet dat je variabelen en een path lokaal samen kon voegen om zo 
 
 <img width="500" alt="Screenshot 2025-03-14 at 10 17 55" src="https://github.com/user-attachments/assets/014c4e14-6b4c-452f-852c-a2b94ede9f2e" />
 
-### week 6 of 7
+#### week 6 of 7
 Deze week ben ik aan de gang gegaan met de functie opslaan in favorieten. A.d.h.v. een richtlijn die Ivo gegeven had ben ik te werk gegaan.
 {img van die instructie}
 
@@ -163,7 +163,7 @@ Uiteindelijk laat hij nu de opgeslagen artiesten allemaal zien.
 
 Uiteindelijk wilde ik aan de slag gaan met een functie waarbij als je weer op de button klikt dat hij dan ontliked.
 
-### Week 8
+#### Week 8
 Hier ben ik in week 8 mee verder gegaan. Uiteindelijk op de manier waarop ik het probeerde met de syntaxes uit Mongodb werkte het niet dit was $pull en $push. Uiteindelijk ben ik gegaan voor op basis van advies van Ivo met de syntaxes die we in een van de eerste lessen hebben gehad wat javaScript je meegeeft. 
 
 Dit is met wat moeite gelukt, ik liep namelijk tegen verschillende dingen aan, ik gaf namelijk gegevens mee die konden veranderen gedurende de tijd, dus bleek de database helemaal niet up to date te zijn zodra je de artiest ontlikete. Dus nu heb ik alleen de Id meegegeven van de artiest, want deze verandert niet. 
@@ -179,11 +179,11 @@ Dit was makkelijk op te lossen door een if else te schrijven met als de sessie n
 
 Na dat eens getest te hebben werkt het inderdaad en word je nu doorverwezen naar het inlog scherm. 
 
-#### Documentatie
+### Documentatie
 Daarnaast heb ik ook gewerkt aan de eerst opzet van onze Readme. Hierbij heb ik het voor nu nog globaal gehouden, omdat het nog mogelijk is dat een aantal dingen kunnen veranderen en we uiteindelijk nog kunnen aanvullen.
 Ook hou ik wekelijks bij waar ik tegenaanloop en hoe ik dit heb opgelost.
 
-#### **Error**
+#### **Error handling**
 
 Tijdens een van de lessen kreeg ik een error 404 dat hij de pagina niet kan vinden en ik dacht dat het aan de ejs pagina's kwam. Nu heeft Ivo en Danny hier beide naar gekeken en er was een mogelijke oplossing en dat was om minder te redirecten, dus dat zou dan betekenen dat de hele code omgegooid zou moeten worden. Nu is het zo dat de laatste week al tegemoet gaan en dat het een te veel gedoe gaat worden om dit aan te passen. Ik heb er daarom in overleg met een aantal groepsgenoten ervoor gekozen om dat onderdeel weg te laten, want het is ten slotte iets wat dubbel wordt weergegeven op onze website. 
 
@@ -196,12 +196,35 @@ Dus uiteindelijk werkte die if else hierboven ook. Uit dit moment heb ik echt on
 Dit gaf mij toch ook weer de moed om het voor dat dat andere probleem ook nog een poging te wagen. En dit was succesvol. Ook hierbij was het probleem dat bepaalde elementen not defined waren.
 <img width="500" alt="Screenshot 2025-03-28 at 08 51 19" src="https://github.com/user-attachments/assets/e126d67c-31ef-4846-ad8b-074a89923537" />
 
-
 Daarnaast had ik deze week ook een constante error met daarin dat hij de gehele opgeslagen-artiesten pagina om een of andere reden niet meer op kon halen, dit bleek te komen door onze placeholder op de index pagina, die heeft namelijk geen id vanuit de API omdat het een zelf gemaakte placeholder is. Nu heb ik daar een stukje code voor geschreven, dat als de waarde "" is dat hij dan niks doet met die gegevens, dus ook niet opslaat in de database, waardoor de error eigenlijk wordt voorkomen.
 
 <img width="500" alt="Screenshot 2025-03-27 at 15 45 20" src="https://github.com/user-attachments/assets/731dbf83-9b95-4ac2-a8da-fec6319c9464" />
 
+## Georganiseerd ontwerpen
+### Projectplanning
+Wij hebben met elkaar in het begin afgesproken waarbij we gingen werken met issues, waarin ieder de functionaliteit zet en vanuit daar dan een branch maakt om in te werken. Dit was voor mij en hele fijne manier om in te werken, je creeërde eigenlijk een soort afvink lijstje en een mooi overzicht met wat er allemaal nog gedaan moest worden.
 
+### Verslaglegging
+Wij hebben gewoon als groepszijnde wekelijks een beetje onze documentatie aangepast, in het begin meer dan later en daarbij ook de stijlgids en schermen toegevoegd in de team wiki.
+
+## Professioneel ontwerpen
+### Zelfreflectie
+Tijdens dit project hebben we in een team van vier gewerkt en in het begin ging het naar mijn idee nog wat stroef, omdat heel Github nieuw was en we allemaal met branches begonnen te werken. En waarbij wij voor het eerst een merge conflicten kregen, waarbij we samen hebben gekeken naar de code, wat er verschillend was aan de code. Dat vond ik wel ontzettend fijn.
+
+Ook was in het begin eigenlijk nog lastig wie welke rol zou aannemen qua frontend en backend, maar dat is geleidelijk aan zo gelopen als dat het nu is en dat verliep naar mij idee wel heel fijn. 
+
+Soms vond ik het wel lastig als er weer merges plaats vonden waarbij de code waarin jij zit te werken oude code is en je eigenlijk de meest nieuwe code nodig hebt. Waarbij ik toen gewoon mijn deel dat werkte ook mergede en daarna weer een nieuwe issue aan had gemaakt om de meest actuele code te krijgen. Ik heb er eerlijk gezegd ook niet naar gekeken of er een mogelijkheid is om dit tussentijds ook nog te doen.
+
+#### Gebruik van Chatgpt
+Tijdens dit project heb ik veel gebruik gemaakt van Chatgpt en ik heb daardoor ook wel een sterkere mening erover gekregen. Het is natuurlijk heel makkelijk om Chatgpt alles te laten schrijven, maar achteraf begreep ik er niks van. Daarnaast als je een klein vraagje hebt zoals ik eerder in dit verslag ook had over de session codes enzo of dat handig is om in de dotenv te zetten dan weer wel. 
+
+Ik denk dat Chatgpt mij meer problemen heeft bezorgt dan heeft opgelost, waardoor ik de laatste weken van Chatgpt af ben gestapt en de vragen/ problemen die ik had gewoon naar de docent toe te stappen.
+
+### Verantwoordelijkheid nemen
+In deze wiki ga je de globale voorbeelden lezen van mijn leerproces en daarbij de keuzes die ik heb gemaakt benoemd. Zoals de keuze waarom wij niet voor Slug hebben gekozen.
+
+### Presenteren 
+Tijdens de feedback sessies heb ik mijn werk laten zien en aan de hand van visuele ondersteuning en daarbij benoemd wat ik heb gedaan en waar ik nog aan ga werken.
 
 ## Vakkundig ontwerpen
 Gedurende dit project ben ik hiermee aan de slag gegaan door mij te focussen op veiligheid in de website door een bcrypt toe te voegen aan onze inlog systeem en door samen met mijn groepsgenoten linter toe te voegen aan ons project.
