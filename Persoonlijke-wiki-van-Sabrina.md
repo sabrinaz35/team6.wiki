@@ -3,7 +3,7 @@ Voordat ik startte met dit project had ik geen ervaring met databases, servers e
 
 Ik heb deze weken het meeste moeite gehad met het code schrijven in de server waarbij je die post, get request verwerkt van de formulieren die je invult, maar ook met de manier waarop je een database aan je server/code moet verbinden en daar dan dingen uit kan halen.
 
-### Oriënteren en begrijpen
+## Oriënteren en begrijpen
 
 #### Technische analyse
 Ik heb mij tijdens deze eerste weken bezig gehouden met het onderzoek doen naar of er iets al bestaat binnen ons idee en of wij daar wat van kunnen gebruiken of juist inspiratie uit kunnen halen. Ik heb een analyse gedaan naar de mogelijk bestaande apps/sites wat overeen zou kunnen komen met ons idee, daarbij kwam ik eigenlijk alleen sites tegen waar de artiesten zich konden gaan aanmelden om kleine optredens te doen.
@@ -71,7 +71,7 @@ Voor de gebruiksvriendelijkheid hiervan denk ik dat het wel verstandig is om ook
 Ik heb een onderzoek gedaan naar wat de gebruiker wil aan de hand van een aantal vragen te stellen. Om te kijken of er een daadwerkelijke behoefte is naar een website waarbij je kan zoeken naar kleine artiesten. Daarnaast heb ik voor een deel geholpen bij het schrijven van de job stories om die behoefte in kaart te brengen. 
 
 
-### Conceptualiseren en verbeelden
+## Conceptualiseren en verbeelden
 #### Visueel communiceren
 Dit heb ik laten zien door de lo-fi een beetje om te toveren naar me-fi schermen, ik heb daarbij mee geholpen en daarbij een aantal ideeën proberen te verbeelden. Zoals het scherm hieronder:
 
