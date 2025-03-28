@@ -4,11 +4,21 @@ Voordat ik startte met dit project had ik geen ervaring met databases, servers e
 Ik heb deze weken het meeste moeite gehad met het code schrijven in de server waarbij je die post, get request verwerkt van de formulieren die je invult, maar ook met de manier waarop je een database aan je server/code moet verbinden en daar dan dingen uit kan halen.
 
 ### Oriënteren en begrijpen
+
+####Technische analyse
 Ik heb mij tijdens deze eerste weken bezig gehouden met het onderzoek doen naar of er iets al bestaat binnen ons idee en of wij daar wat van kunnen gebruiken of juist inspiratie uit kunnen halen. Ik heb een analyse gedaan naar de mogelijk bestaande apps/sites wat overeen zou kunnen komen met ons idee, daarbij kwam ik eigenlijk alleen sites tegen waar de artiesten zich konden gaan aanmelden om kleine optredens te doen.
 Voor de technische analyse ben ik de opdrachten die wij als huiswerk op kregen gaan maken, ik merkte dat ik wel veelste snel wilde om alles te doen en onder de knie te krijgen, maar dat hij bij mij juist van belang is om het stapsgewijs te doen. 
 
+Naast dat onderzoek gedaan te hebben heb ik mij ook verdiept in de volgende library's en deze toegepast in onze prototype. 
+Dat zijn Multer, BCrypt en Sessions. Ook heb ik mij een beetje verdiept in Slug om te kijken of dit relevant is voor onze prototype.
+
+
+####Gebruikers analyse
+Ik heb een onderzoek gedaan naar wat de gebruiker wil aan de hand van een aantal vragen te stellen. Om te kijken of er een daadwerkelijke behoefte is naar een website waarbij je kan zoeken naar kleine artiesten. Daarnaast heb ik voor een deel geholpen bij het schrijven van de job stories om die behoefte in kaart te brengen. 
+
 
 ### Conceptualiseren en verbeelden
+#### Visueel communiceren
 Dit heb ik laten zien door de lo-fi een beetje om te toveren naar me-fi schermen, ik heb daarbij mee geholpen en daarbij een aantal ideeën proberen te verbeelden. Zoals het scherm hieronder:
 
 <img width="200" alt="Screenshot 2025-03-04 at 09 36 31" src="https://github.com/user-attachments/assets/4ce7e1c8-eec1-4649-817a-1fed90193ea1" />
