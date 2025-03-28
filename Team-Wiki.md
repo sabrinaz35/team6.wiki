@@ -222,6 +222,8 @@ De teamleden die dit hebben toegepast die hebben zich hier zorgvuldig in verdiep
 * request: Om de token te kunnen ophalen in de backend voor de API.
 * xss: Hierdoor halen ze de gegevens nog eens door een check om te kijken of er geen gekke tekens in staan. 
 
+Uiteindelijk hebben we het tijdens de les ook nog eens gehad over Slug, hier hebben wij bewust voor gekozen om tijdens dit project links te laten liggen, omdat wij namelijk niet echt gebruik maken van Querys in de urls, onze urls zien er in dat opzicht best clean uit, dat dit voor ons eigenlijk geen toegevoegde waarde heeft. 
+
 ## Testen/Prototyping bij de doelgroep
 
 
