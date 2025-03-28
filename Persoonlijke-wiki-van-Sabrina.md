@@ -177,6 +177,21 @@ Ook hou ik wekelijks bij waar ik tegenaanloop en hoe ik dit heb opgelost.
 
 Tijdens een van de lessen kreeg ik een error 404 dat hij de pagina niet kan vinden en ik dacht dat het aan de ejs pagina's kwam. Nu heeft Ivo en Danny hier beide naar gekeken en er was een mogelijke oplossing en dat was om minder te redirecten, dus dat zou dan betekenen dat de hele code omgegooid zou moeten worden. Nu is het zo dat de laatste week al tegemoet gaan en dat het een te veel gedoe gaat worden om dit aan te passen. Ik heb er daarom in overleg met een aantal groepsgenoten ervoor gekozen om dat onderdeel weg te laten, want het is ten slotte iets wat dubbel wordt weergegeven op onze website. 
 
+Na gedacht te hebben verder te kunnen gaan, liep ik tegen exact hetzelfde probleem aan als eerst, namelijk dat hij de pagina gewoon helemaal niet meer kon vinden, maar in dit geval was het bij de Tuneder pagina. 
+Uiteindelijk na veel dingen geprobeerd te hebben, met behulp van klasgenoot Maja, maar ook van Ivo kwam ik erachter dat het aan onze error code lag. Uiteindelijk door die aan te passen, gaf hij ook meteen aan wat er fout was. 
+<img width="500" alt="Screenshot 2025-03-28 at 08 35 18" src="https://github.com/user-attachments/assets/94b6a409-515e-4fd2-bce2-ee6d1795b7e9" />
+
+Dus uiteindelijk werkte die if else hierboven ook. Uit dit moment heb ik echt ontzettend veel geleerd, want namelijk voor elk probleem in de code is een oplossing en sommige oplossingen zijn gewoon eenmaal niet zo voor de hand liggend.
+
+Dit gaf mij toch ook weer de moed om het voor dat dat andere probleem ook nog een poging te wagen. En dit was succesvol. Ook hierbij was het probleem dat bepaalde elementen not defined waren.
+<img width="500" alt="Screenshot 2025-03-28 at 08 51 19" src="https://github.com/user-attachments/assets/e126d67c-31ef-4846-ad8b-074a89923537" />
+
+
+Daarnaast had ik deze week ook een constante error met daarin dat hij de gehele opgeslagen-artiesten pagina om een of andere reden niet meer op kon halen, dit bleek te komen door onze placeholder op de index pagina, die heeft namelijk geen id vanuit de API omdat het een zelf gemaakte placeholder is. Nu heb ik daar een stukje code voor geschreven, dat als de waarde "" is dat hij dan niks doet met die gegevens, dus ook niet opslaat in de database, waardoor de error eigenlijk wordt voorkomen.
+
+<img width="500" alt="Screenshot 2025-03-27 at 15 45 20" src="https://github.com/user-attachments/assets/731dbf83-9b95-4ac2-a8da-fec6319c9464" />
+
+
 
 ## Vakkundig ontwerpen
 Gedurende dit project ben ik hiermee aan de slag gegaan door mij te focussen op veiligheid in de website door een bcrypt toe te voegen aan onze inlog systeem en door samen met mijn groepsgenoten linter toe te voegen aan ons project.
