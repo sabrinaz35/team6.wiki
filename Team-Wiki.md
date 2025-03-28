@@ -227,7 +227,8 @@ Uiteindelijk hebben we het tijdens de les ook nog eens gehad over Slug, hier heb
 ## Testen/Prototyping bij de doelgroep
 
 
-
+## Toekomst plan (als wij meer tijd hadden voor dit project)
+Als wij meer tijd zouden hebben voor dit project dan......
 
 
 
