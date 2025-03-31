@@ -329,11 +329,6 @@ async function keuzeTonen() {
 
 `
 
-
-## Documentatie
-Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties en richtlijnen voor verdere ontwikkeling
-
-
 # 4. Evalueren
 
 ## Productfeedback
@@ -365,6 +360,8 @@ Stelt een gedetailleerd projectplan op dat tijdlijnen, mijlpalen en verantwoorde
 ## Verslaglegging
 
 Houdt nauwkeurige documentatie bij van alle fasen van het ontwerpproces zoals notulen van vergaderingen, beslissingen die zijn genomen, en feedback van belanghebbenden.
+
+Ik ben (samen met anderen) tijdens dit project bezig geweest met het teamwiki bijwerken en daar dingen toevoegen zoals de testplan en draaiboek erin zetten en de codestandaarden vastleggen, die ik in overleg met de andere teamleden heb bepaald. Daarnast heb ik overzicht gehouden over de taken door issues aan te maken. Wij hebben met behulp van issues onze taken verdeeld, dus zodra er iets aangepast moest worden of iets nieuws toegevoegd moest/kon worden hebben wij een issue aangemaakt en die aan iemand toegewezen. Ik heb dit zelf vaak bijgehouden door steeds als mij iets opviel wat nog gefixt of gedaan moet worden er een nieuwe issue van te maken.  
 
 # 6.2 Professioneel ontwerpen
 
