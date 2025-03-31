@@ -80,10 +80,4 @@ Dingen waar ik mij nu echt even op wil focussen zijn de tunederpagina afmaken kw
 
 Swiper gebruikt vaak een icon-font, en font-weight werkt mogelijk niet. daarom heb ik de code zo aan gesproken. 
 
-.swiper-button-prev::after,
-.swiper-button-next::after {
-    color: #b94343 !important;
-    font-size: 24px;
-    text-shadow: 1px 1px 0 #b94343, -1px -1px 0 #b94343, 
-                 1px -1px 0 #b94343, -1px 1px 0 #b94343;
-}
+<img width="200" alt="Scherm­afbeelding 2025-03-31 om 15 37 25" src="https://github.com/user-attachments/assets/78d71ebe-5843-44ff-b2f3-6aedb4ad7cba" />
