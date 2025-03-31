@@ -1,17 +1,58 @@
 
-# 1. Oriënteren en begrijpen
-
-## Gebruikersbelangen
-Brengt wensen en behoeften van gebruikers door middel van onderzoek in kaart
+# 1. Oriënteren en begrijpen 👀 
 
 ## Technische analyse
 Analyseert technische mogelijkheden die toepasbaar zijn in het ontwerpproces
 
-Om te kijken hoe we de API kunnen gebruiken in ons project, om op basis van zelf ingestelde voorkeuren een selectie van muzikanten te krijgen, heb ik gekeken naar de spotify API, en daarvoor een "App" aangemaakt voor ons project. Ik heb de tutorials gevolgd, en het is mij uiteindelijk gelukt om artist data op te vragen via de terminal.
+Om te kijken hoe we de API kunnen gebruiken in ons project, om op basis van zelf ingestelde voorkeuren een selectie van muzikanten te krijgen, heb ik gekeken naar de spotify API, en daarvoor een "App" aangemaakt voor ons project. Ik heb de tutorials op de Spotify Web API Guide website gevolgd, en het is mij uiteindelijk gelukt om artist data op te vragen via de terminal.
 <img width="559" alt="Screenshot 2025-03-04 at 12 31 51" src="https://github.com/user-attachments/assets/8635a65c-a438-4abd-86f6-24e26b0adf80" /> 
 
-Dus het is mogelijk om deze data ook in onze server op te vragen en te gebruiken om naar voorkeuren te zoeken. Ik was er heel trots op dat ik dit werkend heb gekregen, omdat de spotify API met tokens toch moeilijker op te vragen leek dan een API die je gewoon via een link kan opvragen. Dit in code om te zetten lijkt nog wel een grotere uitdaging, maar op dit punt had ik er wel vertrouwen in dat het op een manier zou lukken.
+Dus het is mogelijk om deze data ook in onze server op te vragen en te gebruiken om naar voorkeuren te zoeken. Ik was er heel trots op dat ik dit werkend heb gekregen, omdat de spotify API met tokens toch moeilijker op te vragen leek dan een API die je gewoon via een link kan opvragen. 
+Alleen stonden er bij de data die van de artiest werd opgehaald geen moods, alleen populariteit en genres (voor data die we zouden kunnen gebruiken om te filteren). Op de website van de Spotify API stond er ook geen kopje voor moods, dus we besloten deze voor nu te negeren en ons vooral op genres en populariteit te focussen. 
 
+Daarnaast heb ik me ook ingelezen in het werkend krijgen van de API in een website, en het ophalen van de token in code en niet via de terminal. Alleen liep ik hier tegen heel veel problemen aan, want de Spotify API heeft een access token nodig, die elk uur opnieuw aangevraagd moet worden. Dus het was niet zo makkelijk als gewoon een fetch function aan te maken.
+
+Op de Spotify for Developers website staan er wel stukjes code die je kan gebruiken om de code aan te vragen, maar in deze code zaten fouten, zoals het twee keer aanmaken van een variable en het gebruik van de dependency "request". 
+Ik heb eerst zelf heel lang geprobeerd om de code aan te passen, zodat hij zou werken, maar ik liep steeds tegen andere dingen aan. Het was ook moeilijke code, dus ook de uitleg die ik online kon vinden, kon ik moeilijk toepassen omdat ik bij sommige stukjes van de code niet precies wist wat ze deden. 
+
+Het stukje code van Spotify:
+<img width="585" alt="Screenshot 2025-03-31 at 13 27 14" src="https://github.com/user-attachments/assets/793805f5-6a66-47c7-9412-cccfaa4ce0e3" />
+
+
+Uiteindelijk heb ik toch ChatGPT gevraagd, en daardoor wel een stuk code gekregen die werkte. Het grootste verschil is, dat de functie nu een async functie is. Dit had ik waarschijnlijk zelf nog kunnen weten, maar ik ging er ook vanuit dat de code op de spotify website gewoon zou werken zonder dat ik hem zo zeer zou moeten aanpassen. Maar andere stukjes had ik zelf niet kunnen veranderen. Het werkt nu (tenminste voor het aanvragen van de data van een specifieke kunstenaar) en ik snap de code ongeveer voor de helft, en ik denk niet dat ik binnen de gegeven tijd verder dan dat had kunnen komen.
+
+Mijn code:
+<img width="1161" alt="Screenshot 2025-03-31 at 13 28 09" src="https://github.com/user-attachments/assets/715d6887-d814-4bc2-b96a-59bc01d9f506" />
+<img width="958" alt="Screenshot 2025-03-31 at 13 28 34" src="https://github.com/user-attachments/assets/e4ed7b26-7b6b-4893-b7e9-3d2611b4cb95" />
+
+
+Daarnaast heb ik me ook ingelezen in de functionaliteiten van helmet. Helmet werd al geinstalleerd en in onze code gezet door Sabrina, maar nadat we Helmet hadden geinstalleerd werkten alle functionaliteiten van onze website niet meer, dus ik dacht dat het waarschijnlijk daar aan zou liggen en begon de documentatie hiervoor te lezen. 
+
+Sabrina zei dat ze de code voor helmet had toegevoegd, maar dat het haar niet lukte om verder te gaan met de check of het werkte, omdat je in de terminal een curl command moet gebruiken, maar de server niet wou connecten. Ik wist zelf ook niet hoe ik de curl command moest doen zonder de server te stoppen, die ik ook met de terminal had opgestart. Dus ik heb de server van de website maar met de VS code terminal opgestart en daarna de curl command in de terminal van mijn mac gedaan. Dat werkte wel, en ik kreeg deze info:
+
+<img width="565" alt="Screenshot 2025-03-11 at 14 58 44" src="https://github.com/user-attachments/assets/2c7c7e4f-9541-463e-bc4c-eb69b35b00f2" />
+
+Daarna ging ik met ngrok checken of onze website nou veiliger was. Sabrina had de eerste test gedaan, dus ik weet niet hoe onze website er eerst uitzag, maar in de documentatie zeiden ze wel dat de eerste 4 issues gefixt zouden moeten zijn en dat was wel zo! Alleen ging onze website niet van F naar A maar van F naar C omdat er nog een aantal andere dingen niet kloppen. Alleen deze werden in de documentatie van helmet niet genoemd, dus ik weet niet zo goed hoe ik dat moet oplossen.
+
+<img width="1332" alt="Screenshot 2025-03-11 at 15 01 21" src="https://github.com/user-attachments/assets/6ee89690-19f7-4875-92b7-0b99c6de6c37" />
+
+Ik wou de helmet code dus eve committen en kijken op we nog steeds dezelfde score kregen bij de main, die op dit punt al 43 commits voorliep.
+
+<img width="1286" alt="Screenshot 2025-03-11 at 15 26 43" src="https://github.com/user-attachments/assets/cf9416d7-e86d-4c57-a562-a35a797cedbb" />
+
+Helaas bleek de main na de merge hetzelfde probleem te hebben. Maar we hebben gezamelijk besloten om dit even te laten liggen en later op terug te komen.
+
+De website was dus wel veiliger dan zonder Helmet maar bleek niet meer te werken. 
+In de documentatie zag ik uiteindelijk dat je alles wat je van buiten je code ophaalt om in je server te gebruiken moet goedkeuren.
+Hiervoor zag ik een stukje code voorbeekd waarvoor de script source was goedgekeurd.
+
+<img width="753" alt="Screenshot 2025-03-31 at 13 36 07" src="https://github.com/user-attachments/assets/e5e43435-e7cc-4a25-8a12-39893639ea63" />
+
+Alleen gebruiken wij heel veel code van buiten onze eigen server, dus er waren veel verschillende sources die we moesten goedkeuren. Dit kon niet allemaal in de script source, maar ik kwam er niet achter hoe ik het anders moest doen dus ik had het aan chatGPT gevraagd.
+
+Uiteindelijk heb ik dit stukje code in onze server gezet om alles werkend te krijgen, met alle bronnen die wij gebruiken goedgekeurd.
+
+<img width="1163" alt="Screenshot 2025-03-31 at 13 39 04" src="https://github.com/user-attachments/assets/907057d9-b7cf-4e53-8ba0-7d2dcb69a8b8" />
 
 
 
@@ -37,6 +78,8 @@ Idee voor een "game" geinspireerde start pagina
 
 <img width="711" alt="Screenshot 2025-03-06 at 16 00 48" src="https://github.com/user-attachments/assets/d3c9d5da-b87c-41ee-a994-2dcb69bfe434" /> 
 
+Uiteindelijk hebben Maks en David de vormgeving nog sterk aangepast, maar we hebben wel de pixel lettertype en het game-achtige gevoel terug laten komen in onze prototype.
+
 
 
 
@@ -54,12 +97,6 @@ Ontwikkelt functionele en gebruiksvriendelijke prototypes die het concept volled
 
 Voor het prototyperen heb ik in het begin van het project de eerste opzet van de webserver gemaakt. Vervolgens heb ik met Sabrina samengewerkt aan het accountcreatie- en inlogscherm, waarbij ik vooral bezig was met troubleshooten van connectieproblemen met de routes en de database.
 
-Daarnaast heb ik me bezig gehouden met het aaspreken van de Spotify API. Ik had tijdens mijn onderzoek naar de APIs de API al kunnen aanspreken via de terminal, maar dit wou ik nu ook toepassen in de code. Alleen liep ik hier tegen heel veel problemen aan, want de Spotify API heeft een access token nodig, die elk uur opnieuw aangevraagd moet worden. Dus het was niet zo makkelijk als gewoon een fetch function aan te maken.
-
-Op de Spotify for Developers website staan er wel stukjes code die je kan gebruiken om de code aan te vragen, maar in deze code zaten fouten, zoals het twee keer aanmaken van een variable en het gebruik van de dependency "request". 
-Ik heb eerst zelf heel lang geprobeerd om de code aan te passen, zodat hij zou werken, maar ik liep steeds tegen andere dingen aan. Het was ook moeilijke code, dus ook de uitleg die ik online kon vinden, kon ik moeilijk toepassen omdat ik bij sommige stukjes van de code niet precies wist wat ze deden. 
-
-Uiteindelijk heb ik toch ChatGPT gevraagd, en daardoor wel een stuk code gekregen die werkte. Het grootste verschil is, dat de functie nu een async functie is. Dit had ik waarschijnlijk zelf nog kunnen weten, maar ik ging er ook vanuit dat de code op de spotify website gewoon zou werken zonder dat ik hem zo zeer zou moeten aanpassen. Maar andere stukjes had ik zelf niet kunnen veranderen. Het werkt nu (tenminste voor het aanvragen van de data van een specifieke kunstenaar) en ik snap de code ongeveer voor de helft, en ik denk niet dat ik binnen de gegeven tijd verder dan dat had kunnen komen.
 
 
 Nu wou ik kijken hoe ik artiesten van de API kan ophalen die een populariteit van minder dan 10 hebben. Ik probeerde dat te doen door de url te veranderen naar 'https://api.spotify.com/v1/artists/popularity?limit=10' maar dat werkte helaas niet. Naar heel lang zoeken op het internet kwam ik erachter dat ik bij het ophalen zelf niet kan filteren, maar pas de opgehaalde data kan filteren op wat ik wil. 
@@ -90,19 +127,6 @@ Het doel hiervan was natuurlijk de API data ook in de frontend te gebruiken, dus
 <img width="1670" alt="Screenshot 2025-03-11 at 14 06 28" src="https://github.com/user-attachments/assets/4c982330-268c-4c6e-a18f-aafa03cb805a" />
 
 
-Maar eerst ben ik verder gegaan met een oude issue checken waar Sabrina mee was begonnen, het toevoegen van helmet aan onze code. Deze lag al een aantal commits terug maar ik ging alsnog checken wat er mis ging. Sabrina zei dat ze de code voor helmet had toegevoegd, maar dat het haar niet lukte om verder te gaan met de check of het werkte, omdat je in de terminal een curl command moet gebruiken, maar de server niet wou connecten. Ik wist zelf ook niet hoe ik de curl command moest doen zonder de server te stoppen, die ik ook met de terminal had opgestart. Dus ik heb de server van de website maar met de VS code terminal opgestart en daarna de curl command in de terminal van mijn mac gedaan. Dat werkte wel, en ik kreeg deze info:
-
-<img width="565" alt="Screenshot 2025-03-11 at 14 58 44" src="https://github.com/user-attachments/assets/2c7c7e4f-9541-463e-bc4c-eb69b35b00f2" />
-
-Daarna ging ik met ngrok checken of onze website nou veiliger was. Sabrina had de eerste test gedaan, dus ik weet niet hoe onze website er eerst uitzag, maar in de documentatie zeiden ze wel dat de eerste 4 issues gefixt zouden moeten zijn en dat was wel zo! Alleen ging onze website niet van F naar A maar van F naar C omdat er nog een aantal andere dingen niet kloppen. Alleen deze werden in de documentatie van helmet niet genoemd, dus ik weet niet zo goed hoe ik dat moet oplossen.
-
-<img width="1332" alt="Screenshot 2025-03-11 at 15 01 21" src="https://github.com/user-attachments/assets/6ee89690-19f7-4875-92b7-0b99c6de6c37" />
-
-Ik wou de helmet code dus eve committen en kijken op we nog steeds dezelfde score kregen bij de main, die op dit punt al 43 commits voorliep.
-
-<img width="1286" alt="Screenshot 2025-03-11 at 15 26 43" src="https://github.com/user-attachments/assets/cf9416d7-e86d-4c57-a562-a35a797cedbb" />
-
-Helaas bleek de main na de merge hetzelfde probleem te hebben. Maar we hebben gezamelijk besloten om dit even te laten liggen en later op terug te komen.
 
 
 
