@@ -188,7 +188,9 @@ Na dat eens getest te hebben werkt het inderdaad en word je nu doorverwezen naar
 ### Documentatie
 Daarnaast heb ik ook gewerkt aan de eerst opzet van onze Readme. Hierbij heb ik het voor nu nog globaal gehouden, omdat het nog mogelijk is dat een aantal dingen kunnen veranderen en we uiteindelijk nog kunnen aanvullen.
 Ook hou ik wekelijks bij waar ik tegenaanloop en hoe ik dit heb opgelost.
-* Toekomstige iteraties
+
+Daarnaast heb ik een opzet geschreven voor de toekomstvisie van onze prototype:
+<img width="500" alt="Screenshot 2025-03-31 at 13 45 26" src="https://github.com/user-attachments/assets/eb03e1f3-0338-419b-8963-0c3b891c1a60" /> 
 
 #### **Error handling**
 
