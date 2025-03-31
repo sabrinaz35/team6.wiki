@@ -224,10 +224,92 @@ De teamleden die dit hebben toegepast die hebben zich hier zorgvuldig in verdiep
 
 Uiteindelijk hebben we het tijdens de les ook nog eens gehad over Slug, hier hebben wij bewust voor gekozen om tijdens dit project links te laten liggen, omdat wij namelijk niet echt gebruik maken van Querys in de urls, onze urls zien er in dat opzicht best clean uit, dat dit voor ons eigenlijk geen toegevoegde waarde heeft. 
 
-## Testen/Prototyping bij de doelgroep
+
+#Testen/Prototyping bij de doelgroep
+
+## Testplan
+### Algemene informatie over de onderzoekers en het product
+#### Omschrijving product in 2 à 3 zinnen
+Onze website is gemaakt voor mensen die graag nieuwe muziek luisteren en kleine artiesten willen ontdekken. Met behulp van onze website kan gefilterd worden op populariteit en genres en op basis hiervan worden artiesten gezocht op spotify.
+
+#### Doel van het product voor de gebruiker
+Kleine artiesten ontdekken die bij hun muzieksmaak passen.
+
+#### Korte omschrijving doelgroep
+Sociale muziekliefhebbers die graag muziek buiten de hedendaagse populaire muziek willen luisteren.
+
+#### Doel van de test
+Erachter komen of de website ervoor zorgt dat makkelijk kleine artiesten kunnen worden gevonden die de gebruiker leuk vindt.
+
+### Onderzoeksvragen
+#### Wat wil je te weten komen? (high-level)
+Of de website makkelijk te gebruiken is voor de gebruiker en de gebruiker een artiest kan vinden die zij leuk vindt. 
+
+#### Over welke (kleinere) onderwerpen heb je informatie nodig om je testdoel te bereiken? 
+1.	Snapt de gebruiker hoe zij moet beginnen met zoeken?
+2.	Kan de gebruiker de filters volgens haar voorkeuren aanpassen?
+3.	Kan de gebruiker een artiest vinden die zij leuk vindt?
+4.	Zijn de like en dislike knoppen duidelijk voor de gebruiker?
+5.	Is de gelijkte artiesten overzicht makkelijk te vinden en duidelijk voor de gebruiker? 
+6.      Snap de gebruiker hoe zij artiesten kan ontlijken?
+
+### Aanpak
+#### Wat heb je nodig?
+1.	Een laptop met de server om de website op te starten
+2.	Een testpersoon
 
 
-## Toekomst plan (als wij meer tijd hadden voor dit project)
+## Draaiboek
+
+### Inleiding
+#### Wat ga je zeggen om te beginnen?
+Bedankt dat je mee wilt doen bij onze test. Wij hebben met ons team een website gemaakt waarmee je artiesten op spotify kan ontdekken. 
+
+### Scenario
+#### Maak het voor de proefpersoon duidelijk in welke situatie hij het product gaat gebruiken, zodat hij/zij zich in kan leven in de test. 
+Stel je voor dat je muziek aan het luisteren bent, maar eigenlijk heb je helemaal geen zin meer in de artiesten die je al kent. Je wilt nieuwe artiesten ontdekken, en iemand heeft jou de website “de kleine artiest” aangeraden. Je gaat op de website en wilt beginnen met zoeken.
+
+### Opdrachten
+#### Opdracht 1
+Open de website en kijk rond. Doe wat je het meest logisch lijkt om naar de volgende stap te gaan.
+
+#### Opdracht 2
+Kiez de filters die bij jou voorkeuren passen.
+
+#### Opdracht 3
+Probeer een artiest te zoeken. Verander de voorkeuren als je geen artiest kan vinden. 
+
+#### Opdracht 4
+Maak een account aan. 
+
+#### Opdracht 5
+Bekijk je opgeslagen artiesten.
+
+
+
+### Interviewvragen voor na de test
+#### Vraag 1
+Was er duidelijk wat de eerste stap was op de website?
+
+#### Vraag 2
+Hoe ervaar je de filters? Vond je de filters passen bij wat je zoekt bij een nieuwe artiest?
+
+#### Vraag 3
+Wat vond je van het artiest zoeken algemeen? Kon je ee artiest vinden die bij jou past? Zo nee, waarom niet?
+
+#### Vraag 4
+Was het duidelijk hoe je artiesten kon opslaan?
+
+#### Vraag 5
+Liep je ergens vast of wist je niet hoe je verder moest gaan?
+
+#### Vraag 6
+Wat zou jij zelf nog willen kunnen aanpassen om artiesten te vinden die nog beter bij jou passen? 
+
+#### Vraag 7 
+Heb je nog iets wat je wilt zeggen over de website wat je tot nu toe nog niet hebt genoemd?
+
+# Toekomst plan (als wij meer tijd hadden voor dit project)
 Als wij meer tijd zouden hebben voor dit project dan......
 
 
