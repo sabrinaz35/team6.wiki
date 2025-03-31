@@ -99,7 +99,7 @@ Ook bij het toevoegen van deze functies aan ons project hebben Maja en ik samen 
 
 Soms loop ik simpelweg tegen dingen aan waarbij ik dan zo een tunnelvisie krijg en niet goed kan zien waar het probleem ligt. Op dat soort momenten is het bij mij van belang om gewoon om hulp te vragen. 
 
-### week 5 of 6 
+#### week 5 of 6 
 Deze week zijn Maja en ik samen gaan kijken naar een favorieten functie, om dit toe te voegen aan de code. Het was naar ons idee een best complex iets, dus zijn we meteen samen er naar gaan kijken. 
 Wij begonnen eerst net zoals het aanmaken van de van het inloggen met het connecten van de database etc.
 
@@ -114,8 +114,14 @@ Alleen we zagen door het bomen het bos niet meer, zelf zat ik op de route met he
 Dus hebben we uiteindelijk de hulp van Ivo weer ingeschakeld en die heeft ons in grote lijnen verteld hoe je dit het beste kon aanpakken. 
 
 
-### week 8
+#### week 8
 Deze week heb ik ontzettend veel hulp gevraagd, omdat ik het niet meer zag en ook dingen waar ik simpelweg niet aan gedacht had om te gebruiken tijdens het oplossen van de problemen waar ik tegenaan liep. Zoals waarom de functie van het ontliken niet werkte etc. Dit wilde niet dus ik had het gevraagd en dan bleek het een veranderende waarde te zijn waardoor hij het niet deed. Hier had ik zelf op dat moment echt niet achter kunnen komen.
+
+### Feedback op team 
+feedback sessie:
+*
+*
+*
 
 ## Prototypen en uitwerken
 ### prototype ontwikkeling
@@ -182,6 +188,7 @@ Na dat eens getest te hebben werkt het inderdaad en word je nu doorverwezen naar
 ### Documentatie
 Daarnaast heb ik ook gewerkt aan de eerst opzet van onze Readme. Hierbij heb ik het voor nu nog globaal gehouden, omdat het nog mogelijk is dat een aantal dingen kunnen veranderen en we uiteindelijk nog kunnen aanvullen.
 Ook hou ik wekelijks bij waar ik tegenaanloop en hoe ik dit heb opgelost.
+* Toekomstige iteraties
 
 #### **Error handling**
 
@@ -225,6 +232,11 @@ In deze wiki ga je de globale voorbeelden lezen van mijn leerproces en daarbij d
 
 ### Presenteren 
 Tijdens de feedback sessies heb ik mijn werk laten zien en aan de hand van visuele ondersteuning en daarbij benoemd wat ik heb gedaan en waar ik nog aan ga werken.
+
+#### Feedback
+Daarnaast heb ik ook feedback gekregen tijdens die online sessies, bijvoorbeeld bij de verslag legging van de persoonlijke wiki daarbij kreeg:
+* Een beeld geven bij de persoonlijke wiki hoe ik mij erop heb georiënteerd en wat ik eraan heb gedaan om het te begrijpen.
+* Mijn kritische blik/beoordeling op Chatgpt, heeft het mij echt geholpen? 
 
 ## Vakkundig ontwerpen
 Gedurende dit project ben ik hiermee aan de slag gegaan door mij te focussen op veiligheid in de website door een bcrypt toe te voegen aan onze inlog systeem en door samen met mijn groepsgenoten linter toe te voegen aan ons project.
