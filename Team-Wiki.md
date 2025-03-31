@@ -225,7 +225,7 @@ De teamleden die dit hebben toegepast die hebben zich hier zorgvuldig in verdiep
 Uiteindelijk hebben we het tijdens de les ook nog eens gehad over Slug, hier hebben wij bewust voor gekozen om tijdens dit project links te laten liggen, omdat wij namelijk niet echt gebruik maken van Querys in de urls, onze urls zien er in dat opzicht best clean uit, dat dit voor ons eigenlijk geen toegevoegde waarde heeft. 
 
 
-#Testen/Prototyping bij de doelgroep
+# Testen/Prototyping bij de doelgroep
 
 ## Testplan
 ### Algemene informatie over de onderzoekers en het product
