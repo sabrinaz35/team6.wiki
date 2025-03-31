@@ -77,3 +77,13 @@ Daarbij ben ik met maja aan het uitvogelen om de API van spotify in de carrousel
 Dingen waar ik mij nu echt even op wil focussen zijn de tunederpagina afmaken kwa visualisatie en de genre kies pagina's afmaken kwa vormgeving. Daarna wil ik mij focussen op de reflectie van dit project.  
 
 # Week 6
+
+Swiper gebruikt vaak een icon-font, en font-weight werkt mogelijk niet. daarom heb ik de code zo aan gesproken. 
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+    color: #b94343 !important;
+    font-size: 24px;
+    text-shadow: 1px 1px 0 #b94343, -1px -1px 0 #b94343, 
+                 1px -1px 0 #b94343, -1px 1px 0 #b94343;
+}
