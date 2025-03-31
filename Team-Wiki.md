@@ -274,7 +274,7 @@ Stel je voor dat je muziek aan het luisteren bent, maar eigenlijk heb je helemaa
 Open de website en kijk rond. Doe wat je het meest logisch lijkt om naar de volgende stap te gaan.
 
 #### Opdracht 2
-Kiez de filters die bij jou voorkeuren passen.
+Kies de filters die bij jou voorkeuren passen.
 
 #### Opdracht 3
 Probeer een artiest te zoeken. Verander de voorkeuren als je geen artiest kan vinden. 
