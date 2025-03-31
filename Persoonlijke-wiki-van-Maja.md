@@ -5,6 +5,7 @@
 Analyseert technische mogelijkheden die toepasbaar zijn in het ontwerpproces
 
 Om te kijken hoe we de API kunnen gebruiken in ons project, om op basis van zelf ingestelde voorkeuren een selectie van muzikanten te krijgen, heb ik gekeken naar de spotify API, en daarvoor een "App" aangemaakt voor ons project. Ik heb de tutorials op de Spotify Web API Guide website gevolgd, en het is mij uiteindelijk gelukt om artist data op te vragen via de terminal.
+
 <img width="559" alt="Screenshot 2025-03-04 at 12 31 51" src="https://github.com/user-attachments/assets/8635a65c-a438-4abd-86f6-24e26b0adf80" /> 
 
 Dus het is mogelijk om deze data ook in onze server op te vragen en te gebruiken om naar voorkeuren te zoeken. Ik was er heel trots op dat ik dit werkend heb gekregen, omdat de spotify API met tokens toch moeilijker op te vragen leek dan een API die je gewoon via een link kan opvragen. 
@@ -16,6 +17,7 @@ Op de Spotify for Developers website staan er wel stukjes code die je kan gebrui
 Ik heb eerst zelf heel lang geprobeerd om de code aan te passen, zodat hij zou werken, maar ik liep steeds tegen andere dingen aan. Het was ook moeilijke code, dus ook de uitleg die ik online kon vinden, kon ik moeilijk toepassen omdat ik bij sommige stukjes van de code niet precies wist wat ze deden. 
 
 Het stukje code van Spotify:
+
 <img width="585" alt="Screenshot 2025-03-31 at 13 27 14" src="https://github.com/user-attachments/assets/793805f5-6a66-47c7-9412-cccfaa4ce0e3" />
 
 
