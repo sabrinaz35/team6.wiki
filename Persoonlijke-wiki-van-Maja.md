@@ -76,28 +76,24 @@ Uiteindelijk hebben Maks en David de vormgeving nog sterk aangepast, maar we heb
 
 # 3. Prototypen
 
-## Prototypeontwikkeling
-
-Ontwikkelt functionele en gebruiksvriendelijke prototypes die het concept volledig demonstreren
 
 Voor het prototyperen heb ik in het begin van het project de eerste opzet van de webserver gemaakt. Vervolgens heb ik met Sabrina samengewerkt aan het accountcreatie- en inlogscherm, waarbij ik vooral bezig was met troubleshooten van connectieproblemen met de routes en de database.
 
 
+Daarna wou ik kijken hoe ik artiesten van de API kan ophalen die een populariteit van minder dan 10 hebben. Ik probeerde dat te doen door de url te veranderen naar 'https://api.spotify.com/v1/artists/popularity?limit=10' maar dat werkte helaas niet. Naar heel lang zoeken op het internet kwam ik erachter dat ik bij het ophalen zelf niet kan filteren, maar pas de opgehaalde data kan filteren op wat ik wil. 
 
-Nu wou ik kijken hoe ik artiesten van de API kan ophalen die een populariteit van minder dan 10 hebben. Ik probeerde dat te doen door de url te veranderen naar 'https://api.spotify.com/v1/artists/popularity?limit=10' maar dat werkte helaas niet. Naar heel lang zoeken op het internet kwam ik erachter dat ik bij het ophalen zelf niet kan filteren, maar pas de opgehaalde data kan filteren op wat ik wil. 
-
-Hiervoor heb ik toen de fetch url veranderd naar een voorbeeld url van spotify, en er worden nu 3 artiesten opgehaald van spotify. Ik heb daarnaast een functie aangemaakt die de opgehaalde artiesten filterd op populariteit. Alleen heb ik nu heb probleem dat de Spotify functie telkens dezelfde 3 artiesten ophaalt. Ik wil dat meer artiesten, en telkens andere artiesten worden opgehaald. 
+Hiervoor heb ik toen de fetch url veranderd naar een voorbeeld url van spotify, en er werden toen steeds. 3 artiesten opgehaald van spotify. Ik heb daarnaast een functie aangemaakt die de opgehaalde artiesten filterd op populariteit. Alleen had ik toen het probleem dat de Spotify functie telkens dezelfde 3 artiesten ophaalt. Ik wou dat meer artiesten, en telkens andere artiesten worden opgehaald. 
 
 <img width="1012" alt="Screenshot 2025-03-10 at 13 27 40" src="https://github.com/user-attachments/assets/42ecba58-5b0e-48b3-9003-0c0bd1fb80d9" />
 
+Door te zoeken op het internet ben ik een bron tegengekomen waarmee ik het probleem kon fixen. Spotify zoek steeds op basis van beginletter van de artiest, maar als deze begin letter steeds random is worden er ook steeds andere artiesten opgehaald.
 
-Ik heb nu gefixt, dat er telkens 50 random artiesten worden opgehaald, met behulp van deze bron:
 [Getting random tracks](https://dev.to/perry/getting-random-tracks-using-the-spotify-api-403i)
 
 <img width="1006" alt="Screenshot 2025-03-10 at 14 33 38" src="https://github.com/user-attachments/assets/87c872e7-fd43-44f9-8496-32d0ef7557c6" />
 
-
-Alleen heb ik nu het probleem, dat we natuurlijk willen filteren op populariteit en genre, die de gebruiker zelf kan kiezen. Alleen kan ik in een keer niet meer dan 50 artiesten ophalen, dus de kans dat er een artiest tussen zit met precies de populariteit en genre die we nodig hebben is vrij laag. Mijn en Sabrina's idee was nu om een if else functie aan te maken, waarmee zolang nieuwe artiesten worden opgehaald totdat we een artiest vinden die bij onze kriteria past. We zijn alleen bang dat dit heel lang gaat duren. 
+Toen had ik het probleem, dat we wilden filteren op populariteit en genre, die de gebruiker zelf kan kiezen. Alleen kan ik in een keer niet meer dan 50 artiesten ophalen, dus de kans dat er een artiest tussen zit met precies de populariteit en genre die we nodig hebben is vrij laag. 
+Mijn en Sabrina's idee was nu om een if else functie aan te maken, waarmee zolang nieuwe artiesten worden opgehaald totdat we een artiest vinden die bij onze kriteria past. We zijn alleen bang dat dit heel lang gaat duren. 
 
 
 Maar hiervoor heb ik eerst de code omgezet naar de frontend, omdat de API call eerst wel door de backend werd gedaan. Op de spotify website stond er wel veel documentatie over authentification en veiligheid met de client secret, dus het stukje code voor het ophalen van de access token met de client secret moet door de backend worden gedaan. Ik heb hiervoor cors geinstalleerd en een http get request vanuit de frontend naar de backend gestuurd voor de access token. De rest gebeurd nu in de backend.
@@ -113,9 +109,6 @@ Het doel hiervan was natuurlijk de API data ook in de frontend te gebruiken, dus
 
 
 
-
-
-
 Daarna heb ik Sabrina geholpen met een probleem bij het inloggen. Bij het registreren kan je je naam aangeven, maar dat is voor het inloggen niet nodig om opnieuw in te vullen. Maar zonder de naam gaf hij de foutmelding dat de gebruiker niet kon worden gevonden. Hier ging ik dus op zoek naar het probleem. 
 
 Ik dacht al dat het probleem zou zijn, dat de gebruiker in de database op basis van de naam gezocht wordt. En dat bleek ook zo te zijn. Dus ik begon met het vervangen van alles waar "naam" stond naar "email", omdat dat ook de naam van het gedeelte in de inlogform was. Maar het werkte nog steeds niet. Ik was veel te lang bezig met zoeken naar het probleem, maar uiteindelijk bleek het, dat de "email" in de database werd opgeslagen onder "emailadress". Met deze verandering kan je nu inloggen zonder je naam aan te geven.
@@ -124,14 +117,7 @@ Ik dacht al dat het probleem zou zijn, dat de gebruiker in de database op basis 
 
 
 
-Hierna wou ik beginnen met de API ook op andere plekken op de website aanroepen. Alleen merkte ik, dat de API call in de main niet meer werkte. Ik ging terug naar de branch waarin ik de functie eerst had gemaakt, en daar werkte het nog. Dus ik checkte of de frontend code was veranderd, maar hij was precies hetzelfde gebleven. Dit vond ik heel raar. Ik kon wel zien dat de code goed gelinkt was, want de "hallo wereld" was wel te zien, alleen de API functie werkte niet meer. Ik ben hiervoor door de hele code gegaan om erachter te komen wat er mogelijk mis kon zijn. Ik kreeg de foutmelding "The page’s settings blocked an inline script (script-src-elem) from being executed because it violates the following directive: “script-src 'self'” maar had geen idee waardoor dat ineens gebeurt zou zijn. Ik ging dus kijken of het weer zou werken als ik alle inline script in de .ejs templates in comments zette. Dat werkte helaas ook niet. Maar naar heel veel zoeken kwam ik erachter, dat de geïnstalleerde helmet module de script waarschijnlijk blokkeerde.
-
-Hierna ging ik me nog eens verder verdiepen in de helmet module, en kwam erachter dat je elke source van buiten je eigen code die je gebruikt moet toestaan. We waren ook al aangelopen tegen het probleem dat de google font niet geladen kon worden, dus deze ging ik er ook nog in verwerken. Uiteindelijk kwam ik uit bij dit stukje code:
-
-<img width="1138" alt="Screenshot 2025-03-14 at 14 11 28" src="https://github.com/user-attachments/assets/83ee24eb-ee81-4ec3-9671-ac4efd4dd181" />
-
-
-Ook ben ik aan de slag gegaan met het begin van de code te maken waarmee je favourieten zou kunnen opslaan. Alleen liepen Sabrina en ik aan tegen het probleem of we nou "insertOne" of "updateOne" moesten gebruiken, omdat je in het begin nog geen favourieten hebt. Dus ik heb vooral de logica bedacht dat je 
+Ook ben ik aan de slag gegaan met het begin van de code te maken waarmee je favorieten zou kunnen opslaan. Alleen liepen Sabrina en ik aan tegen het probleem of we nou "insertOne" of "updateOne" moesten gebruiken, omdat je in het begin nog geen favourieten hebt. Dus ik heb vooral de logica bedacht dat je 
 1. moet checken of er een gebruiker ingelogd is
 2. als de gebruiker ingelogd is moet checken of hij al favourieten heeft
 3. als hij nog geen favourieten heeft, favourieten aanmaken en de informatie van de artiest in de favourieten opslaan
@@ -164,7 +150,7 @@ Ik ben toen eerst begonnen met het maken van de ejs template waarmee je steeds u
 <img width="1221" alt="Screenshot 2025-03-21 at 14 45 23" src="https://github.com/user-attachments/assets/f7c675e6-2d3c-42cd-9998-4f574ececdb8" />
 
 
-De meeste dingen die ik op het internet kon vinden verwezen allemaal weer terug naar deze verouderede functie. Dus ik dacht, dat het waarschijnlijk het makkelijkste zou zijn om de genres van de toevallig gegenereede artiesten op te halen en deze te gebruiken voor de genre selectie. Daarvoor heb ik deze code geschreven: 
+De meeste dingen die ik op het internet kon vinden verwezen allemaal weer terug naar deze verouderede functie. Dus ik dacht, dat het waarschijnlijk het makkelijkste zou zijn om de genres van de toevallig gegenereede artiesten op te halen en deze te gebruiken voor de genre selectie. 
 
 Ik heb lang moeten zoeken om de array zo te loggen hoe ik dat wilde, want ik had eerst alleen .map gevonden maar daarmee werden alle genres als hun eigen arrays naar de console gelogd. Maar ik wilde graag een grote array om er makkelijker mee te werken om er random genres uit te halen, dus ik ben .flatMap tegengekomen, die precies deed wat ik wilde. Hoe meer ik over arrays leer hoe meer zie ik in dat er steeds nog meer te leren is. Ik vind de logica van de arrays soms wel ingewikkeld om mee te werken, welke punt ik nou precies waar moet zetten en wanneer ik dingen "items" kan noemen, hoe je met arrays in arrays moet omgaan, maar ik snap er wel steeds meer van.
 
@@ -177,18 +163,12 @@ Daarna heb ik weer een nieuwe array aangemaakt om 4 random genres uit de vorige 
 <img width="668" alt="Screenshot 2025-03-21 at 15 50 27" src="https://github.com/user-attachments/assets/4a5dd6ea-528d-4ad3-976c-39fecf915b00" />
 
 
-
-Daarna ging ik aan de slag met de populariteits slider. Alleen lukte het mij ook na heel lang zoeken niet om de "value" van de slider te updaten bij het bewegen. Dus dat liet ik even liggen.
-
-
-<img width="1258" alt="Screenshot 2025-03-23 at 18 06 34" src="https://github.com/user-attachments/assets/6f7c8531-acdc-4445-aa13-cea7a9fcacb7" />
-
 Ik dacht dat het het beste zou zijn om eerst aan de slag te gaan en uit te zoeken hoe ik de genre filter alvast kan gebruiken om naar artiesten te zoeken. Ik kwam daarbij uit op een iets andere versie van mijn eerst bedachte code, die rekening houd met het feit dat van alle genres maar 1 gevonden moet worden die bij de artiest past. Alleen werkte deze versie helaas nog niet. Dus ik dacht dat het probleem waarschijnlijk was, dat ik de gegevens op een andere pagina doorgeef. Dus moet er iets gebeuren met session cookies. 
 
 <img width="1158" alt="Screenshot 2025-03-23 at 18 09 09" src="https://github.com/user-attachments/assets/ec204011-ceef-4990-9455-8be5496a0429" />
 
 
-Een dag later ging ik ook weer aan de slag om de slider pagina te fixen. Het probleem zat erin, dat een stukje code van boven een error gaf, dus de hele functie van het linken van de value aan de slider deed het niet. Dus nu was ik blij en klaar om aan de slag te gaan met het ophalen van een random artiest op basis van de opgegeven voorkeuren!
+Een dag later ging ik ook weer aan de slag om de slider pagina te fixen. Ik had een slider gemaakt, maar de value wou niet updaten naar de value van de slider. Het probleem zat erin, dat een stukje code van boven een error gaf, dus de hele functie van het linken van de value aan de slider deed het niet. Dus nu was ik blij en klaar om aan de slag te gaan met het ophalen van een random artiest op basis van de opgegeven voorkeuren!
 
 <img width="1616" alt="Screenshot 2025-03-24 at 16 23 25" src="https://github.com/user-attachments/assets/0cddb91b-6f37-4340-b669-8820c13496c8" />
 
@@ -215,10 +195,139 @@ Daarna dacht ik, dat het leuk zou zijn om nog een animatie toe te voegen voor ti
 
 <img width="1205" alt="Screenshot 2025-03-25 at 16 15 46" src="https://github.com/user-attachments/assets/f4ea95a4-cb43-4000-b022-ee83aa5bda05" />
 
-
-
 https://github.com/user-attachments/assets/52ce572a-6184-49a7-bd99-e3b67adebbb8
 
+Maks had toen bedacht, dat we op de pagina met de gevonden artiesten de mogelijkheid zouden kunnen geven om de voorkeuren opnieuw aan te passen. Hij had daarvoor een swiper toegevoegd om daarmee tussen verschillende genres te kunnen switchen, alleen had hij nu nog maar 3 lege divs toegevoegd aan de swiper. 
+
+Ik heb dus de hele code om te artiesten te zoeken op basis van de vragenlijst even in comments gezet en een nieuwe opzet geschreven. Ik heb op de pagina waar de artiesten die bij je voorkeuren passen ook nog een slider toegevoegd.
+
+<img width="1665" alt="Screenshot 2025-03-31 at 15 57 13" src="https://github.com/user-attachments/assets/95db6984-0c29-45ff-96a6-62952b02d9a5" />
+
+Daarna heb ik de vragenlijst aan de swiper en aan de slider gekoppelt. 
+Ik heb de geselecteerde genres veranderd van checkboxes naar radio buttons, zodat er maar éen genre geselecteerd kan worden die dan ook in de slider komt te staan als eerste slide. Hiervoor heb ik een functie aangemaakt om de genre op te halen uit de backend en deze als textcontent in een nieuwe slide te stoppen die als eerste slide in de swiper komt te staan.
+
+<img width="1061" alt="Screenshot 2025-03-31 at 16 01 45" src="https://github.com/user-attachments/assets/bf0fc88b-9e89-40b8-9137-7c8c9178d496" />
+
+Ik heb op dezelfde manier ook de value van de slider opgehaald en deze overgezet naar de value van de slider op de zoek-pagina.
+
+<img width="1011" alt="Screenshot 2025-03-31 at 16 04 57" src="https://github.com/user-attachments/assets/0d716295-db06-4d39-a69c-7d18a5ec3187" />
+
+
+
+Daarna heb ik meer genres gegenereerd uit de API op dezelfde manier als de genre-vragenpagina en deze opgehaalde genres heb ik ook forEach als een eigen slide aan de swiper toegevoegd.
+
+<img width="1070" alt="Screenshot 2025-03-31 at 16 03 23" src="https://github.com/user-attachments/assets/a979cbae-7664-47e8-b207-360657f8ad80" />
+
+<img width="747" alt="Screenshot 2025-03-31 at 16 03 33" src="https://github.com/user-attachments/assets/3b3615e8-bfce-44b8-af73-254cdac8dcd5" />
+
+Hierna heb ik een heel lange functie geschreven die eerst de value van de slider ophaalt, daarna de genre die op het moment in de swiper staat en op basis daarvan 8 keer probeert een artiest op te halen, tot dat er een artiest in gevonden. Als er geen artiest wordt gevonden, word er een foutmelding als dialog pop-up gestuurd.
+
+Dit is waarschijnlijk het ingewikkelste stukje code wat ik voor dit project heb geschreven, en ik ben er heel trots op want het werkte eigenlijk meteen. Ik had me even weer moeten inlezen in for loops, maar het viel eigenlijk best mee, omdat ik al zo in de code zat, dat de logica uiteindelijk toch best wel goed uit te werken was. 
+
+`
+//Zoek op basis van slider value en genre die in swiper staat
+async function keuzeTonen() {
+    try {
+        console.log("probeer keuze te laden");
+
+        const accessToken = await getAccessToken(); 
+
+        // Haal het geselecteerde genre uit de actieve Swiper-slide
+        let activeSlide = document.querySelector('.swiper-slide-active');
+        let geselecteerdGenre = activeSlide ? activeSlide.textContent : null;
+
+        console.log("Geselecteerd genre:", geselecteerdGenre);
+
+        //haal de geselecteerde populariteit op
+        let geselecteerdePopulariteit = rangeSliderTuneder.value;
+
+
+        let gevondenArtiest = null;
+
+        let gevondenArtiesten = null;
+    
+        // Probeer maximaal 8 keer een artiest te vinden
+        for (let i = 0; i < 8; i++) {
+            let loadingAnimation = document.getElementById("loading");
+            loadingAnimation.classList.remove("hide");
+
+            console.log(`Zoekpoging ${i + 1}...`);
+    
+            // Nieuwe artiesten ophalen met een willekeurige zoekletter
+            const response = await fetch(`https://api.spotify.com/v1/search?q=${getRandomSearch()}&type=artist&limit=50`, {
+            headers: { Authorization: 'Bearer ' + accessToken }
+            });
+    
+            console.log("Spotify API response status:", response.status);
+            const data = await response.json();
+
+            //zorg ervoor dat geselecteerde genres altijd een array is om foutmeldigen te voorkomen bij het selecteren van maar een genre
+            let genresArray;
+
+            if (Array.isArray(geselecteerdGenre)) {
+                genresArray = geselecteerdGenre;
+            } else {
+                genresArray = [geselecteerdGenre];
+            }
+    
+            // Artiesten filteren op populariteit en genres
+            gevondenArtiesten = data.artists.items.filter(artist => artist.popularity <= geselecteerdePopulariteit && artist.popularity > 10 && genresArray.some(genre => artist.genres.includes(genre)));
+    
+            console.log("Gefilterde artiesten:", gevondenArtiesten);
+    
+            if (gevondenArtiesten.length > 0) {
+
+            // Kies een willekeurige artiest uit de gefilterde lijst
+            const random = Math.floor(Math.random() * gevondenArtiesten.length);
+            gevondenArtiest = gevondenArtiesten[random];
+            console.log("Gevonden artiest:", gevondenArtiest);
+
+            //loading animation stoppen
+            let loadingAnimation = document.getElementById("loading");
+            loadingAnimation.classList.add("hide");
+
+
+            // Zet de artiest in de iframe
+            let artiestID = gevondenArtiest.id;
+            document.getElementById("artiestIframe").src = `https://open.spotify.com/embed/artist/${artiestID}?utm_source=generator`;
+            document.getElementById("artiestIframe").style.display = 'block';
+            
+            //De id meegeven aan de button om die te kunnen opslaan
+            document.getElementById('tunderInput').value=gevondenArtiest.id
+
+            break; // Stop de loop als een artiest is gevonden
+            }
+        }
+    
+        if (gevondenArtiesten.length == 0) {
+            //loading animation stoppen
+            let loadingAnimation = document.getElementById("loading");
+            loadingAnimation.classList.add("hide");
+
+            console.error("Geen geschikte artiest gevonden na 5 pogingen.");
+            //verbergen van Iframe als er geen artiest gevonden wordt
+            document.getElementById("artiestIframe").style.display = 'none';
+            //dialog laten verschijnen
+            const dialog = document.getElementById("errorDialog")
+            dialog.showModal();
+    
+            const closeButton = document.querySelector("dialog button");
+    
+            closeButton.addEventListener("click", () => {
+            dialog.close();
+            });
+    
+            return;
+        } 
+    
+        
+        
+        } catch (error) {
+        console.error("Error fetching artist source", error);
+    }
+}
+
+`
 
 
 ## Documentatie
