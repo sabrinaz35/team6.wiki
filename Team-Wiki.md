@@ -310,7 +310,9 @@ Wat zou jij zelf nog willen kunnen aanpassen om artiesten te vinden die nog bete
 Heb je nog iets wat je wilt zeggen over de website wat je tot nu toe nog niet hebt genoemd?
 
 # Toekomst plan (als wij meer tijd hadden voor dit project)
-Als wij meer tijd zouden hebben voor dit project dan......
+Als wij meer tijd zouden hebben voor dit project dan zouden wij een functie willen creëren waarbij de gebruiker ook de opkomende concerten zou kunnen zien van de zojuist gevonden artiesten. 
+
+Achteraf bleek namelijk dat ons idee toch wat ingewikkelder in elkaar zat dan wij vooraf dachten, dus zijn wij hier niet een toegekomen. Dit zou denken wij een goeie toevoeging kunnen zijn aan onze prototype als we simpelweg meer tijd hadden.
 
 
 
