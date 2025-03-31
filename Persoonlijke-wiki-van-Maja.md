@@ -1,9 +1,6 @@
 
 # 1. Oriënteren en begrijpen 👀 
 
-## Technische analyse
-Analyseert technische mogelijkheden die toepasbaar zijn in het ontwerpproces
-
 Om te kijken hoe we de API kunnen gebruiken in ons project, om op basis van zelf ingestelde voorkeuren een selectie van muzikanten te krijgen, heb ik gekeken naar de spotify API, en daarvoor een "App" aangemaakt voor ons project. Ik heb de tutorials op de Spotify Web API Guide website gevolgd, en het is mij uiteindelijk gelukt om artist data op te vragen via de terminal.
 
 <img width="559" alt="Screenshot 2025-03-04 at 12 31 51" src="https://github.com/user-attachments/assets/8635a65c-a438-4abd-86f6-24e26b0adf80" /> 
@@ -58,13 +55,7 @@ Uiteindelijk heb ik dit stukje code in onze server gezet om alles werkend te kri
 
 
 
-# 2. Conceptualiseren & verbeelden
-
-## Conceptontwikkeling
-Ontwikkelt conceptuele oplossingen voor een ontwerpprobleem
-
-## Visueel communiceren
-Visualiseert ideeën effectief om interactie en gebruikerservaring over te brengen (schetsen, storyboards, interactieontwerp, wireframes, etc.)
+# 2. Conceptualiseren & verbeelden✏️
 
 Na enig overleg hebben wij ons concept veranderd van Tuneder naar "Little Artist Machine", waarbij meer ruimte voor creatieve vormgeving bestaat. We besloten samen om onze website in het thema van een "machine" te bouwen, en hiervoor heb ik visueel onderzoek gedaan door nog een moodboard te maken. Op basis daarvan heb ik ook een aantal Me-Fi schermen gemaakt, die de visie van een op een machine lijkende website wat meer in kaart brengen. Deze gaan wij nog verder aanpassen en dingen toevoegen om een leuke gebruikerservaring te creëren.
 
@@ -82,14 +73,6 @@ Idee voor een "game" geinspireerde start pagina
 
 Uiteindelijk hebben Maks en David de vormgeving nog sterk aangepast, maar we hebben wel de pixel lettertype en het game-achtige gevoel terug laten komen in onze prototype.
 
-
-
-
-## Stijlgids
-Ontwikkelt een stijlgids die richtlijnen biedt voor consistent gebruik van visuele elementen om een uniforme visuele identiteit te waarborgen (typografie, kleuren, logo’s, etc).
-
-## Interactie ontwerp
-Ontwerpt interactieve elementen die de gebruiksvriendelijkheid en toegankelijkheid van het ontwerp waarborgen
 
 # 3. Prototypen
 
