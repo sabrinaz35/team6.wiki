@@ -315,6 +315,12 @@ Als wij meer tijd zouden hebben voor dit project dan zouden wij een functie will
 Achteraf bleek namelijk dat ons idee toch wat ingewikkelder in elkaar zat dan wij vooraf dachten, dus zijn wij hier niet een toegekomen. Dit zou denken wij een goeie toevoeging kunnen zijn aan onze prototype als we simpelweg meer tijd hadden.
 
 
+# Feedback
+Wij hebben gezamenlijke overleg de feedback die wij voor elkaar hadden besproken en daar zijn de volgende punten uitgekomen.
+* Meer hulp vragen en beter communiceren als iets niet lukt en daarbij initiatief tonen.
+* Verdeling had iets anders gekund, omdat de backend wel veel meer was dan de frontend.
+* Meer vooraf duidelijk afspreken wie wat gaat doen.
+* Voor een volgende Github project gebruik maken van het projectboard zodat we voor elkaar nog meer duidelijkheid kunnen creëren.
 
 
 
