@@ -222,6 +222,8 @@ Schrijft gedetailleerde documentatie van het prototype, inclusief specificaties 
 
 Verzamelt feedback over het prototype door het opzetten en uitvoeren van gebruikerstests en evaluaties met belanghebbenden te organiseren
 
+Voor het evalueren van onze prototype heb ik een testplan en een draaiboek opgesteld, waardoor ik me heb verdiept in wat we met onze prototype willen bereiken en alvast een aantal dingen bedacht, waarbij een gebruiker mogelijk vast kan lopen of dingen mis kunnen gaan. Het werd duidelijk voor mij, dat er alleen goed feedback kan worden verzamelt, als je goede vragen weet te stellen. Dus ik heb alvast voor het testen geprobeerd om problemen te verspellen, zoals het vastlopen bij het opslaan van een artiest als je niet ingelogd bent. Dat was heel inzichtelijk om te doen, omdat het me ook zelf aanmoedigde om kritisch over onze prototype na te denken. 
+
 # 5. Samen ontwerpen
 
 ## Feedback op teamrol
