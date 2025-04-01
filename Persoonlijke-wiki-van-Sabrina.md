@@ -11,7 +11,7 @@ Voor de technische analyse ben ik de opdrachten die wij als huiswerk op kregen g
 Naast dat onderzoek gedaan te hebben heb ik mij ook verdiept in de volgende library's en deze toegepast in onze prototype. 
 Dat zijn Multer, BCrypt en Sessions. Ook heb ik mij een beetje verdiept in Slug om te kijken of dit relevant is voor onze prototype.
 
-#### database Mongodb en bcrypt
+#### Database Mongodb en bcrypt
 Deze week heb ik mij verdiept in het toepassen en gebruik van xss om de gegeven data van de gebruiker zo veilig mogelijk over te laten brengen naar de database en het toepassen en gebruik van Bcrypt in de code. Dit heeft er voor gezorgd dat de wachtwoorden niet te zien zijn in de database, maar door de gebruiker aangemaakte wachtwoorden wel gebruikt kan worden. Ik had per ongeluk eerder tijdens het schrijven van de code van het inloggen zelf ook al bcrypt erin staan, maar ik wist niet wat dat was, dus had ik het weg gehaald. Nu uiteindelijk heb ik het toch weer toegevoegd en weet ik ook wat het doet.
 
 **_Hoe heb je ze gevalideerd?_**
@@ -39,7 +39,7 @@ Zoals hieronder:
 
 
 
-#### Week 5 sessions
+#### Sessions
 Deze week ben ik verder gegaan met het verdiepen in sessions van de inlog. Hieronder zie je de code waar ik mij op heb verdiept.
 
 En daarbij kwamen verschillende vragen kijken, zoals moet je die secret in de dotenv zetten. Dit is dus wel het geval, ik heb dit gemakkelijk nagevraagd aan Chatgpt. Nu moet ik wel zeggen dat Chatgpt op dit moment wel heeft geholpen om deze kleine vraag te beantwoorden. 
@@ -65,6 +65,18 @@ Alleen dit werkte niet, omdat hij alleen een scherm aangaf met "pages/profiel". 
 Dat heb ik simpelweg gedaan door de localhost te openen, een al bestaande account te gebruiken om in te loggen en dan uiteindelijk op het account te klikken en weer op uitloggen en daar weer op account te klikken. 
 
 Voor de gebruiksvriendelijkheid hiervan denk ik dat het wel verstandig is om ook een melding toe te voegen voor de gebruiker om aan te geven dat het uitloggen is gelukt.
+
+#### Multer 
+Naast dat ik mij heb gefocust op de database, bcrypt en de sessions heb ik mij ook bezig gehouden met Multer. Deze elementen vind ik zelf allemaal samenhangen met de database, want ook bij Multer heb ik ervoor gekozen om de profielfoto op te slaan in de database. Zodat dat ook terug te vinden is tijdens het inloggen etc.
+
+Later bij het hoofdstuk prototypen lees je ook een uitgebreid verslag over hoe het proces bij Multer bij mij is gegaan. 
+
+Maar in het kort ging het niet zonder slag of stoot. In eerste instantie lukte het mij om het te linken aan de route van account-aanmaak function. Dit ging wel allemaal vlekkeloos. Maar ik was daarna heel erg verward, omdat in plaats van de naam die jij aan je profielfoto had gegeven, die helemaal niet in de database terecht kwam. Maar een reeks aan willekeurige cijfers. Achteraf als ik erop terug kijk is het ontzettend logisch, maar dat heeft te maken met een uniek id die zij aan de foto geven, zodat iedereen die hun profielfoto dezelfde naam hebben gegeven ook hun eigen foto krijgen en niet die van een ander.
+
+Daarnaast kreeg ik ook een aantal foutmeldingen als je een account aan ging maken zonder profielfoto, dat heb ik uiteindelijk opgelost door een placeholder toe te voegen als iemand niks invult.
+
+<img width="500" alt="Screenshot 2025-04-01 at 10 14 20" src="https://github.com/user-attachments/assets/48313615-afa6-4124-8463-fc0d11a46996" />
+
 
 ### Gebruikers analyse
 Ik heb een onderzoek gedaan naar wat de gebruiker wil aan de hand van een aantal vragen te stellen. Om te kijken of er een daadwerkelijke behoefte is naar een website waarbij je kan zoeken naar kleine artiesten. Daarnaast heb ik voor een deel geholpen bij het schrijven van de job stories om die behoefte in kaart te brengen. 
