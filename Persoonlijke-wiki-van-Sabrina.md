@@ -132,10 +132,14 @@ Dus hebben we uiteindelijk de hulp van Ivo weer ingeschakeld en die heeft ons in
 Deze week heb ik ontzettend veel hulp gevraagd, omdat ik het niet meer zag en ook dingen waar ik simpelweg niet aan gedacht had om te gebruiken tijdens het oplossen van de problemen waar ik tegenaan liep. Zoals waarom de functie van het ontliken niet werkte etc. Dit wilde niet dus ik had het gevraagd en dan bleek het een veranderende waarde te zijn waardoor hij het niet deed. Hier had ik zelf op dat moment echt niet achter kunnen komen.
 
 ### Feedback op team 
-feedback sessie:
-*
-*
-*
+Wij hebben gezamenlijke overleg de feedback die wij voor elkaar hadden besproken en daar zijn de volgende punten uitgekomen.
+
+* Meer hulp vragen en beter communiceren als iets niet lukt en daarbij initiatief tonen.
+* Verdeling had iets anders gekund, omdat de backend wel veel meer was dan de frontend.
+* Meer vooraf duidelijk afspreken wie wat gaat doen.
+* Voor een volgende Github project gebruik maken van het projectboard zodat we voor elkaar nog meer duidelijkheid kunnen creëren.
+
+Naast het team feedback hebben wij tussendoor ook feedback aan elkaar gevraagd, zo hebben Maja en ik het ook gehad over de slider bij de Tuneder pagina. In eerste instantie was het idee om een dubbele slider te maken om zo een range aan te geven, maar dit lukte niet helemaal en toen kwam ik met het idee om ook gewoon een enkele te doen om in ieder geval mee te beginnen. Dan is de start er en dan kunnen we het altijd nog complexer maken.
 
 ## Prototypen en uitwerken
 ### prototype ontwikkeling
