@@ -79,7 +79,9 @@ Daarnaast kreeg ik ook een aantal foutmeldingen als je een account aan ging make
 
 
 ### Gebruikers analyse
-Ik heb een onderzoek gedaan naar wat de gebruiker wil aan de hand van een aantal vragen te stellen. Om te kijken of er een daadwerkelijke behoefte is naar een website waarbij je kan zoeken naar kleine artiesten. Daarnaast heb ik voor een deel geholpen bij het schrijven van de job stories om die behoefte in kaart te brengen. 
+Ook heb ik aan een aantal mensen uit mijn doelgroep vragen gesteld over of zij behoefte hebben aan een applicatie waarbij je kleine artiesten kan vinden. Dit is allemaal terug te lezen in de gezamenlijke wiki. Daarnaast heb ik voor een deel geholpen bij het schrijven van de job stories om die behoefte in kaart te brengen. En heb ik een opsomming gemaakt van de gebruikersbelangen, wat heeft onze applicatie nodig volgens de gebruiker.
+
+Op basis van al deze gegevens heb ik een doelgroep beschreven, wat in eerste instantie vrij kort was en dat heb ik uiteindelijk iets uitgebreid. 
 
 
 ## Conceptualiseren en verbeelden
