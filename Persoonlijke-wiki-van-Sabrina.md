@@ -267,3 +267,11 @@ Daarnaast heb ik ook feedback gekregen tijdens die online sessies, bijvoorbeeld 
 ## Vakkundig ontwerpen
 Gedurende dit project ben ik hiermee aan de slag gegaan door mij te focussen op veiligheid in de website door een bcrypt toe te voegen aan onze inlog systeem en door samen met mijn groepsgenoten linter toe te voegen aan ons project.
 
+In de laatste week ben ik toch nog even langs de standaarden gegaan en heb ik gemerkt dat we hadden afgesproken om GEEN gebruik te maken van ; dus deze heb ik nog verwijdert uit de server.js.
+<img width="200" alt="Screenshot 2025-04-02 at 10 41 36" src="https://github.com/user-attachments/assets/36e5b59e-c621-49a1-aac1-bb83025db2ce" />
+
+<img width="300" alt="Screenshot 2025-04-02 at 10 42 19" src="https://github.com/user-attachments/assets/d4b65193-ef9d-41bd-b6b9-3fb8028075b6" />
+
+
+
+
