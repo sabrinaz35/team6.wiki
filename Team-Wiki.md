@@ -336,6 +336,11 @@ Als wij meer tijd zouden hebben voor dit project dan zouden wij een functie will
 
 Achteraf bleek namelijk dat ons idee toch wat ingewikkelder in elkaar zat dan wij vooraf dachten, dus zijn wij hier niet een toegekomen. Dit zou denken wij een goeie toevoeging kunnen zijn aan onze prototype als we simpelweg meer tijd hadden.
 
+# Toegankelijkheid in onze prototype 
+Wij hebben gebruik gemaakt van doordachte alt teksten, zo hebben wij op de dynamische pagina's/ ejs pagina's gebruik gemaakt van een dynamische alt tekst die ook verandert op basis van welke artiest er op dat moment staat. Zodat als zij een screenreader gebruiken ook de juiste alt tekst hebben bij de afbeelding.
+ 
+<img width="500" alt="Screenshot 2025-04-02 at 12 29 34" src="https://github.com/user-attachments/assets/4d12fb19-292d-4227-93b2-ca23fd252993" />
+
 
 # Feedback
 Wij hebben gezamenlijke overleg de feedback die wij voor elkaar hadden besproken en daar zijn de volgende punten uitgekomen.
