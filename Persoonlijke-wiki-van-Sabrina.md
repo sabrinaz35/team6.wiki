@@ -227,6 +227,12 @@ Daarnaast had ik deze week ook een constante error met daarin dat hij de gehele 
 
 <img width="500" alt="Screenshot 2025-03-27 at 15 45 20" src="https://github.com/user-attachments/assets/731dbf83-9b95-4ac2-a8da-fec6319c9464" />
 
+## Evaluatie
+In de laatste week van het project hebben wij voor een methode met testplan gekozen om zo zo veel mogelijk feedback en nieuwe iteraties te kunnen maken op onze prototype. Bij mijn test kwam er namelijk uit dat er veel storende en volgens de gebruiker niet logische buttons waren. Hij kon namelijk niet goed de like button vinden en dit is wel een essentieel onderdeel van onze prototype.
+Wij zouden dit aan kunnen passen dat het meer lijkt op een button. 
+
+Na het testen hebben we een kleine interview gehouden waar wij nog meer feedback konden krijgen die wij in eerste instantie niet uit de test konden krijgen. Hierbij waren een aantal dingen waar ik zelf ook niet aan gedacht wat wel logisch en handig is om toe te voegen aan de prototype, zoals bijvoorbeel meerdere genres laten zien dan vier, mijn tester die wist bij de eerste vier niet eens wat die genres waren.
+
 ## Georganiseerd ontwerpen
 ### Projectplanning
 Wij hebben met elkaar in het begin afgesproken waarbij we gingen werken met issues, waarin ieder de functionaliteit zet en vanuit daar dan een branch maakt om in te werken. Dit was voor mij en hele fijne manier om in te werken, je creeërde eigenlijk een soort afvink lijstje en een mooi overzicht met wat er allemaal nog gedaan moest worden.
