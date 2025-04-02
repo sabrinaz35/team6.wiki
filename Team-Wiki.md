@@ -273,41 +273,63 @@ Stel je voor dat je muziek aan het luisteren bent, maar eigenlijk heb je helemaa
 #### Opdracht 1
 Open de website en kijk rond. Doe wat je het meest logisch lijkt om naar de volgende stap te gaan.
 
+**Test 1 door Sabrina:** De test persoon kijkt rond en als eerste reactie klikt hij op ontdek artiesten.
+
 #### Opdracht 2
 Kies de filters die bij jou voorkeuren passen.
+
+**Test 1 door Sabrina:** Hij kiest een genre uit en klikt vervolgens weer op de zoek nieuwe genres, en zoekt er zo nog een uit. Dit gaat zo 4 a 5 keer door.
 
 #### Opdracht 3
 Probeer een artiest te zoeken. Verander de voorkeuren als je geen artiest kan vinden. 
 
+**Test 1 door Sabrina:** Zodra hij geen artiesten komen klikt hij weer op de button bovenin op "ontdek" en herhaalt op die manier het proces.
+
 #### Opdracht 4
 Maak een account aan. 
 
+**Test 1 door Sabrina:** Hij weet vrijwel snel de button voor inloggen te vinden en gaat via die button naar het overzicht om aan te maledne.
+
 #### Opdracht 5
 Bekijk je opgeslagen artiesten.
+**Test 1 door Sabrina:** Hij opent het tablad met opgeslagen artiesten en geeft aan dat er nog geen nieuwe artiesten aanwezig zijn.
 
+#### Opdracht 6
+Probeer eens wat artiesten op te slaan.
+**Test 1 door Sabrina:** Hij vindt niet direct de like button bij de Tuneder pagina. Hij zit in de Iframe te zoeken voor een mogelijkheid om het op te slaan. Na goed vijf minuten te hebben zoeken geef ik hem een hint dat het op de pagina zelf te vinden is. Hierdoor vind hij het wel bijna gelijk.
 
+#### Opdracht 7
+Probeer eens wat artiesten te verwijderen.
+**Test 1 door Sabrina:** Dit vindt hij wel direct hij weet de like button te vinden en ook de functie van het disliken.
 
 ### Interviewvragen voor na de test
 #### Vraag 1
 Was er duidelijk wat de eerste stap was op de website?
+**Test 1 door Sabrina:** Nee, dat had te maken met te veel opties in een keer op het scherm. Het nodigt niet uit om in te loggen neer te zetten. Misschien meer de relevantie van het account benoemen ipv "Account maken is gratis" dat rode vind ik voor mij als gebruiker irritatn.
 
 #### Vraag 2
 Hoe ervaar je de filters? Vond je de filters passen bij wat je zoekt bij een nieuwe artiest?
+**Test 1 door Sabrina:** Opzich als ik de filters gebruikte die echt wilde wel qua artiest, irritant vond ik het wel om maar keuze te hebben uit 4 genres, het wordt een soort blackbox met hoeveel genres er geïmplementeerd zijn in het systeem. De eerste vier genres die er kwamen herkende ik ook helemaal niet.
 
 #### Vraag 3
 Wat vond je van het artiest zoeken algemeen? Kon je ee artiest vinden die bij jou past? Zo nee, waarom niet?
+**Test 1 door Sabrina:** Ja die paste wel bij mij, maar eigenlijk heb ik het nu meer uit haast wat genres uitgekozen, maar er kwamen wel artiesten uit die bij mij passen.
 
 #### Vraag 4
 Was het duidelijk hoe je artiesten kon opslaan?
+**Test 1 door Sabrina:** Nee, want die hartjes doen het voorkomen als een decoratie op de achtergrond vanwege misschien de kleuren, zelf zou ik het met een omlijning of een diepere kleur duidelijker vinden. Of een aanwijzing met yes no om zo de functie van die hartjes aan te duiden.
 
 #### Vraag 5
 Liep je ergens vast of wist je niet hoe je verder moest gaan?
+**Test 1 door Sabrina:** Ja bij het opslaan van de artiesten had ik instructie nodig waar ik moest zoeken.
 
 #### Vraag 6
 Wat zou jij zelf nog willen kunnen aanpassen om artiesten te vinden die nog beter bij jou passen? 
+**Test 1 door Sabrina:** Wat ik eigenlijk eerder al zei die genres breder laten zien en meer aanbod tonen... iets met hoofdcategorieën en subcategorieën laten zien.
 
 #### Vraag 7 
 Heb je nog iets wat je wilt zeggen over de website wat je tot nu toe nog niet hebt genoemd?
+**Test 1 door Sabrina:** Ik denk dat ik die afstemming van de kleuren niet helemaal fijn vind om naar te kijken, het stoort mij namelijk die kleurencombinatie met oranje en groen.
 
 # Toekomst plan (als wij meer tijd hadden voor dit project)
 Als wij meer tijd zouden hebben voor dit project dan zouden wij een functie willen creëren waarbij de gebruiker ook de opkomende concerten zou kunnen zien van de zojuist gevonden artiesten. 
