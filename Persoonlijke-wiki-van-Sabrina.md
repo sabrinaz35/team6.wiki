@@ -272,6 +272,10 @@ In de laatste week ben ik toch nog even langs de standaarden gegaan en heb ik ge
 
 <img width="300" alt="Screenshot 2025-04-02 at 10 42 19" src="https://github.com/user-attachments/assets/d4b65193-ef9d-41bd-b6b9-3fb8028075b6" />
 
+Ook heb ik bij de dynamische pagina's zoals bij het opslaan van de artiesten meteen nagedacht over een dynamische alt-tekst die zich aanpast op basis van de gegeven afbeelding die vanuit de api komt.
+
+<img width="619" alt="Screenshot 2025-04-02 at 12 29 34" src="https://github.com/user-attachments/assets/870d2853-fec9-437d-92fd-d035925e40d8" />
+
 
 
 
