@@ -74,7 +74,7 @@ Idee voor een "game" geinspireerde start pagina
 Uiteindelijk hebben Maks en David de vormgeving nog sterk aangepast, maar we hebben wel de pixel lettertype en het game-achtige gevoel terug laten komen in onze prototype.
 
 
-# 3. Prototypen
+# 3. Prototypen🔧
 
 
 Voor het prototyperen heb ik in het begin van het project de eerste opzet van de webserver gemaakt. Vervolgens heb ik met Sabrina samengewerkt aan het accountcreatie- en inlogscherm, waarbij ik vooral bezig was met troubleshooten van connectieproblemen met de routes en de database.
@@ -329,26 +329,18 @@ async function keuzeTonen() {
 
 `
 
-# 4. Evalueren
-
-## Productfeedback
-
-Verzamelt feedback over het prototype door het opzetten en uitvoeren van gebruikerstests en evaluaties met belanghebbenden te organiseren
+# 4. Evalueren✅
 
 Voor het evalueren van onze prototype heb ik een testplan en een draaiboek opgesteld, waardoor ik me heb verdiept in wat we met onze prototype willen bereiken en alvast een aantal dingen bedacht, waarbij een gebruiker mogelijk vast kan lopen of dingen mis kunnen gaan. Het werd duidelijk voor mij, dat er alleen goed feedback kan worden verzamelt, als je goede vragen weet te stellen. Dus ik heb alvast voor het testen geprobeerd om problemen te verspellen, zoals het vastlopen bij het opslaan van een artiest als je niet ingelogd bent. Dat was heel inzichtelijk om te doen, omdat het me ook zelf aanmoedigde om kritisch over onze prototype na te denken. 
 
-# 5. Samen ontwerpen
+De testplan heb ik verder ook gebruikt om een test te doen met een vriendin. Hierbij kwamen wel nog meer dingen op die ik niet had verwacht. Zo was vooral de opslaan/liken en dislike functionaliteit niet duidelijk. Ze durfte niet op de dislike knop te drukken en wist ook niet wat er zou gebeuren als ze dat deed, en van de like button dacht zij, dat deze gebruikt kon worden om je voorkeuren nog nauwkeuriger in te stellen. Maar het bleek wel dat de opdracht die ik had bedacht, waarbij ik haar vroeg om de artiest op te slaan, wel goed was om erachter te komen dat de knopjes niet duidelijk waren. Verder wist zij ook niet waarom de populareitsscala op gebaseerd was, dus misschien is er op de website nog wat meer uitleg hierover nodig. Het testen was dus heel inzichtelijk om mijn eigen blik op het project te veranderen, omdat voor mij alles natuurlijk heel duidelijk is. 
 
-## Feedback op teamrol
-
-Vraagt en verwerkt persoonlijke feedback op diens teamrol effectief in het teamproces
+# 5. Samen ontwerpen👭
 
 Ik heb het gevoel dat ik tijdens dit project veel heb geleert over teamwork. De backend heb ik samen met Sabrina gedaan, en het was eigenlijk de eerste keer dat ik echt samen met iemand anders na heb gedacht over grote stukjes code en logica van functionaliteiten die we samen wouden bouwen. Het was heel interessant om ook stukjes code van iemand anders te bekijken en te verwerken en te hergebruiken in mijn eigen code, omdat je zo ook leert hoe andere mensen denken die problemen misschien toch net anders oplossen dan jezelf. Dat was heel inzichtelijk. 
 Ook heb ik nooit eerder gewerkt met github branches samen met iemand anders. Ook dat was heel inzichtelijk omdat je automatisch meer rekening moet houden met je code en je meer commentaar moet schrijven en je code toch net wat netter moet zijn zodat andere mensen het ook kunnen begrijpen. Ik denk dat ik hierdoor beter ben geworden in coderen.
 
-## Hulp vragen
-
-Vraagt teamleden of experts tijdig om hulp om het ontwerpproces efficiënt te laten verlopen
+Verder heb ik vaak ook algemeen hulp gevraagd aan Sabrina en ook andersom, en we zijn zo vaak verder gekomen omdat we net anders na de code kijken. Zo heb je vaak zelf niet door dat je misschien net naar een verkeerde route gaat of je een id in plaats van een class aanspreekt en dat soort kleine domme foutjes. Die zijn samen toch een stuk makkelijker op te lossen en laten het project sneller gaan.
 
 
 
@@ -375,10 +367,7 @@ Neemt verantwoordelijkheid voor de gevolgen van ontwerpbeslissingen en acties, e
 ## Presenteren
 Presenteert en onderbouwt het verhaal achter het ontwerpproces aan belanghebbenden
 
-# 8.1 Vakkundig ontwerpen
-
-## Standaarden
-Ontwerpt volgens formeel vastgestelde specificaties zoals toegankelijkheidsrichtlijnen (WCAG) en technische specificaties
+# 8.1 Vakkundig ontwerpen🔍
 
 Om de toegankelijkheid van onze website te testen heb ik getest hoe het zou zijn om door de hele website te tabben. Daarbij ben ik erachter gekomen dat er geen focus state bestaat voor de radio buttons op de genre pagina. En wat ik ook probeerde, het werkte niet. Ik probeerde de input een focus state te geven, en de label, en de form, maar het werkte allemaal niet. Ik heb ook tabindex geprobeert, maar dat werkte ook niet. Maar ik kwam er toen achter, dat ik eigenlijk graag een focus state om de input en label samen heen wil en niet alleen om de input zelf. Hiervoor las ik een documentatie van CSS-tricks hoe ik een focus state voor een element zou kunnen toevoegen waarin de focus valt. Uiteindelijk heb ik deze css toegevoegd en de website net wat toegangelijker gemaakt!
 
