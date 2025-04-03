@@ -380,3 +380,20 @@ Presenteert en onderbouwt het verhaal achter het ontwerpproces aan belanghebbend
 ## Standaarden
 Ontwerpt volgens formeel vastgestelde specificaties zoals toegankelijkheidsrichtlijnen (WCAG) en technische specificaties
 
+Om de toegankelijkheid van onze website te testen heb ik getest hoe het zou zijn om door de hele website te tabben. Daarbij ben ik erachter gekomen dat er geen focus state bestaat voor de radio buttons op de genre pagina. En wat ik ook probeerde, het werkte niet. Ik probeerde de input een focus state te geven, en de label, en de form, maar het werkte allemaal niet. Ik heb ook tabindex geprobeert, maar dat werkte ook niet. Maar ik kwam er toen achter, dat ik eigenlijk graag een focus state om de input en label samen heen wil en niet alleen om de input zelf. Hiervoor las ik een documentatie van CSS-tricks hoe ik een focus state voor een element zou kunnen toevoegen waarin de focus valt. Uiteindelijk heb ik deze css toegevoegd en de website net wat toegangelijker gemaakt!
+
+<img width="317" alt="Screenshot 2025-04-03 at 15 03 07" src="https://github.com/user-attachments/assets/02a6b853-6c1f-4eb3-9fdc-882233da1ce8" />
+
+<img width="604" alt="Screenshot 2025-04-03 at 15 03 16" src="https://github.com/user-attachments/assets/361ad9ca-0376-48dd-8f42-dea1211182e4" />
+
+Daarnaast ben ik nog meer naar toegankelijkheid en code standaarden gaan kijken en ben erachter gekomen dat er in de ejs templates heel veel sections in sections en random divs worden gebruikt, dus ik ben aan de slag gegaan om dat een beetje te fixen zonder de vormgeving helemaal stuk te maken, omdat de CSS al op basis van deze tags was geschreven. 
+
+
+Dus de code ging van:
+<img width="1089" alt="Screenshot 2025-04-03 at 15 17 09" src="https://github.com/user-attachments/assets/d6ee5002-f51c-4d9a-b928-339aaf370ba3" />
+
+Naar:
+<img width="681" alt="Screenshot 2025-04-03 at 15 13 47" src="https://github.com/user-attachments/assets/b90633f9-070f-4383-b247-e39b57d60270" />
+<img width="1130" alt="Screenshot 2025-04-03 at 15 17 45" src="https://github.com/user-attachments/assets/46ddd318-eb5b-49f8-ad0e-ecf1b0f6ead8" />
+
+
