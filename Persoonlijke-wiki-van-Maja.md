@@ -399,7 +399,11 @@ Naar:
 
 Verder heb ik ook naar indentation in de ejs templates gekeken en de code daarmee wat overzichtelijker gemaakt en ervoor gezorgd dat er overal een body is, en elke tag afgesloten is. Want dat was nog niet helemaal het geval.
 
+Van:
+
 <img width="1143" alt="Screenshot 2025-04-03 at 15 42 48" src="https://github.com/user-attachments/assets/f8fc9790-886a-4450-9b04-751108d14e46" />
+
+Naar:
 
 <img width="1126" alt="Screenshot 2025-04-03 at 15 43 16" src="https://github.com/user-attachments/assets/e79a7e3c-3360-4df4-a7df-596346876530" />
 
