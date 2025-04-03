@@ -102,6 +102,11 @@ Ik heb ook een aantal studenten gevraagd over waar zij het liefst naar luisteren
 #### Week 8
 Na de functie gemaakt te hebben voor het liken en ontliken, ben ik aan de slag gegaan om de styling van de button toe te voegen.
 
+Als laatste heb ik voor het visueel communiceren van de error page een pagina ontworpen met ook een zelf ontworpen afbeelding erin.
+
+Omdat het natuurlijk niet leuk is als de pagina niet tevoorschijn komt is de jukebox verdrietig.
+<img width="600" alt="Screenshot 2025-04-03 at 14 47 48" src="https://github.com/user-attachments/assets/f538f369-8411-4ed8-a45d-4cdf50cf65a6" />
+
 
 ## Samen ontwerpen
 ### Hulp vragen
@@ -226,6 +231,10 @@ Dit gaf mij toch ook weer de moed om het voor dat dat andere probleem ook nog ee
 Daarnaast had ik deze week ook een constante error met daarin dat hij de gehele opgeslagen-artiesten pagina om een of andere reden niet meer op kon halen, dit bleek te komen door onze placeholder op de index pagina, die heeft namelijk geen id vanuit de API omdat het een zelf gemaakte placeholder is. Nu heb ik daar een stukje code voor geschreven, dat als de waarde "" is dat hij dan niks doet met die gegevens, dus ook niet opslaat in de database, waardoor de error eigenlijk wordt voorkomen.
 
 <img width="500" alt="Screenshot 2025-03-27 at 15 45 20" src="https://github.com/user-attachments/assets/731dbf83-9b95-4ac2-a8da-fec6319c9464" />
+
+Als laatste heb ik ook een pagina toegevoegd die tevoorschijn komt zodra hij de pagina niet kan vinden.
+<img width="600" alt="Screenshot 2025-04-03 at 14 47 48" src="https://github.com/user-attachments/assets/f47497d9-1cf8-49fc-9753-d74055d50341" />
+
 
 ## Evaluatie
 In de laatste week van het project hebben wij voor een methode met testplan gekozen om zo zo veel mogelijk feedback en nieuwe iteraties te kunnen maken op onze prototype. Bij mijn test kwam er namelijk uit dat er veel storende en volgens de gebruiker niet logische buttons waren. Hij kon namelijk niet goed de like button vinden en dit is wel een essentieel onderdeel van onze prototype.
