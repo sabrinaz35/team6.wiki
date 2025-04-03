@@ -344,16 +344,9 @@ Verder heb ik vaak ook algemeen hulp gevraagd aan Sabrina en ook andersom, en we
 
 
 
-# 6.1 Georganiseerd ontwerpen
+# 6.1 Georganiseerd ontwerpen📚
 
-## Projectplanning
-Stelt een gedetailleerd projectplan op dat tijdlijnen, mijlpalen en verantwoordelijkheden definieert, rekening houdend met de behoeften en verwachtingen van belanghebbenden.
-
-## Verslaglegging
-
-Houdt nauwkeurige documentatie bij van alle fasen van het ontwerpproces zoals notulen van vergaderingen, beslissingen die zijn genomen, en feedback van belanghebbenden.
-
-Ik ben (samen met anderen) tijdens dit project bezig geweest met het teamwiki bijwerken en daar dingen toevoegen zoals de testplan en draaiboek erin zetten en de codestandaarden vastleggen, die ik in overleg met de andere teamleden heb bepaald. Daarnast heb ik overzicht gehouden over de taken door issues aan te maken. Wij hebben met behulp van issues onze taken verdeeld, dus zodra er iets aangepast moest worden of iets nieuws toegevoegd moest/kon worden hebben wij een issue aangemaakt en die aan iemand toegewezen. Ik heb dit zelf vaak bijgehouden door steeds als mij iets opviel wat nog gefixt of gedaan moet worden er een nieuwe issue van te maken.  
+Ik ben (samen met anderen) tijdens dit project bezig geweest met het teamwiki bijwerken en daar dingen toevoegen zoals de testplan en draaiboek erin zetten en de codestandaarden vastleggen, die ik in overleg met de andere teamleden heb bepaald. Daarnast heb ik overzicht gehouden over de taken door issues aan te maken. Wij hebben met behulp van issues onze taken verdeeld, dus zodra er iets aangepast moest worden of iets nieuws toegevoegd moest/kon worden hebben wij een issue aangemaakt en die aan iemand toegewezen en daarvan ee eigen branch gemaakt. Ik heb dit zelf vaak bijgehouden door steeds als mij iets opviel wat nog gefixt of gedaan moet worden er een nieuwe issue van te maken. Met de branches voor de issues werken was ook verrassend overzichtelijk, we hadden soms wel kleine merge conflicts, maar omdat we vaak maar kleine problemen moesten in elke branch konden we deze vaak toch redelijk makkelijk implementeren. Het ging nooit echt helemaal mis, dus ik zou het in een komend project weer hetzelfde doen, ik was er heel tevreden mee. Verder hebben we voor de planning ook contact gehad via whatsapp en zijn steeds allemaal aanwezig geweest in de werkgroepen, om samen te bespreken wie aan wat gaat werken en wanneer dingen af moeten. Misschien was een trello board nog net wat makkelijker geweest, maar het werkte zo goed om deze manier met de issue branches en de communicatie, dat we dat uiteindelijk niet hebben toegepast. 
 
 # 6.2 Professioneel ontwerpen
 
