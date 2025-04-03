@@ -244,7 +244,9 @@ Na het testen hebben we een kleine interview gehouden waar wij nog meer feedback
 
 ## Georganiseerd ontwerpen
 ### Projectplanning
-Wij hebben met elkaar in het begin afgesproken waarbij we gingen werken met issues, waarin ieder de functionaliteit zet en vanuit daar dan een branch maakt om in te werken. Dit was voor mij en hele fijne manier om in te werken, je creeërde eigenlijk een soort afvink lijstje en een mooi overzicht met wat er allemaal nog gedaan moest worden.
+Wij hebben met elkaar in het begin afgesproken waarbij we gingen werken met issues, waarin ieder de functionaliteit zet en vanuit daar dan een branch maakt om in te werken. Dit was voor mij en hele fijne manier om in te werken, je creeërde eigenlijk een soort afvink lijstje en een mooi overzicht met wat er allemaal nog gedaan moest worden. Uiteindelijk hebben we de issues gekoppeld aan de branches om zo alles van elkaar te scheiden. Hiermee werkte ik voor het eerst dit blok en dat werkte voor de eerste keer wel goed, alleen in het begin liepen we wel tegen een aantal problemen aan. Bijvoorbeeld zodra een issue was gemerged dat je er niet gemakkelijk meer in kon werken, waardoor je een nieuwe issue aan moest maken. Dit zorgde bij mij af en toe wel voor verwarring, met waar staat nu de code, komt de code nu wel goed door etc. uiteindelijk zijn we er goed uitgekomen en is het allemaal gelukt.
+
+Ook hebben we via de groep app aangemaakt waarbij we elkaar af en toe op de hoogte stelde en vragen aan elkaar buiten de lessen konden stellen.
 
 ### Verslaglegging
 Wij hebben gewoon als groepszijnde wekelijks een beetje onze documentatie aangepast, in het begin meer dan later en daarbij ook de stijlgids en schermen toegevoegd in de team wiki.
