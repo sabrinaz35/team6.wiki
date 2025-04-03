@@ -390,10 +390,11 @@ Daarnaast ben ik nog meer naar toegankelijkheid en code standaarden gaan kijken 
 
 
 Dus de code ging van:
+
 <img width="1089" alt="Screenshot 2025-04-03 at 15 17 09" src="https://github.com/user-attachments/assets/d6ee5002-f51c-4d9a-b928-339aaf370ba3" />
 
 Naar:
-<img width="681" alt="Screenshot 2025-04-03 at 15 13 47" src="https://github.com/user-attachments/assets/b90633f9-070f-4383-b247-e39b57d60270" />
+
 <img width="1130" alt="Screenshot 2025-04-03 at 15 17 45" src="https://github.com/user-attachments/assets/46ddd318-eb5b-49f8-ad0e-ecf1b0f6ead8" />
 
 
