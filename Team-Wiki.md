@@ -361,6 +361,9 @@ Heb je nog iets wat je wilt zeggen over de website wat je tot nu toe nog niet he
 **Test 2 door Maks:** Ik heb niet heel veel op aan te merken ik vind kleuren wel oke, wel zou ik beter kijken naar de fout meldingen. 
 **Test 3 door David:** Ik vond het wel een leuke website, homepagina mag nog wel even wat styling gebruiken. Maar overall erg leuk!
 
+### Conclusie van de test 
+Uit alle tests bleek vrijwel hetzelfde te komen, momenten waarbij de tester iets meer tijd voor nodig had en toch meer behoefte van subcategorieën bij de genres of in ieder geval meer genres tonen. Verder vonden de testers het wel een leuke website en hebben ze zeker nieuwe artiesten ontdekt die bij hun passen.
+
 # Toekomst plan (als wij meer tijd hadden voor dit project)
 Als wij meer tijd zouden hebben voor dit project dan zouden wij een functie willen creëren waarbij de gebruiker ook de opkomende concerten zou kunnen zien van de zojuist gevonden artiesten. 
 
