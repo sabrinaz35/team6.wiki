@@ -360,6 +360,14 @@ Neemt verantwoordelijkheid voor de gevolgen van ontwerpbeslissingen en acties, e
 ## Presenteren
 Presenteert en onderbouwt het verhaal achter het ontwerpproces aan belanghebbenden
 
+Ik heb vaker tijdens dit project mijn process gepresenteerd tijdens de feedback momenten en daarbij stukjes code en de website laten zien om daarop feedback to ontvangen. Ook tijdens de les heb ik feedback gevraagd op mijn werk als dingen niet lukten of ik ergens vastliep. Zo heb ik zelf een beter overzicht kunnen houden en betere focus kunnen leggen of wat ik nog allemaal moest doen. 
+Verder heb ik verantwoordelijkheid genomen voor mijn acties, nadat ik de ejs templates had veranderd om toegankelijkheid te verbeteren, door de stukjes css die hierdoor niet meer werkten te veranderen en aan te passen. Mijn acties hadden namelijk invloed op het werk van anderen en het was dus ook aan mij om dit op te lossen.
+
+Artist spotlight vormgeving stuk na het veranderen van sections naar articles en divs naar sections in de ejs templates:
+<img width="1475" alt="Screenshot 2025-04-03 at 16 41 43" src="https://github.com/user-attachments/assets/0c1e1805-5fe4-441d-a101-b85d82a09575" />
+
+Mijn oplossing:
+
 # 8.1 Vakkundig ontwerpen🔍
 
 Om de toegankelijkheid van onze website te testen heb ik getest hoe het zou zijn om door de hele website te tabben. Daarbij ben ik erachter gekomen dat er geen focus state bestaat voor de radio buttons op de genre pagina. En wat ik ook probeerde, het werkte niet. Ik probeerde de input een focus state te geven, en de label, en de form, maar het werkte allemaal niet. Ik heb ook tabindex geprobeert, maar dat werkte ook niet. Maar ik kwam er toen achter, dat ik eigenlijk graag een focus state om de input en label samen heen wil en niet alleen om de input zelf. Hiervoor las ik een documentatie van CSS-tricks hoe ik een focus state voor een element zou kunnen toevoegen waarin de focus valt. Uiteindelijk heb ik deze css toegevoegd en de website net wat toegangelijker gemaakt!
