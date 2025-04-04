@@ -348,17 +348,7 @@ Verder heb ik vaak ook algemeen hulp gevraagd aan Sabrina en ook andersom, en we
 
 Ik ben (samen met anderen) tijdens dit project bezig geweest met het teamwiki bijwerken en daar dingen toevoegen zoals de testplan en draaiboek erin zetten en de codestandaarden vastleggen, die ik in overleg met de andere teamleden heb bepaald. Daarnast heb ik overzicht gehouden over de taken door issues aan te maken. Wij hebben met behulp van issues onze taken verdeeld, dus zodra er iets aangepast moest worden of iets nieuws toegevoegd moest/kon worden hebben wij een issue aangemaakt en die aan iemand toegewezen en daarvan ee eigen branch gemaakt. Ik heb dit zelf vaak bijgehouden door steeds als mij iets opviel wat nog gefixt of gedaan moet worden er een nieuwe issue van te maken. Met de branches voor de issues werken was ook verrassend overzichtelijk, we hadden soms wel kleine merge conflicts, maar omdat we vaak maar kleine problemen moesten in elke branch konden we deze vaak toch redelijk makkelijk implementeren. Het ging nooit echt helemaal mis, dus ik zou het in een komend project weer hetzelfde doen, ik was er heel tevreden mee. Verder hebben we voor de planning ook contact gehad via whatsapp en zijn steeds allemaal aanwezig geweest in de werkgroepen, om samen te bespreken wie aan wat gaat werken en wanneer dingen af moeten. Misschien was een trello board nog net wat makkelijker geweest, maar het werkte zo goed om deze manier met de issue branches en de communicatie, dat we dat uiteindelijk niet hebben toegepast. 
 
-# 6.2 Professioneel ontwerpen
-
-## Zelfreflectie
-
-Reflecteert kritisch op eigen ontwerpkeuzes en processen, en gebruikt deze inzichten om diens persoonlijke en professionele ontwikkeling te bevorderen.
-
-## Verantwoordelijkheid nemen
-Neemt verantwoordelijkheid voor de gevolgen van ontwerpbeslissingen en acties, en zoekt oplossingen voor eventuele problemen die zich voordoen.
-
-## Presenteren
-Presenteert en onderbouwt het verhaal achter het ontwerpproces aan belanghebbenden
+# 6.2 Professioneel ontwerpen👩‍🎓
 
 Ik heb vaker tijdens dit project mijn process gepresenteerd tijdens de feedback momenten en daarbij stukjes code en de website laten zien om daarop feedback to ontvangen. Ook tijdens de les heb ik feedback gevraagd op mijn werk als dingen niet lukten of ik ergens vastliep. Zo heb ik zelf een beter overzicht kunnen houden en betere focus kunnen leggen of wat ik nog allemaal moest doen. 
 Verder heb ik verantwoordelijkheid genomen voor mijn acties, nadat ik de ejs templates had veranderd om toegankelijkheid te verbeteren, door de stukjes css die hierdoor niet meer werkten te veranderen en aan te passen. Mijn acties hadden namelijk invloed op het werk van anderen en het was dus ook aan mij om dit op te lossen.
@@ -367,6 +357,10 @@ Artist spotlight vormgeving stuk na het veranderen van sections naar articles en
 <img width="1475" alt="Screenshot 2025-04-03 at 16 41 43" src="https://github.com/user-attachments/assets/0c1e1805-5fe4-441d-a101-b85d82a09575" />
 
 Mijn oplossing:
+<img width="1196" alt="Screenshot 2025-04-04 at 13 44 33" src="https://github.com/user-attachments/assets/9eee31f6-20ca-406c-85f2-6b3a28e7ba9d" />
+
+
+
 
 # 8.1 Vakkundig ontwerpen🔍
 
@@ -396,5 +390,7 @@ Van:
 Naar:
 
 <img width="1126" alt="Screenshot 2025-04-03 at 15 43 16" src="https://github.com/user-attachments/assets/e79a7e3c-3360-4df4-a7df-596346876530" />
+
+Daarnast heb ik me bezig gehouden met de documentatie van helmet lezen en helmet uiteindelijk toe te passen in ons project door alle links en scripts die wij wel van buiten onze eigen code moesten gebruiken vrij te geven. Ik had me nog nooit bezig gehouden security, maar het was heel indrukwekken te leren hoe makkelijk het is voor hakers om eigen scripts op je website te draaien en daarmee security over te slaan. Het was dus heel interessant om te leren hoe je je eigen websites tegen dit soort aanvallen kan beschermen.
 
 
