@@ -235,6 +235,10 @@ Daarnaast had ik deze week ook een constante error met daarin dat hij de gehele 
 Als laatste heb ik ook een pagina toegevoegd die tevoorschijn komt zodra hij de pagina niet kan vinden.
 <img width="600" alt="Screenshot 2025-04-03 at 14 47 48" src="https://github.com/user-attachments/assets/f47497d9-1cf8-49fc-9753-d74055d50341" />
 
+Na een van tests die ik heb gedaan probeerde het testpersoon om eerst in te loggen in plaats van een account aan te maken. Toen verwees de pagina door naar een witte pagina met "deze gebruiker bestaat niet", dit heb ik opgelost en aangepast zodat het wel gebruiksvriendelijk is en heb ik een pagina bij gemaakt net als de 404 pagina.
+
+<img width="600" alt="Screenshot 2025-04-04 at 09 38 36" src="https://github.com/user-attachments/assets/752bcf7f-bb1a-4510-8246-0d8d94ab3dd2" />
+
 
 ## Evaluatie
 In de laatste week van het project hebben wij voor een methode met testplan gekozen om zo zo veel mogelijk feedback en nieuwe iteraties te kunnen maken op onze prototype. Bij mijn test kwam er namelijk uit dat er veel storende en volgens de gebruiker niet logische buttons waren. Hij kon namelijk niet goed de like button vinden en dit is wel een essentieel onderdeel van onze prototype.
