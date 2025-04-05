@@ -36,12 +36,9 @@ Per onderdeel
 # Conceptualisering
 ## Concept Brainstorm
 
-![IMG_1506](https://github.com/user-attachments/assets/5a18c878-75fc-40ef-882d-af2c5d49a7c1)
-![IMG_1505](https://github.com/user-attachments/assets/1d9e1f91-0e98-47ba-a359-2c31871b9ebc)
+<img width="911" alt="Screenshot 2025-04-05 at 17 48 38" src="https://github.com/user-attachments/assets/dd40bcdb-1065-4672-b704-d8d038a3d229" />
+<img width="938" alt="Screenshot 2025-04-05 at 17 49 08" src="https://github.com/user-attachments/assets/d87ef402-8e27-4ca8-a9b7-e1e6d65d7213" />
 
-Museum matcher
-Match museum om naar een museum te gaan die jouw interessant lijkt.
-Eventuele database gebruiken van [whichmuseum.nl](https://whichmuseum.nl/plaats/nederland-1)
 
 ## Gekozen idee
 ### De kleine artiest
