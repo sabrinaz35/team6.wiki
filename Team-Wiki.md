@@ -271,48 +271,70 @@ Stel je voor dat je muziek aan het luisteren bent, maar eigenlijk heb je helemaa
 Open de website en kijk rond. Doe wat je het meest logisch lijkt om naar de volgende stap te gaan.
 
 **Test 1 door Sabrina:** De testpersoon kijkt rond en als eerste reactie klikt hij op ontdek artiesten.
+
 **Test 2 door Maks:** De test persoon heeft de website bekeken en uit reactie klikt het test persoon op 'start met zoeken'
+
 **Test 3 door David:** De testpersoon "hoverde" eerst over de drie buttons en klikt daarna op "start met "zoeken".
+
 **Test 4 door Sabrina:** De testpersoon klikt op als eerste reactie op "start zoeken"
+
 **Test 5 door Maja:** De testpersoon klikt op "start zoeken" en het valt haar niet op dat ze naar beneden kan scrollen
 
 #### Opdracht 2
 Kies de filters die bij jou voorkeuren passen.
 
 **Test 1 door Sabrina:** Hij kiest een genre uit en klikt vervolgens weer op de zoek nieuwe genres, en zoekt er zo nog een uit. Dit gaat zo 4 a 5 keer door.
+
 **Test 2 door Maks:** De test persoon kiest een genre uit en wilt er meerdere aanklikken daarna kiest hij ervoor om nieuwe genres te zoeken dit doet hij 3 keer en daarna klikt de testpersoon op volgende vraag.
+
 **Test 3 door David:** Gaat door de genres heen, maar vind al redelijk snel een optie. Opmerking: "Ik weet niet wat er nu nog voor andere genres zijn. Populariteit is relatief, moet misschien nog een popup melding bij."
+
 **Test 4 door Sabrina:** Hij kijkt naar het scherm, hij had even nodig om te beslissen welke genre hij wilde en koos voor pop. En drukte op volgend vraag en probeerde de slide bas van de populariteit wat heen en weer te bewegen. 
+
 **Test 5 door Maja:** Ze vind het fijn omdat ze meteen genres tegenkomt die zij leuk vindt, maar ze snapt niet waarop de 1-100 op de populariteitsskala gebaseerd zijn
 
 #### Opdracht 3
 Probeer een artiest te zoeken. Verander de voorkeuren als je geen artiest kan vinden. 
 
 **Test 1 door Sabrina:** Zodra hij geen artiesten komen klikt hij weer op de button bovenin op "ontdek" en herhaalt op die manier het proces.
+
 **Test 2 door Maks:** De persoon zit een artiest en zodra hij een nieuwe artiest wilt zoeken klikt hij op zoek opnieuw, en er komt een nieuwe artiest uit.
+
 **Test 3 door David:** Gaat via de terugbutton van Chrome zelf terug en probeert het opnieuw. 
+
 **Test 4 door Sabrina:** Hij klikt op sluit, hij kijkt meteen naar populariteit en probeert deze aan te passen en vind zo wel een artiest.
+
 **Test 5 door Maja:** Ze vindt het niet fijn dat de genres in een swiper staan, ze wil liever een lijste om meer genres te zien. Verder vind zij dat ze wel goede artieste vind maar ze kent ze al allemaal omdat ze groot zijn en ze kan geen kleine artiesten vinden
 
 #### Opdracht 4
 Maak een account aan. 
 
-**Test 1 door Sabrina:** Hij weet vrijwel snel de button voor inloggen te vinden en gaat via die button naar het overzicht om aan te maledne.
+**Test 1 door Sabrina:** Hij weet vrijwel snel de button voor inloggen te vinden en gaat via die button naar het overzicht om aan te melden.
+
 **Test 2 door Maks:** Deze weet mijn test persoon vrijwel direct te vinden. Na het klikken op de knop komt deze aan op de pagina om zich aan te melden. 
+
 **Test 3 door David:** Persoon gaat naar Account en weet het zo makkelijk te vinden door om Aanmelden te klikken. 
+
 **Test 4 door Sabrina:** Hij gaat naar account, hij gaat inloggen.. het scherm geeft aan dat gebruiker niet is gevonden en klikt nu wel op aanmelden en maakt zo een account aan.
+
 **Test 5 door Maja:** Ze maakte een account aan en logde daarna meteen weer uit om dan weer in te loggen
 
 #### Opdracht 5
 Bekijk je opgeslagen artiesten.
+
 **Test 1 door Sabrina:** Hij opent het tablad met opgeslagen artiesten en geeft aan dat er nog geen nieuwe artiesten aanwezig zijn.
-**Test 2 door Maks:** Hij gaat naat het tabblad van de opgeslagen artiesten hij zit er 1 tussen staan omdat hij tijdens het doorlopen van de zoek artiest perongelijk op het like hartje heeft gedrukt
+
+**Test 2 door Maks:** Hij gaat naat het tabblad van de opgeslagen artiesten hij zit er 1 tussen staan omdat hij tijdens het doorlopen van de zoek artiest perongelijk op het like hartje heeft gedrukt.
+
 **Test 3 door David:** Hij opent het tabled met opgeslagen artiesten en ziet een artiest terug die hij zojuist had opgeslagen. 
-**Test 4 door Sabrina:** Hij klikt op de button opgeslagen artiesten
-**Test 5 door Maja:** Ze klikt op de opgeslagen artiesten maar heeft nog niemand opgeslagen
+
+**Test 4 door Sabrina:** Hij klikt op de button opgeslagen artiesten.
+
+**Test 5 door Maja:** Ze klikt op de opgeslagen artiesten maar heeft nog niemand opgeslagen.
 
 #### Opdracht 6
 Probeer eens wat artiesten op te slaan.
+
 **Test 1 door Sabrina:** Hij vindt niet direct de like button bij de Tuneder pagina. Hij zit in de Iframe te zoeken voor een mogelijkheid om het op te slaan. Na goed vijf minuten te hebben zoeken geef ik hem een hint dat het op de pagina zelf te vinden is. Hierdoor vind hij het wel bijna gelijk.
 
 **Test 2 door Maks:** Door het proces te herhalen heeft de test persoon nu bewust de artiesten op kunnen slaan door op het hartje te klikken bij een artiest die zij leuk vindt.
@@ -325,73 +347,118 @@ Probeer eens wat artiesten op te slaan.
 
 #### Opdracht 7
 Probeer eens wat artiesten te verwijderen.
+
 **Test 1 door Sabrina:** Dit vindt hij wel direct hij weet de like button te vinden en ook de functie van het disliken.
+
 **Test 2 door Maks:** De dislike button weet hij vrijwel meteen te vinden, dit gaat dan ook vlekkeloos. 
+
 **Test 3 door David:**
+
 **Test 4 door Sabrina:** Hij gaat naar zijn opgeslagen artiesten hij klikt eerst op sorteren en probeert daarna te zoeken.. na even kijken en zoeken heeft hij de ontlike button gevonden.
+
 **Test 5 door Maja:** Ze denkt dat het met het gebroken hartje te maken heeft een gaat niet naar haar opgeslagen artiesten
 
 ### Interviewvragen voor na de test
 #### Vraag 1
 Was er duidelijk wat de eerste stap was op de website?
-**Test 1 door Sabrina:** Nee, dat had te maken met te veel opties in een keer op het scherm. Het nodigt niet uit om in te loggen neer te zetten. Misschien meer de relevantie van het account benoemen ipv "Account maken is gratis" dat rode vind ik voor mij als gebruiker irritatn.
+
+**Test 1 door Sabrina:** Nee, dat had te maken met te veel opties in een keer op het scherm. Het nodigt niet uit om in te loggen neer te zetten. Misschien meer de relevantie van het account benoemen ipv "Account maken is gratis" dat rode vind ik voor mij als gebruiker irritant.
+
 **Test 2 door Maks:** Ja want door duidelijk te lezen kwam ik gelijk wel achter welke knop ik moest drukken en voor mij was dat de knop 'start met zoeken'
+
 **Test 3 door David:** Primaire functie was duidelijk, aangezien die knop een stuk groter was. Wel was het wat rommelig naar mijn idee. 
+
 **Test 4 door Sabrina:** Ja die was niet zo moeilijk om te vinden.
+
 **Test 5 door Maja:** Ja
 
 #### Vraag 2
 Hoe ervaar je de filters? Vond je de filters passen bij wat je zoekt bij een nieuwe artiest?
+
 **Test 1 door Sabrina:** Opzich als ik de filters gebruikte die echt wilde wel qua artiest, irritant vond ik het wel om maar keuze te hebben uit 4 genres, het wordt een soort blackbox met hoeveel genres er geïmplementeerd zijn in het systeem. De eerste vier genres die er kwamen herkende ik ook helemaal niet.
+
 **Test 2 door Maks:** de genres vond ik wel te weinig want hierdoor moest ik elke keer refreshen om een nieuwe genre te mogen kiezen. Ik had niet een overzicht om in 1 keer alle genres te bekijken. 
+
 **Test 3 door David:** Vond de populariteitsfilter wat vaag, want ik weet niet hoe populair een artiest is op die schaal. Misschien dat daar nog een opmerking bij moet. En bij de genres is het eigenlijk ook wel fijn om een soort overzicht te hebben. 
+
 **Test 4 door Sabrina:** Naja ik heb natuurlijk bij het eerste genre toen had ik vijftig ingevuld bij de populariteit en toen gaf hij alsnog geen artiesten weer, dat was wel raar. Om zo hoog in te zetten terwijl je kleine artiesten zoekt.
+
 **Test 5 door Maja:** Ja
 
 
 #### Vraag 3
 Wat vond je van het artiest zoeken algemeen? Kon je een artiest vinden die bij jou past? Zo nee, waarom niet?
+
 **Test 1 door Sabrina:** Ja die paste wel bij mij, maar eigenlijk heb ik het nu meer uit haast wat genres uitgekozen, maar er kwamen wel artiesten uit die bij mij passen.
+
 **Test 2 door Maks:** Je het was even kort maar ik denk zeker dat ik wat artiesten er tussen heb zien staan die bij pasten!
+
 **Test 3 door David:** Ik kon wel nieuwe artiesten vinden die ik niet kende, dus in dat opzicht wel ja. 
+
 **Test 4 door Sabrina:** Jaa opzich wel.
+
 **Test 5 door Maja:** Ja, echt helemaal, alleen de artiesten zijn niet klein dus ik kende ze allemaal al
 
 #### Vraag 4
 Was het duidelijk hoe je artiesten kon opslaan?
+
 **Test 1 door Sabrina:** Nee, want die hartjes doen het voorkomen als een decoratie op de achtergrond vanwege misschien de kleuren, zelf zou ik het met een omlijning of een diepere kleur duidelijker vinden. Of een aanwijzing met yes no om zo de functie van die hartjes aan te duiden.
+
 **Test 2 door Maks:** Nee, naja achteraf wel toen ik de pagina rustig door ben gegaan maar eerste instantie wist ik helemaal niet dat het kon en dat het hartje daarvoor stond kwa betekenis. 
+
 **Test 3 door David:** Het duurde even 2/3 seconden, maar toen snapte ik het wel. Wist het niet meteen. 
+
 **Test 4 door Sabrina:** Jaa ook deze kon ik wel vinden uiteindelijk.
+
 **Test 5 door Maja:** Nee, het hartje lijkt meer erop dat je je filter nog nauwkeuriger kan instellen
 
 #### Vraag 5
 Liep je ergens vast of wist je niet hoe je verder moest gaan?
 **Test 1 door Sabrina:** Ja bij het opslaan van de artiesten had ik instructie nodig waar ik moest zoeken.
+
 **Test 2 door Maks:** Ik liep vast bij dit als er geen artiesten werden gevonden. wat moet ik nu doen? <img width="100" alt="Scherm­afbeelding 2025-04-02 om 20 08 48" src="https://github.com/user-attachments/assets/29eca0b7-e684-44fe-814d-5e0ae4c9cf69" />
+
 **Test 3 door David:** Bij het verwijderen van de artiest.
+
 **Test 4 door Sabrina:** Bij het verwijderen van de artiest had ik moeite dat lukte niet om meteen te verwijderen.
+
 **Test 5 door Maja:** Ik wist niet wat er zou gebeuren als ik op dislike klik
 
 #### Vraag 6
 Wat zou jij zelf nog willen kunnen aanpassen om artiesten te vinden die nog beter bij jou passen? 
+
 **Test 1 door Sabrina:** Wat ik eigenlijk eerder al zei die genres breder laten zien en meer aanbod tonen... iets met hoofdcategorieën en subcategorieën laten zien.
+
 **Test 2 door Maks:** Ik zou graag een duidelijk overzicht willen hebben om in een x een duidelijk een genre te kiezen.
+
 **Test 3 door David:** Misschien per groot genre nog subgenres toe te voegen. Dat je niet in een keer al meteen alle subgenres ziet. 
+
 **Test 4 door Sabrina:**  Op dit moment weet ik het nog niet.
+
 **Test 5 door Maja:** Als het zou doen wat het belooft en me oprecht kleine artiesten laat zien zou ik het eigenlijk wel perfect vinden
 
 #### Vraag 7 
 Heb je nog iets wat je wilt zeggen over de website wat je tot nu toe nog niet hebt genoemd?
+
 **Test 1 door Sabrina:** Ik denk dat ik die afstemming van de kleuren niet helemaal fijn vind om naar te kijken, het stoort mij namelijk die kleurencombinatie met oranje en groen.
+
 **Test 2 door Maks:** Ik heb niet heel veel op aan te merken ik vind kleuren wel oke, wel zou ik beter kijken naar de fout meldingen. 
+
 **Test 3 door David:** Ik vond het wel een leuke website, homepagina mag nog wel even wat styling gebruiken. Maar overall erg leuk!
+
 **Test 4 door Sabrina:** Als iemand deze website op zou zoeken weet ik niet of diegene eruit gaat komen zonder van die opdrachten te krijgen, misschien wat aanwijzingen om het duidelijker te maken hoe het werkt.
+
 **Test 5 door Maja:** Ik vind de website een beetje lelijk
 
 ### Conclusie van de test 
-Uit alle tests bleek vrijwel hetzelfde te komen, momenten waarbij de tester iets meer tijd voor nodig had en toch meer behoefte van subcategorieën bij de genres of in ieder geval meer genres tonen. Verder vonden de testers het wel een leuke website en hebben ze zeker nieuwe artiesten ontdekt die bij hun passen, alleen vonden zij het jammer dat ze meestal geen kleine artiesten konden vinden. 
-Verder was het blijkbaar niet duidelijk hoe de hartjes werken waarmee je artiesten kan opslaan of disliken als je een nieuwe artiest wilt zoeken. Hier is mogelijk meer uitleg of een tekst bij de buttons nodig. Verder zou de populariteitsskala een uitleg kunnen hebben waarop de cijfers 1-100 gebaseerd zijn, want dat bleek niet duidelijk te zijn.
+Uit alle tests bleek vrijwel hetzelfde te komen, namelijk dat ze het concept van de website heel fijn vonden, een ook wel artiesten konden vinden die bij hun pasten, alleen vonden veel mensen het jammer dat ze niet oprecht kleine artiesten te zien kregen. 
+
+Ook waren er veel momenten waarbij de tester iets meer tijd voor nodig had en toch meer behoefte van subcategorieën bij de genres of in ieder geval meer genres tonen. 
+
+Verder was het blijkbaar niet duidelijk hoe de hartjes werken waarmee je artiesten kan opslaan of disliken als je een nieuwe artiest wilt zoeken. Hier is mogelijk meer uitleg of een tekst bij de buttons nodig. 
+
+De populariteitsskala zou een uitleg kunnen hebben waarop de cijfers 1-100 gebaseerd zijn, want dat bleek niet duidelijk te zijn.
+Ook gaven meerdere mensen aan dat ze de vormgeving niet helemaal prettig vonden.
 
 # Toekomst plan (als wij meer tijd hadden voor dit project)
 Als wij meer tijd zouden hebben voor dit project dan zouden wij een functie willen creëren waarbij de gebruiker ook de opkomende concerten zou kunnen zien van de zojuist gevonden artiesten. 
@@ -401,6 +468,10 @@ Achteraf bleek namelijk dat ons idee toch wat ingewikkelder in elkaar zat dan wi
 Verder zouden wij natuurlijk vooral nog alle problemen oplossen, die bij het testen naar boven kwamen, voornamelijk betere uitleg bij de filters en het liken en disliken anders vormgeven zodat het duidelijker is. 
 
 Ook zou het fijn zijn om toch nog een andere manier te vinden om artiesten op te halen vanuit spotify, zodat er ook oprecht kleine artiesten kunnen worden gezocht, en je niet steeds moet hopen dat er een kleine artiest tussen de 50 random opgehaalde artieste zit.
+
+Ook waren wij in het begin van plan om nog een filter toe te voegen met moods, alleen konden wij deze niet terugvinden in de Spotify API en het enige stukje voorbeeldcode dat wij konde vinden was geschreven in Python, dus dit hebben wij voor dit project laten liggen, maar het zou wel leuk zijn om dat in de toekomst nog toe te voegen.
+
+Verder wilden wij mogelijk ook nog een pagina toevoegen met nieuwe releases en hardlopende hits, maar dan wel gebaseerd op kleinere artiesten. Alleen bleek het moeilijk om op datum/release te sorteren, dus dat hebben wij voor nu ook niet geimplementeerd maar zou voor later wel een leuke toevoeging zijn. 
 
 # Toegankelijkheid in onze prototype 
 Wij hebben gebruik gemaakt van doordachte alt teksten, zo hebben wij op de dynamische pagina's/ ejs pagina's gebruik gemaakt van een dynamische alt tekst die ook verandert op basis van welke artiest er op dat moment staat. Zodat als zij een screenreader gebruiken ook de juiste alt tekst hebben bij de afbeelding.
