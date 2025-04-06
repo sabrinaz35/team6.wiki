@@ -11,7 +11,8 @@ Zo heb ik daarna weer pen en papier erbij gepakt om hoe wij dit dan voor ons zag
 Ik denk dat we zo tot een creatief concept zijn gekomen, doordat we juist kleine dingen hebben meegenomen die op papier stonden. Maar ook stonden er dingen tussen zoals "API Spotify gebruiken". Doordat we al onderzoek hadden gedaan, was het ook makkelijker om een completer concept te bedenken. Zo waren het niet alleen ideeën die uit ons hoofd kwamen, maar ook daadwerkelijk al technische ideeën. 
 
 ## Verbeelden en Visualiseren
-Ik heb de LoFi schetsen gemaakt o.b.v. ons concept (zie onderstaand screenshot). Hierin heb ik gekeken naar al bestaande wireframes voor de inlogpagina, om deze deels over te nemen en te implementeren in het ontwerp. Dit heb ik gedaan door een Figma Plugin te gebruiken en zo te kijken naar voorbeelden. Hierin heb ik ook al gekeken naar hoe interacties dan moeten plaats vinden, drag, drop of click bijvoorbeeld. Om de belangen van de gebruikers te verwerken ben ik begonnen met in 3 vragen te stellen in de eerste wireframes voor de gebruiker. Zo kunnen we op een gemakkelijke, natuurlijke manier al artiesten filteren.
+Ik heb de LoFi schetsen gemaakt o.b.v. ons concept (zie onderstaand screenshot). Hierin heb ik gekeken naar al bestaande wireframes voor de inlogpagina, om deze deels over te nemen en te implementeren in het ontwerp. Dit heb ik gedaan door een Figma Plugin te gebruiken en zo te kijken naar voorbeelden. Hierin heb ik ook al gekeken naar hoe interacties dan moeten plaats vinden, drag, drop of click bijvoorbeeld. Om de belangen van de gebruikers te verwerken ben ik begonnen met in 3 vragen te stellen in de eerste wireframes voor de gebruiker. Zo kunnen we op een gemakkelijke, natuurlijke manier al artiesten filteren. Op basis van die drie vragen word de matching kant van de website gemaakt. 
+
 <img width="600" alt="Screenshot 2025-04-06 at 21 27 56" src="https://github.com/user-attachments/assets/377a774b-99bf-4d4d-a196-5dcb047b45a4" />
 
 
@@ -39,6 +40,7 @@ Om te begrijpen welke vragen we kunnen stellen aan de gebruiker heb ik gekeken n
   `});`
 
 Ook heb ik tijdens het ontwerpen van de HiFi wireframes gekeken naar hoe andere websites die "embedded playlists" van Spotify hebben verwerkt in hun code. Zoals bijvoorbeeld Club Ekko heeft gedaan, zie onderstaand screenshot als voorbeeld.
+
 <img width="500" alt="Screenshot 2025-04-06 at 20 37 53" src="https://github.com/user-attachments/assets/ee05a726-3d18-4e73-a0ce-21ca2244059d" />
 
 Dit blijkt dus blijkbaar erg makkelijk te zijn, aangezien Spotify een _embed_ functie in hun app heeft. Zie screenshot voor voorbeeld.
@@ -51,8 +53,13 @@ Dit blijkt dus blijkbaar erg makkelijk te zijn, aangezien Spotify een _embed_ fu
 Deze playlists kunnen we gebruiken bij de homepagina, maar ook bij pagina's van artiesten. Zo kunnen mensen rechtstreeks vanaf de website luisteren naar muziek van hun nieuw, ontdekte artiesten. Een idee dat wij later ook echt hebben gebruikt in onze website. 
 
 
+
 ## Verbeelden en Visualiseren
-Ik focus me deze week op het coderen van de HiFi schermen. Tijdens het ontwerpen van het startscherm hadden we eerst wat discussie over hoe de startpagina eruit zou moeten zien. Ik heb toen eerst naar andere websites gekeken en kwam tot de conclusie dat het startscherm niet meteen het scherm zou zijn waarmee je zou moeten zoeken. Als je op een kledingwebshop bent, heb je ook altijd een algemene index pagina. Dit idee heb ik aangedragen bij mijn teamgenoten en ze zijn ermee in akkoord gegaan. 
+Ik focus me deze week op het ontwerpen van de HiFi schermen. Tijdens het ontwerpen van het startscherm hadden we eerst wat discussie over hoe de startpagina eruit zou moeten zien. Ik heb toen eerst naar andere websites gekeken en kwam tot de conclusie dat het startscherm niet meteen het scherm zou zijn waarmee je zou moeten zoeken. Als je op een kledingwebshop bent, heb je ook altijd een algemene index pagina. Dit idee heb ik aangedragen bij mijn teamgenoten en ze zijn ermee in akkoord gegaan. Zo ben ik uiteindelijk op de twee onderstaande schermen gekomen die de basis vormen tot de vormgeving van onze website. 
+
+<img width="648" alt="Screenshot 2025-04-06 at 21 37 08" src="https://github.com/user-attachments/assets/48054db5-9edf-4e29-88a2-f0d61c7191c1" />
+
+We hebben niet elke pagina uitgewerkt, aangezien we vonden dat de twee schermen die ik had ontworpen en de _Tinder/Matching pagina_ die Maks had ontworpen een duidelijke stijl hadden gegeven. De rest zouden we dan wel tijdens het coderen ontwerpen. 
 
 Er waren al twee logo's gemaakt voor onze website, maar aangezien er tekst in stond en ik het te gedetailleerd/klein vond heb ik een extra logo gemaakt (die we nu ook gaan gebruiken). Het is namelijk ons plan om het logo in de navigatiebar van de website te gebruiken.
 We begonnen van links naar rechts, de laatste twee logo's heb ik ontworpen.
@@ -61,9 +68,10 @@ We begonnen van links naar rechts, de laatste twee logo's heb ik ontworpen.
 ## Prototype en uitwerken
 In week 4/5 heb ik de startpagina gecodeerd, de hero section was redelijk snel klaar. Aangezien het van belang is dat je een primaire functie hebt, heb ik ervoor gekozen om inloggen een net wat donkere kleur te geven dan aanmelden. Ervan uitgaande dat de meeste mensen al een account hebben. Het onderstaand screenshot is niet helemaal accuraat, zo hadden wij eerst een _radial gradient_ als achtergrond. Uiteindelijk vonden wij die te druk en hebben we gekozen om een een effen achtergrond te nemen. 
 De Hero section:
+
 <img width="1000" alt="Screenshot 2025-04-06 at 21 01 27" src="https://github.com/user-attachments/assets/b834e091-9a06-4335-95c8-f9a9ec9edbb5" />
 
-Aangezien we nog niet in Figma
+Aangezien we nog niet in Figma de rest van de startpagina hadden ontworpen, ben ik niet helemaal tevreden hoe de rest van de startpagina eruit ziet (Opmerking van mij van de laatste week). Aangezien daar redelijk veel tijd van de backend in zat om de gelikete artiesten op de homepagina te koppelen aan de opgeslagen artiesten vond ik het zonde om deze te verwijderen en de startpagina alleen de hero section te laten zijn. 
 # Week 5
 ## Verbeelden en Conceptualiseren
 Tijdens het ontwerpen van de profielpagina ging ik kijken naar welke informatie wij allemaal verzamelden bij de aanmeldpagina en hoe ik deze kon verwerken in een profielpagina. Ik ben toen begonnen met LoFi schetsen op papier om zo tot verschillende layouts te komen. Uiteindelijk heb ik gekozen voor een makkelijke layout, waarin alles in het midden is gecentreerd. Dit scheelt ook tijd tijdens het maken van het responsive maken van de website. Zo was de grid die ik heb toegevoegd voor de opgeslagen artiesten ook responsive. 
