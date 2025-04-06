@@ -26,37 +26,41 @@ Om te begrijpen welke vragen we kunnen stellen aan de gebruiker heb ik gekeken n
       `emoji.textContent = "😊";`
     `}`
   `});`
-`</script>`
-`</body>`
-`</html>`
-Ook heb ik tijdens het ontwerpen van de HiFi wireframes gekeken naar hoe andere websites die "embeded playlists" van Spotify hebben verwerkt in hun code. Dit blijkt dus blijkbaar erg makkelijk te zijn, aangezien Spotify een _embed_ functie in hun app heeft. zie screenshot.
 
+Ook heb ik tijdens het ontwerpen van de HiFi wireframes gekeken naar hoe andere websites die "embedded playlists" van Spotify hebben verwerkt in hun code. Zoals bijvoorbeeld Club Ekko heeft gedaan, zie onderstaand screenshot als voorbeeld.
+<img width="1470" alt="Screenshot 2025-04-06 at 20 37 53" src="https://github.com/user-attachments/assets/ee05a726-3d18-4e73-a0ce-21ca2244059d" />
+
+Dit blijkt dus blijkbaar erg makkelijk te zijn, aangezien Spotify een _embed_ functie in hun app heeft. Zie screenshot voor voorbeeld.
 ***
 <img width="500" alt="Screenshot 2025-03-07 at 12 16 49" src="https://github.com/user-attachments/assets/d9c7cfdb-25fb-4cce-b447-fcf28cbf4a4c" />
 
 ***
 
 
-Deze playlists kunnen we gebruiken bij de homepagina, maar ook bij pagina's van artiesten. Zo kunnen mensen rechtstreeks vanaf de website luisteren naar muziek van hun nieuw, ontdekte artiesten. 
+Deze playlists kunnen we gebruiken bij de homepagina, maar ook bij pagina's van artiesten. Zo kunnen mensen rechtstreeks vanaf de website luisteren naar muziek van hun nieuw, ontdekte artiesten. Een idee dat wij later ook echt hebben gebruikt in onze website. 
 
-Ook heb ik naar andere websites 
 
 ## Verbeelden en Visualiseren
-Ik focus me deze week op het maken van de HiFi schermen. Tijdens het ontwerpen van het startscherm hadden we eerst wat discussie over hoe de startpagina eruit zou moeten zien. Ik heb toen eerst naar andere websites gekeken en kwam tot de conclusie dat het startscherm niet meteen het scherm zou zijn waarmee je zou moeten zoeken. Als je op een kledingwebshop bent, heb je ook altijd een algemene index pagina. Dit idee heb ik aangedragen bij mijn teamgenoten en ze zijn ermee in akkoord gegaan. 
+Ik focus me deze week op het coderen van de HiFi schermen. Tijdens het ontwerpen van het startscherm hadden we eerst wat discussie over hoe de startpagina eruit zou moeten zien. Ik heb toen eerst naar andere websites gekeken en kwam tot de conclusie dat het startscherm niet meteen het scherm zou zijn waarmee je zou moeten zoeken. Als je op een kledingwebshop bent, heb je ook altijd een algemene index pagina. Dit idee heb ik aangedragen bij mijn teamgenoten en ze zijn ermee in akkoord gegaan. 
 
-Er waren al twee logo's gemaakt voor onze website, maar aangezien er tekst in stond en ik het te gedetailleerd/klein vond heb ik een extra logo gemaakt (die we nu ook gaan gebruiken).
-We begonnen met:
+Er waren al twee logo's gemaakt voor onze website, maar aangezien er tekst in stond en ik het te gedetailleerd/klein vond heb ik een extra logo gemaakt (die we nu ook gaan gebruiken). Het is namelijk ons plan om het logo in de navigatiebar van de website te gebruiken.
+We begonnen van links naar rechts, de laatste twee logo's heb ik ontworpen.
+<img width="1000" alt="Screenshot 2025-04-06 at 20 31 09" src="https://github.com/user-attachments/assets/f64c4b6d-50be-4823-bbe4-5e8620116d9d" />
 
+## Prototype en uitwerken
+In week 4/5 heb ik de startpagina gecodeerd, de hero section was redelijk snel klaar. Aangezien het van belang is dat je een primaire functie hebt, heb ik ervoor gekozen om inloggen een net wat donkere kleur te geven dan aanmelden. Ervan uitgaande dat de meeste mensen al een account hebben. Het onderstaand screenshot is niet helemaal accuraat, zo hadden wij eerst een _radial_gradient_
+De Hero section:
+<img width="864" alt="Screenshot 2025-04-06 at 21 01 27" src="https://github.com/user-attachments/assets/b834e091-9a06-4335-95c8-f9a9ec9edbb5" />
 
-
+Aangezien we nog niet in Figma
 # Week 5
 ## Verbeelden en Conceptualiseren
 Tijdens het ontwerpen van de profielpagina ging ik kijken naar welke informatie wij allemaal verzamelden bij de aanmeldpagina en hoe ik deze kon verwerken in een profielpagina. Ik ben toen begonnen met LoFi schetsen op papier om zo tot verschillende layouts te komen. Uiteindelijk heb ik gekozen voor een makkelijke layout, waarin alles in het midden is gecentreerd. Dit scheelt ook tijd tijdens het maken van het responsive maken van de website. Zo was de grid die ik heb toegevoegd voor de opgeslagen artiesten ook responsive. 
 
 ## Prototype en uitwerken. 
-Bij het responsive maken van de profielpagina’s heb ik gekozen om een responsive grid te gebruiken en alle persoonsinformatie te centreren in het midden. Ook font-sizes natuurlijk allemaal met em
+Bij het responsive maken van de profielpagina’s heb ik gekozen om een responsive grid te gebruiken en alle persoonsinformatie te centreren in het midden. Ook font-sizes natuurlijk allemaal met em om zo werk te voorkomen in de toekomst. 
 
-Bij de opgeslagen artiesten pagina heeft Sabrina ervoor gezorgd dat opgeslagen artiesten op deze pagina belanden. De vormgeving hiervan is mijn taak. Net zoals bij de profielpagina kon ik de grid en styling hiervan gemakkelijk hergebruiken. Wel heb ik kleine aanpassingen toegebracht, denk aan padding, font-weight, border-radius en grootte van foto. Wat bij deze pagina anders is dan bij de profielpagina is dat je kan filteren, sorteren en zoeken. Ik gebruik hiervoor List.js en om te oefenen de voorbeelden hiervan op dlo/codepen.io. De sorteer en zoekopties werkten op het begin nog niet, dus daarvoor heb ik nog verder onderzoek naar moeten doen waarom dit dan nog niet was. Ook had ik niet meteen de filter-optie toegevoegd, aangezien het nog niet zeker was waarop we konden filteren.
+Bij de opgeslagen artiesten pagina heeft Sabrina ervoor gezorgd dat opgeslagen artiesten op deze pagina belanden. De vormgeving hiervan is mijn taak. Net zoals bij de profielpagina kon ik de grid en styling hiervan gemakkelijk hergebruiken. Wel heb ik kleine aanpassingen toegebracht, denk aan padding, font-weight, border-radius en grootte van foto. Wat bij deze pagina anders is dan bij de profielpagina is dat het idee was dat je hier kan filteren, sorteren en zoeken. Zo gebruikte ik hiervoor List.js en om te oefenen de voorbeelden hiervan op dlo/codepen.io. De sorteer en zoekopties werkten op het begin nog niet, dus daarvoor heb ik nog verder onderzoek naar moeten doen waarom dit dan nog niet was. 
 
 Punten waar ik mij nu (21-03-2025) op wil focussen is het nog verder responsive maken van de website, door het toevoegen van een hamburgermenu, mediaqueries toe te voegen, en list.js nog verder toe te voegen. Ik denk namelijk zelf niet dat er dingen, zoals carousels, niet echt een optie zijn voor de pagina’s waar ik de vormgeving van doe.
 
@@ -76,5 +80,5 @@ Ik heb ook een Hamburgermenu toegevoegd, aangezien ik heb gewerkt aan de respons
 
 Het hamburgermenu was 1 onderdeel van het maken van een responsive website. Zo heb ik tijdens het coderen bijna alleen maar gekozen voor relatieve waarden om grootte te bepalen. Dit betekende dat ik niet heel veel ingrijpende media queries hoefde toe te voegen, maar dit vooral kleine aanpassingen waren. Zo stond het logo op een bepaalde hoogte in pixels, ingesteld door Maks, en had ik uiteindelijk
 
-Veel van mijn werk bestand uit correcties en verbeteringen maken van de eerdere code, maar ook de kleinere taken op me nemen, zoals het maken van de profiel- en aanmeldpagina. Dit duurde niet heel lang, aangezien de styling hiervoor grotendeels hetzelfde was. Zo kon ik op het einde nog kleine animaties toevoegen op deze pagina's, aangezien dit juist van die kleine verbeteringen zijn. Zo bestond het responsive maken van de website ook uit veel kleine aanpassingen, media queries toevoegen en kijken naar de indeling op mobiel scherm. Pagina's die langer duurde waren de profiel- en opgeslagen artiesten pagina, aangezien ik hier List.js voor gebruikte. Maar dat ging dus minder makkelijk dan gehoopt. Anders had ik mijn tijd ook nog kunnen besteden aan bijv. nog meer libraries toevoegen, zoals een 'Wachtwoord vergeten' functie. 
+Veel van mijn werk bestand uit correcties en verbeteringen maken van de eerdere code, maar ook de kleinere taken op me nemen, zoals het maken van de profiel- en aanmeldpagina. Dit duurde niet heel lang, aangezien de styling hiervoor grotendeels hetzelfde was. Zo kon ik op het einde nog kleine animaties toevoegen op deze pagina's, aangezien dit juist van die kleine verbeteringen zijn. Of een inset-shadow toevoegen op een button bij een hover:modus, zodat het duidelijk is dat er geklikt kan worden. Zo bestond het responsive maken van de website ook uit veel kleine aanpassingen, media queries toevoegen en kijken naar de indeling op mobiel scherm. Pagina's die langer duurde waren de profiel- en opgeslagen artiesten pagina, aangezien ik hier List.js voor gebruikte. Maar dat ging dus minder makkelijk dan gehoopt. Anders had ik mijn tijd ook nog kunnen besteden aan bijv. nog meer libraries toevoegen, zoals een 'Wachtwoord vergeten' functie. 
 
