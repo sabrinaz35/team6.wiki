@@ -67,6 +67,12 @@ Ik heb, na heel wat uren, list.js toegevoegd. Ondanks dat ik namen en inputbars 
 
 <img width="1000" alt="Screenshot 2025-04-06 at 17 35 02" src="https://github.com/user-attachments/assets/70491ee9-7fc3-406c-b7bf-e5b96db9e1bc" />
 
+Ik ben wel erg blij dat dit nu is gelukt, vooral aangezien het niet zonder moeilijkheden ging. De gebruikelijke stappen nam ik, maar dat bleek niet genoeg. Dus het was een hele puzzel, veel geanalyseerd, maar dus ook blij dat dit onderdeel voorbij is. 
+
+Ik heb ook een Hamburgermenu toegevoegd, aangezien ik heb gewerkt aan de responsiveness van de website. Ter voorbereiding van het maken had ik al wat video's bekeken die mij konden helpen bij het maken van een hamburgermenu, zodat ik er al met wat voorkennis in ging. Zo vond ik [deze video](https://youtu.be/flItyHiDm7E?si=xobbYD-zZJNUx2EG) erg fijn ter begeleiding. Ik heb voor het hamburgermenu een animatie toegevoegd, aangezien ik daar ook meer mee wil doen. Voor het tonen van het hamburgermenu heb ik ook JavaScript gebruikt, aangezien ik dat nog niet erg veel had gebruikt. Door gebruik te maken van een 'click' event kon ik i.c.m. CSS deze tonen en afsluiten. 
+
+<img width="1000" alt="Screenshot 2025-04-06 at 19 17 44" src="https://github.com/user-attachments/assets/8cfc49d4-8a43-42a2-a448-22984743a65c" />
+<img width="1000" alt="Screenshot 2025-04-06 at 19 06 23" src="https://github.com/user-attachments/assets/7108999b-08c0-451d-b4af-a4e32048beb6" />
 
 
 
