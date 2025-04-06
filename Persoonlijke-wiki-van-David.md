@@ -61,4 +61,28 @@ Bij de opgeslagen artiesten pagina heeft Sabrina ervoor gezorgd dat opgeslagen a
 Punten waar ik mij nu (21-03-2025) op wil focussen is het nog verder responsive maken van de website, door het toevoegen van een hamburgermenu, mediaqueries toe te voegen, en list.js nog verder toe te voegen. Ik denk namelijk zelf niet dat er dingen, zoals carousels, niet echt een optie zijn voor de pagina’s waar ik de vormgeving van doe.
 
 
+# Week 7:
+## Prototype en uitwerken.
+Ik heb, na heel wat uren, list.js toegevoegd. Ondanks dat ik namen en inputbars de correcte classes en id's gaf, werkte het niet. Ook had ik eerst de link van list.js in de head toegevoegd en in de helmet in de server.js, maar dit werkte allemaal niet. Zo heb ik ontzettend vaak de oefeningen uit DLO overgenomen, met natuurlijke de nodige aanpassingen om het bij onze website te laten werken, maar dit lukte ook niet. Velen ChatGPT pogingen later lukte het nog steeds niet. Uiteindelijk heb ik de list.js link onderaan in de body toegevoegd, JavaScript herschreven (zie code hieronder) en deed de zoek- en sorteerfunctie het eindelijk.
+`document.addEventListener('DOMContentLoaded', function() {`
+  `// Configuratie voor List.js`
+  `const options = {`
+    `valueNames: ['name', 'genre']  // Zoek op de 'name' en 'genre' klassen`
+  `};`
+
+  `// Maak een nieuwe List.js lijst`
+  `const artiestenList = new List('account-opgeslagen-artiest-grid', options);`
+
+  `// Zoekfunctie`
+  `const searchInput = document.querySelector('#search');`
+  `searchInput.addEventListener('input', function() {`
+    `artiestenList.search(searchInput.value);  // Zoeken naar overeenkomsten met de tekst die is ingevoerd`
+  `});`
+
+  `// Sorteerfunctie`
+  `const sortButton = document.querySelector('.sort');`
+  `sortButton.addEventListener('click', () => {`
+    `artiestenList.sort('name', { order: "asc" });  // Sorteer op naam in oplopende volgorde`
+  `});`
+`});`
 
