@@ -28,7 +28,7 @@ Om te begrijpen welke vragen we kunnen stellen aan de gebruiker heb ik gekeken n
   `});`
 
 Ook heb ik tijdens het ontwerpen van de HiFi wireframes gekeken naar hoe andere websites die "embedded playlists" van Spotify hebben verwerkt in hun code. Zoals bijvoorbeeld Club Ekko heeft gedaan, zie onderstaand screenshot als voorbeeld.
-<img width="1470" alt="Screenshot 2025-04-06 at 20 37 53" src="https://github.com/user-attachments/assets/ee05a726-3d18-4e73-a0ce-21ca2244059d" />
+<img width="500" alt="Screenshot 2025-04-06 at 20 37 53" src="https://github.com/user-attachments/assets/ee05a726-3d18-4e73-a0ce-21ca2244059d" />
 
 Dit blijkt dus blijkbaar erg makkelijk te zijn, aangezien Spotify een _embed_ functie in hun app heeft. Zie screenshot voor voorbeeld.
 ***
@@ -48,9 +48,9 @@ We begonnen van links naar rechts, de laatste twee logo's heb ik ontworpen.
 <img width="1000" alt="Screenshot 2025-04-06 at 20 31 09" src="https://github.com/user-attachments/assets/f64c4b6d-50be-4823-bbe4-5e8620116d9d" />
 
 ## Prototype en uitwerken
-In week 4/5 heb ik de startpagina gecodeerd, de hero section was redelijk snel klaar. Aangezien het van belang is dat je een primaire functie hebt, heb ik ervoor gekozen om inloggen een net wat donkere kleur te geven dan aanmelden. Ervan uitgaande dat de meeste mensen al een account hebben. Het onderstaand screenshot is niet helemaal accuraat, zo hadden wij eerst een _radial_gradient_
+In week 4/5 heb ik de startpagina gecodeerd, de hero section was redelijk snel klaar. Aangezien het van belang is dat je een primaire functie hebt, heb ik ervoor gekozen om inloggen een net wat donkere kleur te geven dan aanmelden. Ervan uitgaande dat de meeste mensen al een account hebben. Het onderstaand screenshot is niet helemaal accuraat, zo hadden wij eerst een _radial gradient_ als achtergrond. Uiteindelijk vonden wij die te druk en hebben we gekozen om een een effen achtergrond te nemen. 
 De Hero section:
-<img width="864" alt="Screenshot 2025-04-06 at 21 01 27" src="https://github.com/user-attachments/assets/b834e091-9a06-4335-95c8-f9a9ec9edbb5" />
+<img width="1000" alt="Screenshot 2025-04-06 at 21 01 27" src="https://github.com/user-attachments/assets/b834e091-9a06-4335-95c8-f9a9ec9edbb5" />
 
 Aangezien we nog niet in Figma
 # Week 5
