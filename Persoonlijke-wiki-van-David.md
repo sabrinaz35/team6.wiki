@@ -75,5 +75,5 @@ Ik heb ook een Hamburgermenu toegevoegd, aangezien ik heb gewerkt aan de respons
 <img width="1000" alt="Screenshot 2025-04-06 at 19 06 23" src="https://github.com/user-attachments/assets/7108999b-08c0-451d-b4af-a4e32048beb6" />
 
 
-
+Veel van mijn werk bestand uit correcties en verbeteringen maken van de eerdere code, maar ook de kleinere taken op me nemen, zoals het maken van de profiel- en aanmeldpagina. Dit duurde niet heel lang, aangezien de styling hiervoor grotendeels hetzelfde was. Zo kon ik op het einde nog kleine animaties toevoegen op deze pagina's, aangezien dit juist van die kleine verbeteringen zijn. Zo bestond het responsive maken van de website ook uit veel kleine aanpassingen, media queries toevoegen en kijken naar de indeling op mobiel scherm. Pagina's die langer duurde waren de profiel- en opgeslagen artiesten pagina, aangezien ik hier List.js voor gebruikte. Maar dat ging dus minder makkelijk dan gehoopt. Anders had ik mijn tijd ook nog kunnen besteden aan bijv. nog meer libraries toevoegen, zoals een 'Wachtwoord vergeten' functie. 
 
