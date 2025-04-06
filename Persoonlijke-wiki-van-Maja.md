@@ -207,7 +207,7 @@ Daarna dacht ik, dat het leuk zou zijn om nog een animatie toe te voegen voor ti
 
 https://github.com/user-attachments/assets/52ce572a-6184-49a7-bd99-e3b67adebbb8
 
-Maks had toen bedacht, dat we op de pagina met de gevonden artiesten de mogelijkheid zouden kunnen geven om de voorkeuren opnieuw aan te passen. Hij had daarvoor een swiper toegevoegd om daarmee tussen verschillende genres te kunnen switchen, alleen had hij nu nog maar 3 lege divs toegevoegd aan de swiper.
+Maks had toen bedacht, dat we op de pagina met de gevonden artiesten de mogelijkheid zouden kunnen geven om de voorkeuren opnieuw aan te passen. Hij had daarvoor een swiper toegevoegd om daarmee tussen verschillende genres te kunnen switchen. We hebben er toen samen naar gekeken omdat Maks er niet helemaal uit kwam.
 
 Ik heb dus de hele code om de artiesten te zoeken op basis van de vragenlijst even in comments gezet en een nieuwe opzet geschreven. Ik heb op de pagina waar de artiesten die bij je voorkeuren passen ook nog een slider toegevoegd.
 
