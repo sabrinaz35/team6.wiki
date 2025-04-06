@@ -1,9 +1,20 @@
 # Week 3
 ## Oriënteren en Begrijpen
-Dit is een deel conceptontwikkeling, maar ook ideegeneratie die wij op het begin hebben gedaan. Bij de ideegeneratie heb ik pen en papier erbij gepakt en alle mogelijke ideeën van iedereen opgeschreven. Waarom? Zodat we punten konden wegstrepen en sommige dingen nog specifieker konden maken. Zo gaf een lijst van alle ideeën en impulsen mij een fijn overzicht van wat wij allemaal konden realiseren en wat wel of niet bij het concept past. Dit was niet alleen een lijst met ideeën, maar ook met punten waar wij rekening mee moeten houden, de doelgroep en hun belangen. Ik denk dat we zo tot een creatief concept zijn gekomen, doordat we juist kleine dingen hebben meegenomen die op papier stonden. Maar ook stonden er dingen tussen zoals "API Spotify gebruiken". Doordat we al kort onderzoek hadden gedaan, was het ook makkelijker om een completer concept te bedenken.
+Dit is een deel conceptontwikkeling, maar ook ideegeneratie die wij op het begin hebben gedaan. Bij de ideegeneratie heb ik pen en papier erbij gepakt en alle mogelijke ideeën van iedereen opgeschreven. Waarom? Zodat we punten konden wegstrepen en sommige dingen nog specifieker konden maken. Zie screenshot:
+<img width="600" alt="Screenshot 2025-04-06 at 21 16 37" src="https://github.com/user-attachments/assets/96bce6ff-ad0c-4487-9e96-cc6c2127be4f" />
+
+Zo gaf een lijst van alle ideeën en impulsen mij een fijn overzicht van wat wij allemaal konden realiseren en wat wel of niet bij ons als groep past. Toen wij uiteindelijk de keuze hadden gemaakt tot het matchen van gebruikers aan kleine artiesten. 
+Zo heb ik daarna weer pen en papier erbij gepakt om hoe wij dit dan voor ons zagen, conceptontwikkeling. Dit was niet alleen een lijst met ideeën, maar ook met punten waar wij rekening mee moeten houden, de doelgroep en hun belangen. Zie onderstaand screenshot:
+
+<img width="600" alt="Screenshot 2025-04-06 at 21 24 53" src="https://github.com/user-attachments/assets/696698cb-3665-424e-b5db-25b263bcedf2" />
+
+Ik denk dat we zo tot een creatief concept zijn gekomen, doordat we juist kleine dingen hebben meegenomen die op papier stonden. Maar ook stonden er dingen tussen zoals "API Spotify gebruiken". Doordat we al onderzoek hadden gedaan, was het ook makkelijker om een completer concept te bedenken. Zo waren het niet alleen ideeën die uit ons hoofd kwamen, maar ook daadwerkelijk al technische ideeën. 
 
 ## Verbeelden en Visualiseren
-Ik heb de LoFi schetsen gemaakt o.b.v. ons concept. Hierin heb ik gekeken naar al bestaande wireframes voor de inlogpagina, om deze deels over te nemen en te implementeren in het ontwerp. Dit heb ik gedaan door een Figma Plugin te gebruiken en zo te kijken naar voorbeelden. Hierin heb ik ook al gekeken naar hoe interacties dan moeten plaats vinden, drag, drop of click bijvoorbeeld. Om de belangen van de gebruikers te verwerken ben ik begonnen met in 3 vragen te stellen in de eerste wireframes voor de gebruiker. Zo kunnen we op een gemakkelijke, natuurlijke manier al artiesten filteren.
+Ik heb de LoFi schetsen gemaakt o.b.v. ons concept (zie onderstaand screenshot). Hierin heb ik gekeken naar al bestaande wireframes voor de inlogpagina, om deze deels over te nemen en te implementeren in het ontwerp. Dit heb ik gedaan door een Figma Plugin te gebruiken en zo te kijken naar voorbeelden. Hierin heb ik ook al gekeken naar hoe interacties dan moeten plaats vinden, drag, drop of click bijvoorbeeld. Om de belangen van de gebruikers te verwerken ben ik begonnen met in 3 vragen te stellen in de eerste wireframes voor de gebruiker. Zo kunnen we op een gemakkelijke, natuurlijke manier al artiesten filteren.
+<img width="600" alt="Screenshot 2025-04-06 at 21 27 56" src="https://github.com/user-attachments/assets/377a774b-99bf-4d4d-a196-5dcb047b45a4" />
+
+
 
 # Week 4
 ## Oriënteren en Begrijpen
