@@ -63,9 +63,11 @@ Punten waar ik mij nu (21-03-2025) op wil focussen is het nog verder responsive 
 
 # Week 7:
 ## Prototype en uitwerken.
-Ik heb, na heel wat uren, list.js toegevoegd. Ondanks dat ik namen en inputbars de correcte classes en id's gaf, werkte het niet. Ook had ik eerst de link van list.js in de head toegevoegd en in de helmet in de server.js, maar dit werkte allemaal niet. Zo heb ik ontzettend vaak de oefeningen uit DLO overgenomen, met natuurlijke de nodige aanpassingen om het bij onze website te laten werken, maar dit lukte ook niet. Velen ChatGPT pogingen later lukte het nog steeds niet. Uiteindelijk heb ik de list.js link onderaan in de body toegevoegd, JavaScript herschreven (zie code hieronder) en deed de zoek- en sorteerfunctie het eindelijk.
+Ik heb, na heel wat uren, list.js toegevoegd. Ondanks dat ik namen en inputbars de correcte classes en id's gaf, werkte het niet. Ook had ik eerst de link van list.js in de head toegevoegd en in de helmet in de server.js, maar dit werkte allemaal niet. Zo heb ik ontzettend vaak de oefeningen uit DLO overgenomen, met natuurlijke de nodige aanpassingen om het bij onze website te laten werken, maar dit lukte ook niet. Vele ChatGPT pogingen later lukte het nog steeds niet. Uiteindelijk heb ik de list.js link onderaan in de body toegevoegd, JavaScript herschreven (zie code hieronder) en deed de zoek- en sorteerfunctie het eindelijk.
 
-<img width="500" alt="Screenshot 2025-04-06 at 17 35 02" src="https://github.com/user-attachments/assets/70491ee9-7fc3-406c-b7bf-e5b96db9e1bc" />
+<img width="1000" alt="Screenshot 2025-04-06 at 17 35 02" src="https://github.com/user-attachments/assets/70491ee9-7fc3-406c-b7bf-e5b96db9e1bc" />
+
+
 
 
 
